@@ -1,0 +1,191 @@
+{
+  "2026-11-30": {
+    "note": "官方更新补充版；未取得可核验的 X 原帖及互动数据。按原日报推荐顺序排列。",
+    "top": [
+      1,
+      6,
+      4
+    ],
+    "items": [
+      {
+        "title": "Kombai 接入 Codex 云端设计任务",
+        "category": "设计工具",
+        "author": "Kombai",
+        "when": "11月24日",
+        "summary": "在云端任务及 CI 环境中调用设计能力，减少设计与开发之间的切换。",
+        "link": "https://kombai.com/changelog/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extra": "https://kombai.com/",
+        "command": "",
+        "rank": 1
+      },
+      {
+        "title": "Claude 将交互原型变成桌面应用",
+        "category": "产品原型",
+        "author": "Anthropic",
+        "when": "11月24日",
+        "summary": "将生成的交互工具安装为独立桌面应用，用于快速验证产品创意。",
+        "link": "https://claude.com/resources/articles/install-as-app",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 2
+      },
+      {
+        "title": "Figma Agent 进入 FigJam 和 Slides",
+        "category": "设计工具",
+        "author": "Figma",
+        "when": "11月23日",
+        "summary": "将讨论与资料整理为产品流程图、需求说明及演示文档。",
+        "link": "https://www.figma.com/release-notes/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 3
+      },
+      {
+        "title": "Lovable 多版本产品方案并行探索",
+        "category": "产品原型",
+        "author": "Lovable",
+        "when": "11月16日",
+        "summary": "并行比较布局、功能结构和交互方向，降低试错成本。",
+        "link": "https://lovable.dev/blog",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 4
+      },
+      {
+        "title": "Figma Dev Mode 新增 AI Agent",
+        "category": "设计转代码",
+        "author": "Figma",
+        "when": "11月19日",
+        "summary": "检查设计稿、比较版本、获取代码片段与素材。",
+        "link": "https://www.figma.com/release-notes/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 5
+      },
+      {
+        "title": "Brilliant Motion AI 动效工具",
+        "category": "动效与3D",
+        "author": "Brilliant",
+        "when": "11月19日",
+        "summary": "自然语言生成文字动画、弹簧动效和元素运动，支持视频导出。",
+        "link": "https://brilliant.design/docs/changelog/changelog",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 6
+      },
+      {
+        "title": "Figma 多模型并行生成图片",
+        "category": "设计工具",
+        "author": "Figma",
+        "when": "11月18日",
+        "summary": "对同一提示词比较多个模型及多个视觉方案。",
+        "link": "https://www.figma.com/release-notes/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 7
+      },
+      {
+        "title": "Kombai 设计灵感库升级",
+        "category": "设计资源",
+        "author": "Kombai",
+        "when": "11月24日",
+        "summary": "将精选设计参考加入 AI 对话，约束视觉风格。",
+        "link": "https://kombai.com/changelog/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 8
+      },
+      {
+        "title": "Kombai 在编程助手中展示设计系统",
+        "category": "设计系统",
+        "author": "Kombai",
+        "when": "11月17日",
+        "summary": "集中查看颜色、字体及版本变化，统一后台系统组件规范。",
+        "link": "https://kombai.com/changelog/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 9
+      },
+      {
+        "title": "Kombai 云端画布设计导入导出",
+        "category": "设计转代码",
+        "author": "Kombai",
+        "when": "11月19日",
+        "summary": "支持 HTML、Figma 与画布间的资源转换。",
+        "link": "https://kombai.com/changelog/",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 10
+      }
+    ],
+    "supplement": [
+      {
+        "title": "Prototype Skill — Emil Kowalski",
+        "summary": "多方案设计与可交互选择器。",
+        "link": "https://github.com/emilkowalski/skills"
+      }
+    ]
+  }
+}
