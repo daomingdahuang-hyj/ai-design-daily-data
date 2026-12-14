@@ -1,0 +1,156 @@
+{
+  "2026-12-14": {
+    "note": "来自已完成的优设AI技能每日榜12月14日任务结果；未重新核验原文。按原日报编辑顺序，部分为非AI设计参考或AI情报栏目链接，未获得独立文章地址。历史互动为快照，缺失不作零。11月30日至12月13日原日报未取回，暂缺。",
+    "top": [
+      2,
+      4,
+      5
+    ],
+    "items": [
+      {
+        "title": "户外广告还能怎么玩？这7种创意手法值得设计师收藏！",
+        "category": "实战案例",
+        "author": "葱爷",
+        "when": "12月14日凌晨",
+        "summary": "总结异形装置、二维与三维结合、重复元素和空间节奏等创意设计手法；属于非AI设计案例。",
+        "link": "https://www.uisdc.com/outdoor-ad-tricks",
+        "x": "",
+        "metrics": [
+          null,
+          34,
+          null,
+          null,
+          null
+        ],
+        "rank": 1,
+        "extra": ""
+      },
+      {
+        "title": "从0到1带你速通Google Antigravity，最新版攻略来了！",
+        "category": "MCP / Agent",
+        "author": "数字生命卡兹克",
+        "when": "12月14日",
+        "summary": "介绍多Agent协作、需求澄清、Python调度工作流及独立复核，适合自动化资讯和咨询生产。",
+        "link": "https://www.uisdc.com/antigravity-complete-guide",
+        "x": "",
+        "metrics": [
+          null,
+          32,
+          null,
+          null,
+          null
+        ],
+        "rank": 2,
+        "extra": ""
+      },
+      {
+        "title": "豆包工作和WorkBuddy到底怎么选？3个真实任务实测！",
+        "category": "设计工具",
+        "author": "Wincy_Fu",
+        "when": "12月14日凌晨",
+        "summary": "同题比较设计周刊、Mac应用优化、个人官网微交互，耗时及费用均为作者单次实测。",
+        "link": "https://www.uisdc.com/doubao-work-review",
+        "x": "",
+        "metrics": [
+          null,
+          27,
+          null,
+          null,
+          null
+        ],
+        "rank": 3,
+        "extra": ""
+      },
+      {
+        "title": "从想法到产品上线！设计师如何用AI跑通独立开发流程？",
+        "category": "实战案例",
+        "author": "Wincy_Fu",
+        "when": "12月14日凌晨",
+        "summary": "以WincyStick为例介绍需求、最小产品、压力测试、多角色走查和真实设备验收。",
+        "link": "https://www.uisdc.com/ai-indie-dev-review",
+        "x": "",
+        "metrics": [
+          null,
+          16,
+          null,
+          null,
+          null
+        ],
+        "rank": 4,
+        "extra": ""
+      },
+      {
+        "title": "滑块只当普通进度条用？你浪费了Codex这种高级交互",
+        "category": "交互设计",
+        "author": "优设细节猎人",
+        "when": "12月14日",
+        "summary": "研究通过额外滑动门槛降低误触的交互案例；实际产品的模式说明需独立核验。",
+        "link": "https://www.uisdc.com/hunter/0221692161.html",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ],
+        "rank": 5,
+        "extra": ""
+      },
+      {
+        "title": "ACE Music v1 Flash开源：本地音乐生成",
+        "category": "动效与3D",
+        "author": "优设AI情报",
+        "when": "12月14日收录",
+        "summary": "原日报介绍音乐生成、局部重生成、CLI及Agent Skill；显存要求尚未独立测试。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 6,
+        "extra": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      },
+      {
+        "title": "Meta PSIVal：长期Agent可靠性评估",
+        "category": "设计方法",
+        "author": "优设AI情报",
+        "when": "12月14日收录",
+        "summary": "研究长期Agent任务的需求变化、异常、权限与成本约束；原日报给出官方研究链接。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rank": 7,
+        "extra": "https://research.meta.ai/blog/psival"
+      },
+      {
+        "title": "香萃端庄宋体：现代东方气质的免费商用字体",
+        "category": "设计资源",
+        "author": "字体猎人",
+        "when": "约12月13日",
+        "summary": "字体视觉排版参考；原日报记录SIL OFL 1.1授权，使用时请核对原文。",
+        "link": "https://www.uisdc.com/xiangcui-song-font",
+        "x": "",
+        "metrics": [
+          null,
+          13,
+          null,
+          null,
+          null
+        ],
+        "rank": 8,
+        "extra": ""
+      }
+    ]
+  }
+}
