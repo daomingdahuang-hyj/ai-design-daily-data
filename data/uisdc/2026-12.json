@@ -152,5 +152,206 @@
         "extra": ""
       }
     ]
+  },
+  "2026-12-15": {
+    "note": "12月15日原优设定时任务结果补录，未重新核验原文。独立文章按原报告点赞顺序，其余按原报告分组和编辑顺序。部分为优设快讯栏目链接，未获得独立详情页。评论1为原页面提示；缺失不作零。重点推荐按原报告开头的三项重点选取。",
+    "top": [
+      1,
+      2,
+      5
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "实测GPT-6.3 Astra！这次我真的眩晕瘫坐了……",
+        "category": "实战案例",
+        "author": "数字生命卡兹克",
+        "when": "12月15日",
+        "summary": "原日报介绍历史场景三维重建、分工研究、静帧渲染检查及迭代流程。",
+        "link": "https://www.uisdc.com/astra-persistent-filmmaking",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          12,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "从3D网页到MG动画！GPT-6.3 Astra的7个进阶玩法",
+        "category": "实战案例",
+        "author": "歸藏",
+        "when": "12月15日",
+        "summary": "介绍中式梦核网页、像素场景、SVG动画及音频处理等实测和提示词。",
+        "link": "https://www.uisdc.com/astra-playbook-prompts",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          11,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "产品交互还只靠打字输入？未来AI输入框到底该怎么设计？",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约12月14日晚",
+        "summary": "探讨摄像头、屏幕录制、草图等多模态意图输入方式；评论为原日报记录的页面提示。",
+        "link": "https://www.uisdc.com/hunter/0221692258.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "移动端AI产品导航栏怎么改？拆解ChatGPT等3款新布局！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约12月14日晚",
+        "summary": "分析跨页面常驻AI输入框和信息架构；评论为原日报记录的页面提示。",
+        "link": "https://www.uisdc.com/hunter/0221692255.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Seed3D 3.0 三维资产生成",
+        "category": "动效与3D",
+        "author": "优设AI情报",
+        "when": "12月14日发布；12月15日收录",
+        "summary": "原日报介绍多档几何精度、多视角参考和部件级精修；未取得独立优设详情页。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "extra": "https://seed.bytedance.com/en/seed3d_3_0",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "OpenAI Skydive 语音实时操控电脑",
+        "category": "Agent",
+        "author": "优设AI情报",
+        "when": "12月14日发布；12月15日收录",
+        "summary": "原日报介绍实时观看执行并通过语音或文字调整的交互方式；未取得独立优设详情页。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "extra": "https://openai.com/index/meet-skydive/",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Kling 4.5 Preview 长镜头视频生成",
+        "category": "动效与3D",
+        "author": "优设AI情报",
+        "when": "12月14日发布；12月15日收录",
+        "summary": "原日报介绍连续叙事、草稿模式及Agent接入；未取得独立优设详情页。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "extra": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Gemini Agent 连续对话与主动执行",
+        "category": "Agent",
+        "author": "优设AI情报",
+        "when": "12月14日发布；12月15日收录",
+        "summary": "原日报介绍持续任务、多应用连接和人工审批；未取得独立优设详情页。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "extra": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "DeepSeek V4.1 Flash-1214 长程任务能力",
+        "category": "Agent",
+        "author": "优设AI情报",
+        "when": "12月14日发布；12月15日收录",
+        "summary": "原日报介绍长程任务、代码开发和并行工具调用；未取得独立优设详情页。",
+        "link": "https://www.uisdc.com/news",
+        "x": "",
+        "extra": "https://api-docs.deepseek.com/news/news261214/",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Patchy 开源图像编辑器",
+        "category": "设计工具",
+        "author": "优设行业热榜",
+        "when": "12月12日更新；12月14日收录",
+        "summary": "原日报介绍图层、矢量形状、PSD兼容及选区编辑；近7天补充。",
+        "link": "https://hot.uisdc.com/",
+        "x": "",
+        "extra": "https://github.com/SethRobinson/Patchy",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
