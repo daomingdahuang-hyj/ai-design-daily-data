@@ -2613,5 +2613,206 @@
         "command": ""
       }
     ]
+  },
+  "2026-12-15": {
+    "note": "12月15日原日报补录。沿用当期报告的原帖地址、摘要、北京时间及第三方互动快照，未重新核验原站。序号沿用原日报解读顺序，不作为重新计算的综合热度排名。",
+    "top": [
+      3,
+      4,
+      1
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Meng To：39张参考图、6组提示词的AI影片同题测试",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "12月14日 19:40",
+        "summary": "原日报记录作者以同一组参考图及提示词比较 Vivix W1.2 与 HappyWan，适合测试多镜头生成、画面一致性与成本。",
+        "x": "https://x.com/MengTo/status/2132440507846639635",
+        "link": "https://studio.vivix.ai",
+        "extra": "https://studio.vivix.ai",
+        "command": "",
+        "metrics": [
+          34330,
+          40,
+          26,
+          11,
+          12
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Figma Make 宣布接入 GPT-6.3 Astra",
+        "category": "设计工具",
+        "author": "@figma",
+        "when": "12月15日 06:33",
+        "summary": "原日报介绍新模型的布局、视觉层级与交互动效能力；可用于网页和产品原型探索。",
+        "x": "https://x.com/figma/status/2132604959883767880",
+        "link": "https://www.figma.com/release-notes/",
+        "extra": "https://www.figma.com/release-notes/",
+        "command": "",
+        "metrics": [
+          13085,
+          188,
+          7,
+          5,
+          16
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "设计 Skill 规则冲突审查",
+        "category": "Skill",
+        "author": "@naufaldi",
+        "when": "12月14日 13:04",
+        "summary": "审查设计技能之间的职责重叠、动效时长冲突，建立主规范和辅助技能的分工。",
+        "x": "https://x.com/naufaldi/status/2132340821840232642",
+        "link": "https://github.com/emilkowalski/skills",
+        "extra": "https://github.com/emilkowalski/skills",
+        "command": "",
+        "metrics": [
+          2023,
+          63,
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "通过极端数据测试消除 AI 界面模板感",
+        "category": "设计方法",
+        "author": "@MomenBuilds",
+        "when": "12月15日 00:42",
+        "summary": "用长文本、空状态、大额数字和长列表暴露缺陷，参考成熟商业产品并复用组件。",
+        "x": "https://x.com/MomenBuilds/status/2132516709747642625",
+        "link": "https://mobbin.com/",
+        "extra": "https://mobbin.com/",
+        "command": "",
+        "metrics": [
+          1420,
+          15,
+          5,
+          1,
+          1
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Framer 宣布接入 GPT-6.3 Astra",
+        "category": "设计工具",
+        "author": "@framer",
+        "when": "12月15日 04:03",
+        "summary": "原日报介绍 Framer Agent 模型选择及结合 Workspace Skills 的跨项目规范复用。",
+        "x": "https://x.com/framer/status/2132567118889763161",
+        "link": "https://www.framer.com/updates",
+        "extra": "https://www.framer.com/updates",
+        "command": "",
+        "metrics": [
+          2805,
+          22,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Juice MCP × Figma MCP：可编辑设计图层",
+        "category": "MCP",
+        "author": "@lukas_margerie",
+        "when": "12月15日 02:15",
+        "summary": "使用同一设计需求比较不同生成方案，并在 Figma 中继续编辑图层。",
+        "x": "https://x.com/lukas_margerie/status/2132540063258939511",
+        "link": "https://developers.figma.com/docs/figma-mcp-server/",
+        "extra": "https://developers.figma.com/docs/figma-mcp-server/",
+        "command": "",
+        "metrics": [
+          2193,
+          22,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "10款网页设计 Skill 同题比较",
+        "category": "Skill",
+        "author": "@koppkev",
+        "when": "12月14日 21:56",
+        "summary": "固定产品需求比较多款设计技能；建议进一步固定模型和数据，区分技能与模型贡献。",
+        "x": "https://x.com/koppkev/status/2132474743324540976",
+        "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "extra": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "command": "",
+        "metrics": [
+          608,
+          6,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Magic Patterns 的 Claude Design 迁移教程",
+        "category": "产品原型",
+        "author": "@magicpatterns",
+        "when": "12月15日 06:15",
+        "summary": "原日报介绍设计方案探索、设计系统复用、协作及代码交付的迁移演示。",
+        "x": "https://x.com/magicpatterns/status/2132600327702773837",
+        "link": "https://www.magicpatterns.com/",
+        "extra": "https://www.magicpatterns.com/",
+        "command": "",
+        "metrics": [
+          537,
+          5,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "多 Agent 共用设计核心规范",
+        "category": "设计系统",
+        "author": "@putrikarunian",
+        "when": "12月15日 06:01",
+        "summary": "为多 Agent 建立统一设计规则及经批准的真实组件示例，减少视觉与交互偏差。",
+        "x": "https://x.com/putrikarunian/status/2132596765929181502",
+        "link": "https://x.com/putrikarunian/status/2132596765929181502",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          695,
+          8,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Octane MCP 三维渲染与动效实验",
+        "category": "动效与3D",
+        "author": "@SpenserFX",
+        "when": "12月15日 09:28",
+        "summary": "原日报记录作者以自然语言驱动专业三维动效的实验；制作耗时和表现属于作者自述。",
+        "x": "https://x.com/SpenserFX/status/2132648873977889242",
+        "link": "https://home.otoy.com/",
+        "extra": "https://home.otoy.com/",
+        "command": "",
+        "metrics": [
+          256,
+          8,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
