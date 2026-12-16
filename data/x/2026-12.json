@@ -2814,5 +2814,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-16": {
+    "note": "2026-12-16，北京时间近24小时（12月15日09:57至12月16日09:57）。AnyAPI检索公开X帖子，ScrapeCreators按原帖URL复核ID、内容及浏览量；点赞、回复、引用、转发取同次检索快照。按浏览量、点赞、回复+引用三项在10个入选候选内Min-Max归一化后等权排序，转发单列。非全站榜；未独立登录X，工具效果及作者自报数据未经独立实测。",
+    "top": [
+      1,
+      5,
+      9
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Paper 发布面向 Agent 的组件系统",
+        "category": "设计系统",
+        "author": "@stephenhaney",
+        "when": "2026-12-16 01:13（北京时间）",
+        "summary": "组件支持代码同步、插槽和覆盖属性，可用真实组件构建设计稿并保持画布与代码一致。适合先验证一组按钮、表单和数据卡片的往返同步。",
+        "link": "https://x.com/stephenhaney/status/2132886764851462572",
+        "x": "https://x.com/stephenhaney/status/2132886764851462572",
+        "extra": "https://paper.design/",
+        "command": "",
+        "metrics": [
+          124574,
+          1672,
+          187,
+          71,
+          94
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Meng To 演示二维精灵与三维场景混合制作",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "2026-12-15 15:27（北京时间）",
+        "summary": "以二维精灵和三维场景组合制作复古游戏式视觉演示，作者展示了模型生成的结果。可借鉴为二维角色加三维空间的轻量交互原型；未公布完整实现流程。",
+        "link": "https://x.com/MengTo/status/2132739210604171482",
+        "x": "https://x.com/MengTo/status/2132739210604171482",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          100616,
+          1824,
+          138,
+          15,
+          105
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Emil 分享六个面向 UI 质量的课程专属 Skill",
+        "category": "Skill",
+        "author": "@emilkowalski",
+        "when": "2026-12-15 19:56（北京时间）",
+        "summary": "六项分别针对上线前检查、UI 演示视频、阴影层级、交互细节、排版和产品思维。可参考职责自建规则，原作者注明这些为课程专属技能，不应当作免费开源包。",
+        "link": "https://x.com/emilkowalski/status/2132807054905495966",
+        "x": "https://x.com/emilkowalski/status/2132807054905495966",
+        "extra": "https://aiforui.dev/",
+        "command": "",
+        "metrics": [
+          20449,
+          561,
+          25,
+          0,
+          19
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Figma Agent 多项升级：视频参考、文件记忆与评论协作",
+        "category": "Agent",
+        "author": "@figma",
+        "when": "2026-12-16 03:09（北京时间）",
+        "summary": "官方发布视频演示：可将视频作为参考、保存设计偏好、在评论中提及 Agent；发布日志亦列出技能导入和提示排队，部分能力分批开放。适用于依据评审反馈修订界面和动效。",
+        "link": "https://x.com/figma/status/2132915952471982468",
+        "x": "https://x.com/figma/status/2132915952471982468",
+        "extra": "https://www.figma.com/release-notes/",
+        "command": "",
+        "metrics": [
+          17150,
+          156,
+          15,
+          7,
+          13
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Figma 将 FigJam、Specs 和 Slides 带入 ChatGPT",
+        "category": "产品原型",
+        "author": "@figma",
+        "when": "2026-12-16 01:44（北京时间）",
+        "summary": "在 ChatGPT 中利用 FigJam 梳理想法、Specs 对齐需求、Slides 展示方案，支持团队围绕画布协作。适合把需求讨论、流程图与汇报材料衔接，需具备相应插件及权限。",
+        "link": "https://x.com/figma/status/2132894524083155331",
+        "x": "https://x.com/figma/status/2132894524083155331",
+        "extra": "https://www.figma.com/release-notes/",
+        "command": "",
+        "metrics": [
+          15498,
+          124,
+          13,
+          4,
+          11
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "先让 Agent 阅读真实代码，再用图像模型探索界面改版",
+        "category": "设计方法",
+        "author": "@Layton_Gott",
+        "when": "2026-12-16 05:52（北京时间）",
+        "summary": "让 Codex 或 Claude Code 只读检查现有页面及失败、待审批等状态，生成改版图像提示词；结合真实截图在 Canva Dream Lab 生成草案，选局部设计让 Agent 使用现有组件实现。",
+        "link": "https://x.com/Layton_Gott/status/2132956871980187689",
+        "x": "https://x.com/Layton_Gott/status/2132956871980187689",
+        "extra": "https://www.canva.com/dream-lab/",
+        "command": "",
+        "metrics": [
+          533,
+          7,
+          6,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Manus Studio 与 Figma MCP 联动的实践",
+        "category": "MCP",
+        "author": "@louiedooey",
+        "when": "2026-12-15 19:46（北京时间）",
+        "summary": "作者报告使用 Manus Studio 配合 Figma MCP 生成界面草图、可编辑流程图并把设计转成代码。先授权连接，在测试文件中验证图层和节点是否可编辑；未提供完整操作视频。",
+        "link": "https://x.com/louiedooey/status/2132804521361555930",
+        "x": "https://x.com/louiedooey/status/2132804521361555930",
+        "extra": "https://developers.figma.com/docs/figma-mcp-server/",
+        "command": "",
+        "metrics": [
+          983,
+          13,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Stylemoth 分享用真实网站风格规范约束 AI 的方法",
+        "category": "设计系统",
+        "author": "@DevDsgn",
+        "when": "2026-12-16 03:40（北京时间）",
+        "summary": "作者介绍 DESIGN.md、CSS、设计 token、字体和布局等风格资料，宣称拥有 660 多套参考系统。可选一种风格作为项目约束，避免笼统的高级感指令。站点未能独立打开，数量和免费范围尚未复核。",
+        "link": "https://x.com/DevDsgn/status/2132923754783338852",
+        "x": "https://x.com/DevDsgn/status/2132923754783338852",
+        "extra": "https://stylemoth.com/",
+        "command": "",
+        "metrics": [
+          823,
+          29,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Scrolltide 开源滚动叙事网页 Skill",
+        "category": "Skill",
+        "author": "@amananimates",
+        "when": "2026-12-15 22:30（北京时间）",
+        "summary": "基于实际网页源代码生成滚动驱动动画、视差与路径描绘；仓库包含九个示例，并以桌面和手机的 0/25/50/75/100% 滚动截图验收。适合文旅专题页与品牌展示。",
+        "link": "https://x.com/amananimates/status/2132845763395031133",
+        "x": "https://x.com/amananimates/status/2132845763395031133",
+        "extra": "https://github.com/scrolltide/ai-studio-skill",
+        "command": "/plugin marketplace add scrolltide/ai-studio-skill\n/plugin install ai-studio@scrolltide",
+        "metrics": [
+          556,
+          6,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "and factory 将 Figma MCP 素材导出流程封装为 Skill",
+        "category": "Skill",
+        "author": "@andfactory_jp",
+        "when": "2026-12-15 14:29（北京时间）",
+        "summary": "团队分享将 27 个素材准备环节封装为 Figma MCP Skill 的案例，自报耗时由约 9 分钟降至约 4 分钟。适合批量导出、命名与检查设计资源；技术文章未能独立打开，未核验具体实现。",
+        "link": "https://x.com/andfactory_jp/status/2132724739580084239",
+        "x": "https://x.com/andfactory_jp/status/2132724739580084239",
+        "extra": "https://andfactory.co.jp/techblog/posts/figma-mcp-asset-prep-skill.html",
+        "command": "",
+        "metrics": [
+          258,
+          6,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
