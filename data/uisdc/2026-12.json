@@ -353,5 +353,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-16": {
+    "note": "优设全部文章、细节猎人、AI情报；优先近24小时，不足补充近7天。独立文章按点赞排序，快讯及案例按应用价值分组；日期部分为相对时间推算。浏览、点赞、评论三指标不足，未计算综合评分；评论1为页面提示数。快讯无独立优设详情页，链接为核验资料，extra为优设频道。",
+    "top": [
+      3,
+      8,
+      6
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "让GPT-6.3 Astra连跑24小时，AI的3D建模能力到底有多强？",
+        "category": "动效与3D",
+        "author": "数字生命卡兹克",
+        "when": "2026-12-16（约）",
+        "summary": "在此前项目基础上继续迭代圆明园、汴京与科幻场景；通过多GPU渲染和反复视觉评审提高细节质量。适合研究影视级场景制作与成本控制。",
+        "link": "https://www.uisdc.com/astra-rendering-marathon",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          42,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "GPT-6.3 Astra深度实测！8个案例看懂它的视觉创作能力",
+        "category": "实战案例",
+        "author": "阿真Irene",
+        "when": "2026-12-15（约，详情显示22小时前）",
+        "summary": "以水晶宫历史场景、科幻城市等案例比较代码生成视觉作品的迭代效果，部分案例提供HTML成果。适合历史建筑复原与视觉质量对比。",
+        "link": "https://www.uisdc.com/astra-visual-comparison",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          34,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "GPT-6.3 Astra如何打造3D世界？这3套工作流值得学！",
+        "category": "动效与3D",
+        "author": "AI星踪岛",
+        "when": "2026-12-16（约）",
+        "summary": "比较纯Three.js、Blender结合Three.js、专业游戏引擎混合三条路线；适合根据网页交互或影视渲染目标选择技术栈。",
+        "link": "https://www.uisdc.com/astra-3d-worlds",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          30,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "从Blender建模到游戏开发，GPT-6.3 Astra能独立完成哪些工作？",
+        "category": "实战案例",
+        "author": "彩云Sky",
+        "when": "2026-12-16（约）",
+        "summary": "独立实测建模、小游戏及视频字幕，讨论音视频理解和持续迭代，同时指出事实准确性仍需检查。适合动画生产与自动化验收。",
+        "link": "https://www.uisdc.com/astra-model-review",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          25,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "0提示词门槛！用ChatGPT Skydive语音指挥Blender和Figma",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-15晚至16日（约）",
+        "summary": "专项交互案例：通过语音实时纠偏、屏幕标注与跨软件操作降低复杂设计软件使用门槛；适合Figma和Blender辅助操作。",
+        "link": "https://www.uisdc.com/hunter/0221692344.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "阿里HappyOyster 1.5：实时交互世界模型",
+        "category": "动效与3D",
+        "author": "优设AI情报",
+        "when": "2026-12-15发布；12-16收录",
+        "summary": "支持生成过程中调整角色、镜头和场景，报道最快1秒响应、720p及超过3分钟连续生成。适合互动文旅与动画镜头探索，不能等同于可编辑三维工程。",
+        "link": "https://www.ithome.com/1/042/270.htm",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "谷歌Lyria 4：音乐生成与分轨局部编辑",
+        "category": "设计工具",
+        "author": "优设AI情报",
+        "when": "2026-12-15发布；12-16收录",
+        "summary": "以录音或哼唱为参考生成音乐，可针对独立音轨与歌词调整。适合系列动画及知识视频的配乐迭代。",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "腾讯混元Hy3D 3.6 flash：快速生成三维资产",
+        "category": "动效与3D",
+        "author": "优设AI情报",
+        "when": "2026-12-15发布；12-16收录",
+        "summary": "支持文字或图片生成三维资产，发布报道几何生成约20秒、纹理约60秒；API文档已公开。适合批量试制道具、建筑配件和低成本造型筛选。",
+        "link": "https://cloud.tencent.com/document/product/1823/142355",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "商汤SenseNova 6.9 Flash：三维构建与代码生视频",
+        "category": "设计工具",
+        "author": "优设AI情报",
+        "when": "2026-12-14发布；12-16收录（近7天）",
+        "summary": "官方发布说明介绍三维场景构建及Code2Video能力，适合探索知识动画与空间可视化的国产模型方案，实际成本和质量待验证。",
+        "link": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "设计师必看！本周16个值得关注的设计案例与行业动态",
+        "category": "设计方法",
+        "author": "张老三",
+        "when": "2026-12-15（约，近7天补充）",
+        "summary": "汇总Spotify、Apple Music等年度回顾和品牌设计案例，关注用户行为数据如何转化为个人故事与可分享内容。适合会员运营、年度报告和数据叙事。",
+        "link": "https://www.uisdc.com/december-design-recap",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          27,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
