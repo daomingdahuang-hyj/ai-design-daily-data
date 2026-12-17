@@ -554,5 +554,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-17": {
+    "note": "优设全部文章、AI情报、细节猎人、行业新闻；2026-12-17北京时间日报，近24小时优先，近7天补充（检索范围扩展至近14天）。独立文章按点赞排序，同分较新优先；快讯按应用价值排序；补充单列。三指标不足不算综合分；缺失为null，评论为页面提示数，日期部分按相对时间估算。快讯链接为官方原文，extra为优设频道。Seedance试用及API尚待开放。历史去重以可见日报及月份归档为限。",
+    "top": [
+      1,
+      2,
+      9
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "当代赛博魔法！分享5种GPT-6.3 Astra的多模态神级玩法",
+        "category": "实战案例",
+        "author": "数字生命卡兹克",
+        "when": "2026-12-17（相对发布时间推算）",
+        "summary": "实测信息还原、视频解说、视频二创、音乐拆解及配音。适用于镜头研究、知识视频标注和素材分析；推断结果需核验，使用素材需确认授权。",
+        "link": "https://www.uisdc.com/astra-multimodal-playbook",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          30,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "给奇观降降温！关于GPT-6.3 Astra和Skydive的13点冷思考",
+        "category": "设计方法",
+        "author": "卫夕指北",
+        "when": "2026-12-17（相对发布时间推算）",
+        "summary": "从失败案例和交互效率讨论模型视觉奇观与商业交付的差别。适用于评估三维制作质量、工具选型和语音操作的适用边界。",
+        "link": "https://www.uisdc.com/skydive-reality-check",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          30,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "AI操作电脑快了17倍！拆解Skydive背后的苹果设计团队",
+        "category": "交互设计",
+        "author": "AI星踪岛",
+        "when": "2026-12-17（相对发布时间推算）",
+        "summary": "从快捷指令到实时语音与屏幕交互，研究即时纠偏和逐步明确意图的产品机制；适合设计软件协作和界面评审。17倍为文章引用的特定比较口径。",
+        "link": "https://www.uisdc.com/skydive-voice-control",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          22,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "字节公布Seedance 2.6及Flash模型信息",
+        "category": "动效与3D",
+        "author": "字节跳动",
+        "when": "2026-12-16官方资料更新；12-17优设收录",
+        "summary": "强化指令遵循、空间关系、人物表演与运镜；Flash支持720p及1080p。官方仍标注在线试用及API即将开放，适合跟踪连续动画镜头生产。",
+        "link": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Meta发布Muse Video 2与Muse Image 2",
+        "category": "设计工具",
+        "author": "Meta",
+        "when": "2026-12-16官方发布；12-17优设收录",
+        "summary": "支持最长30秒的同步音频视频片段、参考素材一致性及多镜头拼接。官方提供模型API，适合文旅宣传、故事短片和动画分镜试制。",
+        "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Gemini Live Duplex 1：实时全双工音视频对话",
+        "category": "交互设计",
+        "author": "Google DeepMind",
+        "when": "2026-12-16官方发布；12-17优设收录",
+        "summary": "能够同时处理连续音视频输入并输出语音，支持自然打断和主动反馈。适用于现场演示、软件教学和实时协作型产品研究。",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Adobe为Photoshop和Lightroom增加生成式AI开关",
+        "category": "设计工具",
+        "author": "Adobe",
+        "when": "2026-12-16官方发布；12-17优设收录",
+        "summary": "可关闭生成式功能，同时保留部分非生成式AI工具。适合有真实素材、客户合规要求的设计流程；开关不清除已有AI元数据，也不控制第三方插件。",
+        "link": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Voyage AI ilogs：Agent日志无损压缩",
+        "category": "Agent",
+        "author": "Voyage AI",
+        "when": "2026-12-15官方发布；12-17优设收录",
+        "summary": "联合小模型与压缩引擎，官方在日志和维基文本评估中报告相对基线26倍提速；可研究自动化工作流日志归档，不等同于上下文语义压缩。",
+        "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "LibTV双模型首发！同步推出LibTV Arena匿名盲测平台",
+        "category": "设计工具",
+        "author": "LibTV",
+        "when": "约2026-12-16（近7天补充）",
+        "summary": "通过匿名模型对战与人物表演、运镜、美学、声音等分项榜单辅助选型，同时考虑生成成本。品牌推广文章，榜单及实际质量需独立验证。",
+        "link": "https://www.uisdc.com/hangye/libtv-pixverse-v7",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "从双子座到反重力，谷歌的AI品牌设计有点浪漫",
+        "category": "实战案例",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-15至16（近7天补充）",
+        "summary": "分析Gemini与Antigravity命名及图形的空间关联，从设计视角探讨品牌家族一致性。适用于产品矩阵、品牌标识及文旅IP视觉延展。",
+        "link": "https://www.uisdc.com/hunter/0221692341.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
