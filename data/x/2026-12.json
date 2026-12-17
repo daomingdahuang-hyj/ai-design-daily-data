@@ -3015,5 +3015,130 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-17": {
+    "note": "北京时间2026-12-17 10:04，近24小时2条，扩展近7天4条。X首页、原帖页面及公开代理接口无法直接加载；通过 Advance Intelligence 公开X帖子存档核对作者、时间、原文摘要、互动快照及精确原帖URL；其中4条另有官网资料或作者来源页面，未独立验证X链接当前在线状态。浏览量为存档缩写折算的近似值；引用未获取，使用浏览、点赞、回复三项Min-Max归一化等权排序，转发另列。非全站排名；不重复已归档内容。第三方来源：https://www.advanceintelligence.ai/ 、https://www.advanceintelligence.ai/2026-12-15/all 、https://www.advanceintelligence.ai/2026-12-14/all 、https://www.advanceintelligence.ai/story/2026-12-10-20",
+    "top": [
+      6,
+      5,
+      1
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Claude 生成可实时更新的手机桌面小组件",
+        "category": "产品原型",
+        "author": "@claudeai",
+        "when": "2026-12-15 01:52（北京时间）",
+        "summary": "通过描述生成 iOS/Android 小组件，连接一个应用或获准网站获取动态数据；适合设计个性化业务指标、日程及轻量操作入口。付费方案 beta，先更新应用；测试时避免连接生产敏感数据。",
+        "link": "https://x.com/claudeai/status/2132534213522149429",
+        "x": "https://x.com/claudeai/status/2132534213522149429",
+        "extra": "https://claude.com/resources/articles/make-widgets",
+        "command": "",
+        "metrics": [
+          11600000,
+          86209,
+          1463,
+          null,
+          5268
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Grok Bot 将应用生成与托管、数据库和登录整合",
+        "category": "产品原型",
+        "author": "@bot",
+        "when": "2026-12-15 05:02（北京时间）",
+        "summary": "官方帖子展示从生成应用到上线的整合能力，包括托管、数据库及用户登录；适合验证交互原型能否转化为可试用产品。具体权限、费用、技术栈未核实；建议仅用模拟数据测试。",
+        "link": "https://x.com/bot/status/2132582066567123369",
+        "x": "https://x.com/bot/status/2132582066567123369",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          5500000,
+          10588,
+          2234,
+          null,
+          817
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "ChatGPT 与 Codex 界面简化：可自定义侧边栏和成果归档",
+        "category": "设计方法",
+        "author": "@edbayes",
+        "when": "2026-12-11 01:34（北京时间）",
+        "summary": "OpenAI 产品设计师介绍视觉与信息架构简化、侧边栏自定义、最近项目纳入 Pages 和 Slides 等变化。可借鉴复杂 AI 工作台如何组织聊天、项目和成果；来源为作者公开帖存档。",
+        "link": "https://x.com/edbayes/status/2131080065643667891",
+        "x": "https://x.com/edbayes/status/2131080065643667891",
+        "extra": "https://www.advanceintelligence.ai/story/2026-12-10-20",
+        "command": "",
+        "metrics": [
+          754200,
+          1551,
+          322,
+          null,
+          68
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Gemini Mac 桌面操作免费开放，可辅助重复性设计工作",
+        "category": "实战案例",
+        "author": "@GeminiApp",
+        "when": "2026-12-17 00:31（北京时间）",
+        "summary": "Gemini 通过独立虚拟显示区域操作应用与网站，不占用用户鼠标；可尝试批量处理设计素材、整理文件与执行重复操作。免费开放限美国、印度、日本和韩国的符合条件个人账户，英语。官方更新日志日期为12月15日。",
+        "link": "https://x.com/GeminiApp/status/2133238511910396355",
+        "x": "https://x.com/GeminiApp/status/2133238511910396355",
+        "extra": "https://gemini.google/gp/release-notes/?hl=en",
+        "command": "",
+        "metrics": [
+          353500,
+          2986,
+          164,
+          null,
+          169
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Gemini Live Duplex 1：同时观看、聆听和说话的实时交互",
+        "category": "交互设计",
+        "author": "@sundarpichai",
+        "when": "2026-12-17 04:02（北京时间）",
+        "summary": "Google 发布支持双向打断与持续画面理解的全双工模型，适合研究屏幕共享设计评审、语音导览及自然交互。可用 Google AI Studio 与 Live Interactions API 试验，主要针对英语优化。",
+        "link": "https://x.com/sundarpichai/status/2133291624889458987",
+        "x": "https://x.com/sundarpichai/status/2133291624889458987",
+        "extra": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "command": "",
+        "metrics": [
+          98200,
+          1324,
+          97,
+          null,
+          95
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Soniox Omnio：语音、屏幕和应用状态结合的交互模型",
+        "category": "交互设计",
+        "author": "@soniox_ai",
+        "when": "2026-12-15 20:26（北京时间）",
+        "summary": "Omnio 将语音、文字、界面状态与事件纳入连续交互，并通过结构化工具调用呈现组件或执行操作，支持60多种语言。适合探索咨询型 Agent、导览及交互式业务应用；官方公布连接分钟计费0.04美元。",
+        "link": "https://x.com/soniox_ai/status/2132814546972663924",
+        "x": "https://x.com/soniox_ai/status/2132814546972663924",
+        "extra": "https://soniox.com/blog/introducing-soniox-omnio",
+        "command": "",
+        "metrics": [
+          267400,
+          426,
+          84,
+          null,
+          42
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
