@@ -3140,5 +3140,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-18": {
+    "note": "北京时间12月17日10:03—12月18日10:03；AnyAPI公开X检索返回原帖ID、作者、内容及互动快照，未登录X首页，未覆盖全站，所有浏览量未获取。对点赞及回复+引用分别Min-Max归一化后等权计分，转发单列；产品官方资料和公开项目文档辅助验证。",
+    "top": [
+      1,
+      2,
+      3
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Emil Kowalski 发布 /ui-research：先研究成熟产品再决定如何设计",
+        "category": "Skill",
+        "author": "@emilkowalski",
+        "when": "2026-12-17 20:35",
+        "summary": "研究同类产品解决具体UI问题的模式，输出有来源、有具体参数的建议或移交提示词。适合先做需求与交互研究，再进入原型开发。",
+        "link": "https://github.com/emilkowalski/skills",
+        "x": "https://x.com/emilkowalski/status/2133541558259515411",
+        "extra": "https://aiforui.dev/skills/ui-research",
+        "command": "npx skills@latest add emilkowalski/skills",
+        "metrics": [
+          null,
+          3114,
+          54,
+          8,
+          88
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "REA-Web：从网页参考提取响应式布局及交互动效",
+        "category": "Skill",
+        "author": "@athrix_codes",
+        "when": "2026-12-17 22:29",
+        "summary": "使用Context.dev捕获桌面和移动参考页面，分析动画与组件行为，生成真实代码，并通过截图差异迭代。需Context.dev API密钥；优先用于自有或已授权页面，不能保证复制后端功能。",
+        "link": "https://github.com/Atharvsinh-codez/REA-Web",
+        "x": "https://x.com/athrix_codes/status/2133570219733901330",
+        "extra": "",
+        "command": "npx skills add Atharvsinh-codez/REA-Web",
+        "metrics": [
+          null,
+          801,
+          48,
+          5,
+          71
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Codex × Unreal Engine：14小时迭代可玩的3D空间原型",
+        "category": "实战案例",
+        "author": "@hakimieiqbal",
+        "when": "2026-12-17 20:08",
+        "summary": "作者展示用Codex、Unreal Engine及Poly Haven素材制作互动3D场景，使用多轮截图比对、试玩和独立视觉评审提升细节。耗时和质量为作者自述。适合验证单个空间原型，而非直接重建整座村庄。",
+        "link": "https://polyhaven.com/",
+        "x": "https://x.com/hakimieiqbal/status/2133534695644184996",
+        "extra": "https://www.unrealengine.com/",
+        "command": "",
+        "metrics": [
+          null,
+          876,
+          34,
+          7,
+          47
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "把UX设计决策制作成可解释的动态演示",
+        "category": "交互设计",
+        "author": "@moguzbulbul",
+        "when": "2026-12-17 22:21",
+        "summary": "作者使用Claude制作动画，以更直观方式表达UX决策；适用于方案汇报和作品集。原帖未公开Skill或完整实现，不能直接安装。",
+        "link": "https://x.com/moguzbulbul/status/2133568163224932837",
+        "x": "https://x.com/moguzbulbul/status/2133568163224932837",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          183,
+          19,
+          0,
+          3
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Bencho Skill：把真实微交互经验交给AI",
+        "category": "Skill",
+        "author": "@cabralorenzo",
+        "when": "2026-12-18 00:27",
+        "summary": "作者发布设计Skill，将设计模式和交互知识提供给AI；Bencho本身提供可调节的React交互组件。免费组件与Pro源码、MCP权益有区别；Skill安装页本次未能独立打开。",
+        "link": "https://bencho.dev/skill",
+        "x": "https://x.com/cabralorenzo/status/2133600019051631012",
+        "extra": "https://bencho.dev/about",
+        "command": "",
+        "metrics": [
+          null,
+          207,
+          11,
+          0,
+          4
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Paper 接入 Quiver 2.5：生成后仍能编辑SVG",
+        "category": "设计工具",
+        "author": "@stephenhaney",
+        "when": "2026-12-18 01:19",
+        "summary": "作者宣布Paper可用Quiver 2.5生成SVG，再通过钢笔工具修改路径。适合统一图标、矢量插画和信息图资产，模型质量提升尚未独立实测。",
+        "link": "https://paper.design/",
+        "x": "https://x.com/stephenhaney/status/2133613121864679932",
+        "extra": "https://paper.design/build-log",
+        "command": "",
+        "metrics": [
+          null,
+          169,
+          8,
+          3,
+          7
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Paper组件变成可编程色彩插件",
+        "category": "设计系统",
+        "author": "@agusegui",
+        "when": "2026-12-18 04:08",
+        "summary": "设计师展示以Paper可运行代码的组件构建专用色彩工具；可由Agent创建带逻辑的小系统。是此前组件功能的新增实战案例，尚无完整教程。",
+        "link": "https://paper.design/",
+        "x": "https://x.com/agusegui/status/2133655503427481642",
+        "extra": "https://x.com/stephenhaney/status/2133652124127080856",
+        "command": "",
+        "metrics": [
+          null,
+          108,
+          8,
+          1,
+          4
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "WebInspoo V2：参考网站、组件库与设计MCP整合",
+        "category": "MCP",
+        "author": "@taher_max_",
+        "when": "2026-12-17 19:03",
+        "summary": "V2整合网页收藏、设计灵感、React/Tailwind组件库及网页转可编辑设计能力；MCP可检索参考与组件，免费账户每周30次调用，完整源码有付费限制。",
+        "link": "https://webinspoo.com",
+        "x": "https://x.com/taher_max_/status/2133518320905159111",
+        "extra": "https://webinspoo.com/mcp",
+        "command": "",
+        "metrics": [
+          null,
+          28,
+          8,
+          2,
+          4
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Context Brand Intelligence：从URL提取品牌设计系统",
+        "category": "设计系统",
+        "author": "@getcontextdev",
+        "when": "2026-12-18 02:55",
+        "summary": "官方原帖介绍从网站获取Logo、色彩、字体、间距以及按钮卡片样式，供Agent制作符合品牌的页面和材料。API入口本次未能独立打开；费用及字段限制未核实。",
+        "link": "https://context.dev/brand-api",
+        "x": "https://x.com/getcontextdev/status/2133637291973431448",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          40,
+          4,
+          5,
+          1
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Figma设计系统指南可在编辑器、Agent与MCP中管理",
+        "category": "设计系统",
+        "author": "@adam_balazy",
+        "when": "2026-12-17 16:08",
+        "summary": "开发者分享可直接在编辑器维护设计指南、让Agent修改或用MCP管理；适合把视觉与交互规则沉淀为团队共同规范。更新由12月16日产品报道辅助核查。",
+        "link": "https://developers.figma.com/docs/figma-mcp-server/",
+        "x": "https://x.com/adam_balazy/status/2133474471579144421",
+        "extra": "https://createwith.com/tool/figma/updates/figma-brings-design-system-guidelines-into-the-editor",
+        "command": "",
+        "metrics": [
+          null,
+          10,
+          3,
+          0,
+          1
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
