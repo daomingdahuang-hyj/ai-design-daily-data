@@ -755,5 +755,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-18": {
+    "note": "优设全部文章、细节猎人、12月18日AI情报；近24小时优先，另有1篇近7天补充。独立文章按点赞排序，交互案例及快讯按应用价值分组，缺少三项完整指标，不计算综合评分。细节猎人评论为页面提示数；发布日期由相对时间估算。AI快讯无独立优设详情页，提供官方资料及优设频道。已对照12月14—17日归档及可见历史日报去重。",
+    "top": [
+      1,
+      2,
+      9
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "实测GPT-6.3 Astra！我用一张效果图，做了套3D智慧园区大屏",
+        "category": "实战案例",
+        "author": "Mr.小六",
+        "when": "约2026-12-18凌晨",
+        "summary": "使用Codex与Three.js从单张参考图制作可交互园区原型，包含白模夜景切换、楼层拆解、报警定位及联动面板；适合园区运营、资产展示和投标演示，模拟数据与补建模型不等同真实数字孪生。",
+        "link": "https://www.uisdc.com/smart-campus-dashboard",
+        "x": "",
+        "extra": "https://xiaoliu-yunyu-campus.deed.page/",
+        "command": "",
+        "metrics": [
+          null,
+          38,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "设计师如何告别重复审稿？看淘宝如何将AI接入设计审核流程！",
+        "category": "设计方法",
+        "author": "淘宝设计",
+        "when": "约2026-12-18凌晨",
+        "summary": "将标志、字体、IP、营销海报及不同媒介的审核规则结构化，结合文字识别、版式分析与场景合成辅助设计审核；适合品牌、PPT与宣传物料质检，保留人工最终判断。",
+        "link": "https://www.uisdc.com/brand-ai-review",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          34,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "做中式设计又有好字体了！这款免费商用的「馆阁楷」值得收藏",
+        "category": "设计资源",
+        "author": "字体猎人",
+        "when": "约2026-12-18凌晨",
+        "summary": "源于明代写本，完整版覆盖20992个基本区汉字，采用SIL OFL 1.1；适合文化展陈、历史街区、视频题签与报告封面。",
+        "link": "https://www.uisdc.com/guange-kai-font",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          29,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "AI 产品不是越流畅越好！设计师该如何做好「摩擦设计」？",
+        "category": "交互设计",
+        "author": "We-design（编辑：土拨鼠）",
+        "when": "约2026-12-18凌晨",
+        "summary": "依据任务成本、意图歧义及后果可逆性设置必要确认与授权边界，避免高风险操作和审批疲劳；适合企业Agent及后台批量操作。",
+        "link": "https://www.uisdc.com/ai-friction-design",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          27,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "少写一半提示词！用好 ChatGPT 输入框 Tab 预填追问技巧",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-17晚",
+        "summary": "根据对话预填灰色追问草稿，Tab采纳后可编辑，用户仍掌握发送权；适合智能咨询工具、搜索框和设计助手。优设页面9分、6人评分。",
+        "link": "https://www.uisdc.com/hunter/0221692444.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "盯着新版豆姐看了半天，终于看懂豆包从手办风转写实的用意",
+        "category": "实战案例",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-17晚",
+        "summary": "分析豆包标识从手办质感走向自然材质、正面视线和温和表情的变化；适合AI品牌与数字IP设计，产品战略解释为作者推测。优设页面9分、7人评分。",
+        "link": "https://www.uisdc.com/hunter/0221692441.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "微信个人收款码升级，没有收银员的小摊怎么实现自助结算？",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-17晚",
+        "summary": "扫码后由顾客选择预设商品及数量、自动计算金额，减少摊主重复报价；适合无人值守零售、景区摊位和自助服务原型。非AI案例，优设页面9分、1人评分。",
+        "link": "https://www.uisdc.com/hunter/0221692535.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "阿里HappyWan上线原生4K与HDR视频生成",
+        "category": "动效与3D",
+        "author": "优设AI情报",
+        "when": "2026-12-16晚发布；12-18优设收录",
+        "summary": "HappyWan Prime支持4K与HDR输出，官方文档确认24fps及最长45秒生成能力；适合文旅宣传片、商业广告及高分辨率素材，具体画幅与费用需核查。",
+        "link": "https://help.aliyun.com/zh/model-studio/happywan-guide",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "火山引擎发布知识引擎veKnow",
+        "category": "Agent",
+        "author": "优设AI情报",
+        "when": "2026-12-17发布；12-18优设收录",
+        "summary": "将企业文档与业务数据编译为知识词条、图谱及语义模型，并通过MCP、CLI等接入Agent；适合专业咨询知识库、案例检索及经营决策辅助。",
+        "link": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "AI 工具越学越多，为什么你的设计能力却没有变强？",
+        "category": "设计方法",
+        "author": "林子Linz",
+        "when": "约2026-12-17（近7天补充）",
+        "summary": "倡导用真实业务任务测试模型，比较质量、可控性、效率和成本，而非追逐更新；建议建立主视觉生成、局部编辑与风格延展三类测试。适合AI设计能力体系与工具选型。",
+        "link": "https://www.uisdc.com/design-over-tools",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          25,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
