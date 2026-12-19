@@ -3341,5 +3341,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-19": {
+    "note": "北京时间2026-12-19。优先12月18日10:01至19日10:01，9条在24小时内；Elyx首发帖12月18日00:35扩展至近7天，其12月18日版本更新在本期补充。AnyAPI搜索及ScrapeCreators逐帖核验ID、公开互动数；10条均取得五项指标。浏览量、点赞量、讨论量（回复+引用）分别Min-Max归一化后等权平均，转发单列，不代表全站。官方资料交叉核验部分功能；既有工具的新实操与社区分享不标为首发。未登录X首页。",
+    "top": [
+      5,
+      8,
+      1
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Elyx 正式开放：设计文件与代码一起进入 Git，并新增免费分享链接",
+        "category": "设计工具",
+        "author": "@elyxdesign",
+        "when": "2026-12-18 00:35",
+        "summary": "Elyx 结束 Beta；可编辑的纯文本 .elyx 文件与项目代码同仓管理，CLI 支持检查、渲染、格式化和导出，官方12月18日1.0.2又开放免费分享链接。适合设计开发并行及版本追踪；先在测试项目验证，不迁移生产。",
+        "link": "https://elyx.design/updates/launch",
+        "x": "https://x.com/elyxdesign/status/2133601987933405293",
+        "extra": "https://elyx.design/changelog",
+        "command": "npm i -g @elyx-design/cli",
+        "metrics": [
+          281382,
+          1947,
+          97,
+          87,
+          150
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Higgsfield 公开 Seedance 2.6 长片制作案例",
+        "category": "实战案例",
+        "author": "@higgsfield_ai",
+        "when": "2026-12-19 05:06",
+        "summary": "官方称 Claude 借助 Higgsfield MCP 拆解脚本、检查参考并生成镜头，展示长片开头约5分钟，宣布开放完整流程；完整流程是否全部可下载尚未独立核验。作者称使用7,314,632积分、39,934次生成，非一般预算基准。适合研究分镜和质量验收，不宜照搬其成本。",
+        "link": "https://higgsfield.ai/blog/seedance-2-6-on-higgsfield",
+        "x": "https://x.com/higgsfield_ai/status/2134032667264131125",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          33549,
+          550,
+          41,
+          10,
+          285
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "DS Gallery：面向 Paper 的社区设计系统目录",
+        "category": "设计系统",
+        "author": "@grimcodes",
+        "when": "2026-12-19 02:00",
+        "summary": "作者与 jalco 发布社区设计系统目录，配合 Paper 可复用组件使用。适合让 Agent 对同一需求采用不同真实组件规范进行对比。目录官网未能独立打开，范围与可用性以原帖为准。",
+        "link": "https://ds.gallery",
+        "x": "https://x.com/grimcodes/status/2133985655223177450",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          11231,
+          324,
+          17,
+          3,
+          12
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Framer 正式接入 ChatGPT 与 Codex：在对话内编辑预览并发布网站",
+        "category": "MCP",
+        "author": "@framer",
+        "when": "2026-12-19 01:13",
+        "summary": "官方插件支持新建及修改真实 Framer 项目、使用原有组件、更新 CMS、实时预览和发布；仍可回到可视化画布精修。官方称全部 Framer 方案可用，不耗用 Framer Agent credits，其他账号、托管和额度限制仍需确认。先用独立测试页验证。",
+        "link": "https://www.framer.com/blog/framer-chatgpt-plugin/",
+        "x": "https://x.com/framer/status/2133974001601130939",
+        "extra": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+        "command": "",
+        "metrics": [
+          7363,
+          125,
+          15,
+          7,
+          14
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Dashboard Design Skill：从127个已上线看板提炼数据界面设计规范",
+        "category": "Skill",
+        "author": "@wuyi_ai",
+        "when": "2026-12-18 13:18",
+        "summary": "社区分享的既有开源技能，非本日首次发布。仓库确认从127个看板提炼规则，先明确单屏核心问题和3–6个指标，再设计布局、图表和异常状态，最后对三种屏幕宽度截图验收。适合经营分析、后台与数据可视化。安装前审查技能脚本及权限。",
+        "link": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+        "x": "https://x.com/wuyi_ai/status/2133793882747912667",
+        "extra": "https://www.skills.sh/abdiraimov-otabek/dashboard-design-skill/dashboard-design",
+        "command": "npx skills add https://github.com/abdiraimov-otabek/dashboard-design-skill --skill dashboard-design",
+        "metrics": [
+          15628,
+          194,
+          4,
+          1,
+          19
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Meng To：Tripo3D、Blender 与 Three.js 实现高细节角色绑定和独立动作",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "2026-12-19 02:24",
+        "summary": "作者展示由 AI 协助制作的高细节角色绑定流程，可单独驱动身体各部位，并在 HTML5 canvas 的 Three.js 场景运行；未公布完整代码。适合互动角色和三维产品展示，建议先验证骨骼、动画导出及网页运行性能。",
+        "link": "https://x.com/MengTo/status/2133991809546346559",
+        "x": "https://x.com/MengTo/status/2133991809546346559",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          6795,
+          103,
+          17,
+          0,
+          6
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "设计系统 Harness 新案例：追踪 Figma 与代码中的设计决策",
+        "category": "设计系统",
+        "author": "@llsbetdigital",
+        "when": "2026-12-18 20:19",
+        "summary": "作者更新自己的 Agent 设计系统工作流，支持只连接 Figma、只连接代码仓或两者并用，并标记没有决策依据的变更。适合审计设计规范偏移，建议将设计变更原因、审批与组件对应关系记录在项目中。未核实公开安装包。",
+        "link": "https://x.com/llsbetdigital/status/2133900050753622090",
+        "x": "https://x.com/llsbetdigital/status/2133900050753622090",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          4514,
+          88,
+          9,
+          0,
+          4
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Codex Capture 的新实操思路：把 UI 截图与演示视频放进代码评审",
+        "category": "设计方法",
+        "author": "@Bamdalas",
+        "when": "2026-12-19 03:45",
+        "summary": "这是对12月7日已发布 Capture 插件的新设计验收应用，而非新插件首发。通过 @Capture 录制真实应用的前后对比、空状态、错误状态、移动端交互，审查后按需附至 PR/MR。官方要求先审查截图录屏中的敏感数据及共享权限。",
+        "link": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
+        "x": "https://x.com/Bamdalas/status/2134012070421291344",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          292,
+          6,
+          3,
+          0,
+          3
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Fiddle：面向真实代码库的设计 IDE，支持多状态探索",
+        "category": "产品原型",
+        "author": "@ayush_tom",
+        "when": "2026-12-19 06:15",
+        "summary": "团队成员介绍 Fiddle，官方站显示可在真实代码中探索页面与状态、生成动画和布局控制器、检查设计 tokens 与重复组件，并接入 Claude Code/Codex。当前需申请 Beta，未验证生产项目适配。",
+        "link": "https://fiddle.is/",
+        "x": "https://x.com/ayush_tom/status/2134049942436225232",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          436,
+          12,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Figma Agent 实战：以视频参考制作动态降雪 Shader",
+        "category": "交互设计",
+        "author": "@miggi",
+        "when": "2026-12-19 04:28",
+        "summary": "作者以参考视频指导 Figma Agent 制作降雪 Shader 动效；是此前已报道的视频参考功能的新演示。适合网页氛围、景区宣传页、交互背景，建议用自有视频描述粒子大小、速度、循环、性能和减弱动效要求。",
+        "link": "https://x.com/miggi/status/2134023033774022704",
+        "x": "https://x.com/miggi/status/2134023033774022704",
+        "extra": "https://www.youtube.com/watch?v=cl7ZxdG6AUc",
+        "command": "",
+        "metrics": [
+          683,
+          12,
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
