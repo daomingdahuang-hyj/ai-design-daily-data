@@ -3542,5 +3542,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-20": {
+    "note": "北京时间12月19日09:56至12月20日09:56。AnyAPI 检索公开X帖子、ScrapeCreators 按原帖URL复核10条及五项互动快照；未访问登录态首页。浏览、点赞、回复加引用各做Min-Max归一化后等权排序，转发单列；不代表全站。原作者案例、技能能力和性能并非独立实测；Batuhan 独立技能页不可访问。",
+    "top": [
+      6,
+      1,
+      7
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Meng To 开源 Alderford 三维游戏的三项制作 Skill",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "2026年12月19日 20:03（北京时间）",
+        "summary": "作者报告用7天制作等距视角游戏，新增开源技能涉及 Three.js 特效、Tripo3D角色绑定与持续视觉验收。适合可交互文旅场景、角色动画与环境质感迭代。",
+        "link": "https://x.com/MengTo/status/2134258391199690925",
+        "x": "https://x.com/MengTo/status/2134258391199690925",
+        "extra": "https://github.com/MengTo/Skills#alderford-game-skills",
+        "command": "",
+        "metrics": [
+          113382,
+          2234,
+          129,
+          14,
+          121
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Figma Code Layers 实战：同一内容日历的两套可运行原型",
+        "category": "产品原型",
+        "author": "@rezkhere",
+        "when": "2026年12月19日 20:51（北京时间）",
+        "summary": "作者通过 Figma Agent 对现有日历制作拖拽网格与议程列表，发现并修复日期错位后提交代码供团队评审。属于带 #FigmaCreator 标签的新案例，不是新功能首发。",
+        "link": "https://x.com/rezkhere/status/2134270471852171493",
+        "x": "https://x.com/rezkhere/status/2134270471852171493",
+        "extra": "https://www.youtube.com/watch?v=ukY9Dvwm7Gc",
+        "command": "",
+        "metrics": [
+          13221,
+          145,
+          5,
+          1,
+          50
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "先做产品状态地图，再用 Claude 重新设计整个产品",
+        "category": "设计方法",
+        "author": "@hewarsaber",
+        "when": "2026年12月19日 16:26（北京时间）",
+        "summary": "先梳理全部页面、空状态、加载及错误状态，清理重复入口，再定义设计 Token 与组件规则，最后实现页面。适合复杂业务后台改版。",
+        "link": "https://x.com/hewarsaber/status/2134203754958213347",
+        "x": "https://x.com/hewarsaber/status/2134203754958213347",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          3896,
+          67,
+          8,
+          0,
+          6
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Claude 设计系统教程：从品牌文件或代码生成可复用规范",
+        "category": "设计系统",
+        "author": "@adocomplete",
+        "when": "2026年12月20日 04:00（北京时间）",
+        "summary": "将品牌资产、演示文件或代码库导入 Claude，生成并审查设计规范；已有 React 组件可以用 Claude Code /design-sync，需符合版本与方案要求。",
+        "link": "https://x.com/adocomplete/status/2134378240152141890",
+        "x": "https://x.com/adocomplete/status/2134378240152141890",
+        "extra": "https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design",
+        "command": "",
+        "metrics": [
+          1929,
+          29,
+          6,
+          0,
+          3
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Practical UI：DESIGN.md 与 Figma 真实组件协同生成界面",
+        "category": "设计系统",
+        "author": "@AdhamDannaway",
+        "when": "2026年12月19日 23:30（北京时间）",
+        "summary": "设计师以约会应用资料页展示 Agent 读取 DESIGN.md 并使用 Figma 组件的工作流；规范含颜色、字体、间距及组件规则，完整 DESIGN.md 属付费套装。",
+        "link": "https://x.com/AdhamDannaway/status/2134310286446174227",
+        "x": "https://x.com/AdhamDannaway/status/2134310286446174227",
+        "extra": "https://www.practical-ui.com/design-system/",
+        "command": "",
+        "metrics": [
+          1747,
+          13,
+          5,
+          0,
+          2
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Awesome Tested Design Skills：先看同题对照，再决定装哪个 Skill",
+        "category": "Skill",
+        "author": "@onchainnotes_",
+        "when": "2026年12月19日 20:22（北京时间）",
+        "summary": "社区推荐的开源技能评测目录；12月19日 README 显示929项测试、224项推荐、32项公开排除，提供使用与不使用 Skill 的对照与查询助手。目录自报数据非独立评测。",
+        "link": "https://x.com/onchainnotes_/status/2134263044922638648",
+        "x": "https://x.com/onchainnotes_/status/2134263044922638648",
+        "extra": "https://github.com/komako-workshop/awesome-tested-design-skills",
+        "command": "npx skills add komako-workshop/awesome-tested-design-skills",
+        "metrics": [
+          235,
+          8,
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Immersive Section Skill：用参考图生成可滚动的三维网页区块",
+        "category": "Skill",
+        "author": "@VullnetAdemaj",
+        "when": "2026年12月19日 21:31（北京时间）",
+        "summary": "设计资源分享帖推荐 Oversight Supply 的免费 Skill；根据参考图片和滚动叙事需求生成 3D 交互区块，可用于景区专题页与建筑案例展示。仓库确认支持 Codex 安装。",
+        "link": "https://x.com/VullnetAdemaj/status/2134280337882574913",
+        "x": "https://x.com/VullnetAdemaj/status/2134280337882574913",
+        "extra": "https://github.com/DanteboIz420/immersive-section-skill",
+        "command": "npx skills add DanteboIz420/immersive-section-skill",
+        "metrics": [
+          1410,
+          43,
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Smart Guides Skill：为编辑器增加精准吸附与智能对齐",
+        "category": "Skill",
+        "author": "@batukrskl",
+        "when": "2026年12月20日 05:41（北京时间）",
+        "summary": "作者演示边缘、中心、等距和尺寸吸附，缩放下保持屏幕像素阈值并支持快捷键；适合平面布局编辑器与可视化画布。技能独立网页未能核实，未提供安装命令。",
+        "link": "https://x.com/batukrskl/status/2134403690547347752",
+        "x": "https://x.com/batukrskl/status/2134403690547347752",
+        "extra": "https://itsbatu.com/skills/smart-guides/",
+        "command": "",
+        "metrics": [
+          564,
+          13,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Focus Flow Skill：键盘导航、焦点恢复与快捷键设计",
+        "category": "Skill",
+        "author": "@batukrskl",
+        "when": "2026年12月20日 05:35（北京时间）",
+        "summary": "作者演示对话框关闭后恢复焦点、列表导航、上下文快捷键、撤销与快捷键提示；适合高频操作后台和无障碍优化。技能独立网页未能核实。",
+        "link": "https://x.com/batukrskl/status/2134402164055507127",
+        "x": "https://x.com/batukrskl/status/2134402164055507127",
+        "extra": "https://itsbatu.com/skills/focus-flow/",
+        "command": "",
+        "metrics": [
+          330,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Resizable Panels Skill：让可拖拽分栏达到专业工作台体验",
+        "category": "Skill",
+        "author": "@batukrskl",
+        "when": "2026年12月20日 05:31（北京时间）",
+        "summary": "作者演示拖动分栏、吸附、折叠、双击重置、键盘操作及记忆宽度；适合多栏数据分析工作台。独立技能网页未能核实。",
+        "link": "https://x.com/batukrskl/status/2134401181011050943",
+        "x": "https://x.com/batukrskl/status/2134401181011050943",
+        "extra": "https://itsbatu.com/skills/resizable-panels/",
+        "command": "",
+        "metrics": [
+          135,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
