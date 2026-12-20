@@ -956,5 +956,130 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-20": {
+    "note": "北京时间2026-12-20。来源：优设文章、AI情报、热榜、细节猎人及9图；最新24小时优先，近7天补充，核查近14天后去重共6条。独立文章与12月19日遗漏快讯优先，其余快讯按优设情报热力值排序（不等同三指标综合评分）；缺失指标为null，快讯无独立优设链接，使用核验发布资料与优设频道链接。未本地实测。",
+    "top": [
+      2,
+      5,
+      1
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "专访摩根大通高级体验设计师：AI时代靠什么保持竞争力？",
+        "category": "设计方法",
+        "author": "程远（推荐）；受访者刘逸纯",
+        "when": "2026-12-20（约，页面显示9小时前）",
+        "summary": "以真实代码构建低保真原型，经用户测试迭代至高保真，再由工程师审查交付。适用于复杂B端产品和SaaS交互验证。",
+        "link": "https://www.uisdc.com/liu-yichun-qa",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          26,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Framer 正式上线 ChatGPT 插件",
+        "category": "设计工具",
+        "author": "Framer",
+        "when": "2026-12-17 发布；12-19 优设收录",
+        "summary": "在对话中创建和修改网页、复用组件、更新CMS并预览发布，保留Framer画布供精修。适合专业知识库及项目展示网站。",
+        "link": "https://www.framer.com/updates",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Recraft 接入 Kling 4.5 Preview 与 PixVerse V7",
+        "category": "动效与3D",
+        "author": "Recraft",
+        "when": "2026-12-16 发布；12-19 优设收录",
+        "summary": "在同一视觉工作台将静态素材转为视频，PixVerse V7支持最长60秒、最高1440p及最多30个参考素材。适合宣传片及动画样片。",
+        "link": "https://feedback.recraft.ai/announcements/new-models-kling-45-preview-and-pixverse-v7",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "腾讯混元 Hy ASR 3.0 正式版",
+        "category": "设计工具",
+        "author": "腾讯混元",
+        "when": "2026-12-14 发布；12-16 优设收录",
+        "summary": "强化方言、噪声环境及专业热词的语音识别，适合专家访谈、项目现场语音记录及视频字幕。具体接口版本须核实。",
+        "link": "https://www.ithome.com/1/041/750.htm",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Figma 升级设计规范管理：Agent 与 MCP 批量维护",
+        "category": "设计系统",
+        "author": "Figma",
+        "when": "2026-12-16 发布；12-17 优设收录",
+        "summary": "在编辑器或通过Agent维护规范，也可借助MCP批量增删改；规范需随组件库发布后供Agent使用。适合统一设计与代码交付标准。",
+        "link": "https://www.figma.com/release-notes/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Canva Dream Lab 升级：整合15款以上图像、视频和音频模型",
+        "category": "设计工具",
+        "author": "Canva",
+        "when": "2026-12-16 发布；12-18 优设收录",
+        "summary": "同一工作区生成和比较多模型素材，使用预设流程，并在Canva编辑器中继续剪辑和品牌适配。适合宣传片分镜、PPT配图及营销素材。",
+        "link": "https://www.canva.com/newsroom/news/dream-lab-video-generation/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
