@@ -3743,5 +3743,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-21": {
+    "note": "北京时间12月20日09:57至12月21日09:57为主，7条近24小时；3条扩展至近7天。公开X账号/搜索索引发现候选，ScrapeCreators逐条复核原帖ID及五项指标。X首页不可访问，AnyAPI本轮无结果。浏览、点赞、回复与引用之和分别Min-Max归一化后等权排名，转发单列；指标为采集时快照，未覆盖全站。已核对历史归档。第三方实测、广告及作者自述均未独立复测。",
+    "top": [
+      3,
+      1,
+      6
+    ],
+    "items": [
+      {
+        "title": "Meng To 开源 Rain Hollow 三项 Three.js 技能：视频转动画、程序化空间与交互逻辑",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "2026-12-20 18:28（北京时间）",
+        "summary": "在昨日 Alderford 技能之外，新增 Rain Hollow 三项技能：Game Bosses、Video to Animations、Procedural Dungeons。把参考视频拆成可复现的动作时间线，并测试程序化场景路线。可用于空间互动原型及三维角色动作；不代表已解决写实渲染。",
+        "link": "https://github.com/MengTo/Skills#rain-hollow",
+        "x": "https://x.com/MengTo/status/2134596906563280927",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          63039,
+          820,
+          51,
+          11,
+          58
+        ],
+        "score": 100,
+        "rank": 1
+      },
+      {
+        "title": "Framer 演示 Notion 产品路线图自动转 CMS 草稿并交给 Slack 评审",
+        "category": "实战案例",
+        "author": "@framer",
+        "when": "2026-12-17 02:37（北京时间）",
+        "summary": "将 Notion 已交付事项转成网站更新草稿，并通知 Slack 团队审核。需要配置连接器、CMS 集合与权限；这是既有自动化的新官方实操演示，不是新功能首发。",
+        "link": "https://www.framer.com/blog/automations-and-connectors/",
+        "x": "https://x.com/framer/status/2133270301198676362",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          6892,
+          56,
+          7,
+          2,
+          7
+        ],
+        "score": 10.75,
+        "rank": 2
+      },
+      {
+        "title": "Better Design：内置布局、交互和无障碍验证的开源设计 Skill",
+        "category": "Skill",
+        "author": "@samsom32450",
+        "when": "2026-12-20 09:09（北京时间）",
+        "summary": "社区推荐 Moddingflow 的 MIT 开源项目。包含 DESIGN.md 模板、布局几何检查、键盘和动效测试；适用于 Codex、Claude Code、Cursor。安装前审查源码，在独立项目验证，不需要 Skill 自带 API Key。",
+        "link": "https://github.com/Moddingflow/better-design",
+        "x": "https://x.com/samsom32450/status/2134456013151777157",
+        "extra": "",
+        "command": "npx skills add Moddingflow/better-design --skill better-design --agent codex",
+        "metrics": [
+          1033,
+          10,
+          8,
+          2,
+          0
+        ],
+        "score": 6.32,
+        "rank": 3
+      },
+      {
+        "title": "Paper 创始人提出 MCP 成本与设计质量联合评测方法",
+        "category": "设计方法",
+        "author": "@stephenhaney",
+        "when": "2026-12-21 02:15（北京时间）",
+        "summary": "作者在讨论中指出其所回应的测试中 Paper 大量 token 属于缓存读取，并解释反复截图是为了视觉检查。建议固定任务同时比较实际费用、速度与人工盲评质量；数据是作者对单次测试的解释，未独立复测。",
+        "link": "https://x.com/stephenhaney/status/2134744657737466060",
+        "x": "https://x.com/stephenhaney/status/2134714313504182383",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          118,
+          5,
+          2,
+          1,
+          1
+        ],
+        "score": 1.87,
+        "rank": 4
+      },
+      {
+        "title": "Batuhan：用 Skill 管理非视觉 UX 规则，而不是只管理组件样式",
+        "category": "设计方法",
+        "author": "@batukrskl",
+        "when": "2026-12-21 00:18（北京时间）",
+        "summary": "作者指出组件库无法充分约束沟通语气、大小写、百分号位置等非视觉规范。可为复杂后台建立 UX-COPY、数字格式和交互行为规则，并对多个页面执行一致性审计。",
+        "link": "https://x.com/batukrskl/status/2134684863844290764",
+        "x": "https://x.com/batukrskl/status/2134684863844290764",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          1481,
+          25,
+          0,
+          0,
+          0
+        ],
+        "score": 1.79,
+        "rank": 5
+      },
+      {
+        "title": "Vallager 分享从产品研究到 UX QA Tracker 与可交互交付的工作流",
+        "category": "设计方法",
+        "author": "@Vallagers",
+        "when": "2026-12-21 09:04（北京时间）",
+        "summary": "作者使用 Claude 与图像模型，将需求、PRD、品牌和 UI 设计系统、多个原型、QA 追踪器及可点击的交付说明串起来。建议在独立页面建立问题编号、前后对比和组件关联，未公开安装包。",
+        "link": "https://x.com/Vallagers/status/2134817141564289396",
+        "x": "https://x.com/Vallagers/status/2134817141564289396",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          58,
+          1,
+          1,
+          0,
+          0
+        ],
+        "score": 0.6,
+        "rank": 6
+      },
+      {
+        "title": "Decision Receipt Kit：将 Agent 未经说明的产品实现决策纳入提交审查",
+        "category": "Agent",
+        "author": "@hikariraina",
+        "when": "2026-12-21 09:55（北京时间）",
+        "summary": "开发者介绍用 Git 提交钩子和差异检查要求关键变更附带决策记录，并核验代码与总结是否一致。适用于权限、账单、异常处理等业务交互背后的规则。工具包未公开下载，不能确认安装或效果。",
+        "link": "https://openai.com/index/human-oversight-of-ai-research/",
+        "x": "https://x.com/hikariraina/status/2134830105323085940",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          17,
+          1,
+          1,
+          0,
+          0
+        ],
+        "score": 0.58,
+        "rank": 7
+      },
+      {
+        "title": "Vibecode 分享 SwiftUI 社区 App 全流程原型提示词与可重复演示脚本",
+        "category": "产品原型",
+        "author": "@vibecodeapp",
+        "when": "2026-12-20 19:27（北京时间）",
+        "summary": "公开社区聊天 App 原型的详细规格，包括设计 Token、固定测试数据、导航、消息状态、弹窗动效和按绝对时间执行的演示脚本。可借鉴稳定复现复杂交互的方法；为本地演示，不是完整生产后端。",
+        "link": "https://www.vibecodeapp.com/s/cmxvqz9yl000007hqjkzudyxl",
+        "x": "https://x.com/vibecodeapp/status/2134611759453327852",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          796,
+          0,
+          0,
+          0,
+          0
+        ],
+        "score": 0.41,
+        "rank": 8
+      },
+      {
+        "title": "Cash Desk：Three.js 与 GSAP 把账单变成交互式三维财务看板",
+        "category": "实战案例",
+        "author": "@AnshMehraaa",
+        "when": "2026-12-21 00:23（北京时间）",
+        "summary": "作者公开从数据核对、视觉方向、分类容器、按时间播放消费动画到交互验收的完整提示词。自报成本835印度卢比、耗时30分钟，未经复测。建议只用模拟或脱敏数据测试，并保留传统图表和无障碍替代。",
+        "link": "https://threejs.org/",
+        "x": "https://x.com/AnshMehraaa/status/2134686133187719402",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          230,
+          1,
+          0,
+          0,
+          0
+        ],
+        "score": 0.15,
+        "rank": 9
+      },
+      {
+        "title": "Figma Code Layers 实战：把新项目案例添加到已有作品集网站",
+        "category": "实战案例",
+        "author": "@sianottedesign",
+        "when": "2026-12-18 23:20（北京时间）",
+        "summary": "作者展示让 Figma Agent 与 Code Layers 更新现有作品集的案例，帖子标注广告合作。适合用既有组件和真实内容测试网站小步迭代；没有公开完整源码，未验证发布效果。",
+        "link": "https://www.figma.com/release-notes/",
+        "x": "https://x.com/sianottedesign/status/2133945494326087973",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          64,
+          2,
+          0,
+          0,
+          0
+        ],
+        "score": 0.11,
+        "rank": 10
+      }
+    ],
+    "supplement": []
   }
 }
