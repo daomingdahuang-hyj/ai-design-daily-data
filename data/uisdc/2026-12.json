@@ -1081,5 +1081,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-21": {
+    "note": "优设网全部文章、细节猎人、AI情报、优设9图及行业新闻。北京时间2026-12-21；5条近24小时文章/案例，4条12月21日优设收录的近7天快讯，1条近14天交互案例。文章按点赞量排序，交互案例与快讯按相关性分组；缺少完整浏览/点赞/评论指标，不计算综合分，缺失记null。日期据相对发布时间估算者已注明。快讯使用官方链接补充核验，优设频道：https://www.uisdc.com/news 。与当前月份归档及近期日报去重，不转载全文。",
+    "top": [
+      1,
+      3,
+      7
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "不懂建模也能做3D大片？揭秘GPT-6.3 Astra复原圆明园的完整工作流！",
+        "category": "动效与3D",
+        "author": "数字生命卡兹克",
+        "when": "2026-12-21（约，优设显示7–8小时前）",
+        "summary": "使用Codex与Blender建立三维制作管线：实例化、共享资产、资源调度、自动化检查以及分级预览和正式渲染。作者报告单场景采样阶段内存由33GB降至2GB，属于个案。适合历史空间复原、动画IP和建筑漫游。",
+        "link": "https://www.uisdc.com/astra-yuanmingyuan-workflow",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          33,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "迫真打字油印体！一款兼具机械感与手写感的中文字体",
+        "category": "设计资源",
+        "author": "特里王（字体作者）；字体猎人（优设推荐）",
+        "when": "2026-12-21（约）",
+        "summary": "将打字机字形和手写字形组合成复古档案风格。原文称可免费商用，但禁止单独或打包出售字体素材，部分字形不适合规范用字场景。适合历史文化展览、老街视频和复古海报。",
+        "link": "https://www.uisdc.com/daziyouyinti-font",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          19,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "我用1张图让AI搓出3D世界，看完你也能造一个！",
+        "category": "动效与3D",
+        "author": "AI星踪岛",
+        "when": "2026-12-21（约）",
+        "summary": "通过参考图、程序化几何、真实PBR贴图及HDR环境光创建浏览器三维场景，结合多视角截图与子Agent分工迭代。原文提供提示词和资料包，适合建筑漫游、文旅交互原型和场景美术验证。",
+        "link": "https://www.uisdc.com/instant-3d-world",
+        "x": "",
+        "extra": "https://polyhaven.com/",
+        "command": "",
+        "metrics": [
+          null,
+          12,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "品牌视觉怎么结合业务？拆解 Gemini 沉浸式画廊设计！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-21（约）",
+        "summary": "将创意作品、主题背景和可复用提示词整合进首页及画廊，让用户从浏览作品直接进入创作。优设评分9.0，3人评分，不属于点赞数。适合设计灵感库和AI产品上手引导。",
+        "link": "https://www.uisdc.com/hunter/0221692710.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "截图发社交平台总暴露隐私？OPPO 这项功能值得一学！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-20（约）",
+        "summary": "截屏时可自动隐藏状态栏和导航栏，减少裁剪操作与部分隐私泄露风险。优设评分9.5，3人评分，页面提示1条评论。适合产品截图、报表分享和设计评审；并非完整脱敏功能。",
+        "link": "https://www.uisdc.com/hunter/0221692665.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "ChatGPT Skydive登陆Windows，Plus用户限时体验",
+        "category": "Agent",
+        "author": "OpenAI",
+        "when": "2026-12-18（官方更新）；2026-12-21（优设收录）",
+        "summary": "语音或文字指导AI操作桌面应用，Windows版已开放；符合条件的Plus及Business Standard用户可在活动结束前每周免费体验默认速度1小时。适合软件学习、设计走查及PPT操作。",
+        "link": "https://openai.com/index/meet-skydive/",
+        "x": "",
+        "extra": "https://help.openai.com/de-de/articles/20001753-skydive-holiday-promo",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Dive Makeup：轻量桌面AI指导工具与MCP",
+        "category": "MCP",
+        "author": "web-casa",
+        "when": "2026-12-17（项目发布）；2026-12-21（优设收录）",
+        "summary": "开源项目提供语音交互、屏幕标注、默认只读的指导模式和MCP接口，支持自选模型。适合专业软件教学、设计走查和桌面Agent试验；项目早期，权限及兼容性需核查。约30MB为报道中的应用体积，并非实测运行内存。",
+        "link": "https://github.com/web-casa/divemakeup",
+        "x": "",
+        "extra": "https://www.notebookcheck.net/New-open-source-OpenAI-Skydive-alternative-is-just-30-MB-runs-natively-on-Mac-and-Windows.1482396.0.html",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Meta Muse Glimmer 1.5：本地多模态Agent模型",
+        "category": "Agent",
+        "author": "Meta",
+        "when": "2026-12-18（官方发布）；2026-12-21（优设收录）",
+        "summary": "30B稠密多模态模型，可处理图像和视频，支持本地代码与Agent工作流。官方称采用4位KV缓存量化时，32GB内存可支持百万词元上下文；实际资源和速度依配置而异。适合本地设计资料理解与代码审查。",
+        "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Anthropic开源Rattle：面向AI编程的形式化验证研究",
+        "category": "Skill",
+        "author": "Anthropic",
+        "when": "2026-12-17（公开发布）；2026-12-21（优设收录）",
+        "summary": "Rust风格研究语言通过函数契约和形式化证明验证程序性质，并配套Agent技能。适合研究AI代码质量保证；未经过安全审计、不维护，不适合直接投入生产。",
+        "link": "https://github.com/anthropics/rattle",
+        "x": "",
+        "extra": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "还在靠标题党骗点击？小红书靠评论晒图造出第二理由！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-13（近14天补充）",
+        "summary": "在信息流中展示评论区晒图参与情况，使用户在点击前理解社区讨论的内容价值。优设评分9.0，3人评分，页面提示1条评论。适合案例库、社区及设计资讯卡片。",
+        "link": "https://www.uisdc.com/hunter/0221692155.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
