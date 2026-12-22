@@ -3954,5 +3954,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-22": {
+    "note": "2026-12-22 北京时间；检索范围12月21日09:41至22日09:41，全部条目为近24小时。公开X检索（AnyAPI）与ScrapeCreators逐条原帖ID和互动指标核验，指标为采集快照，未访问X登录态首页、不代表全站。浏览、点赞、讨论（回复+引用）Min-Max归一化等权排序；转发单列。已与本月历史原帖去重。未对第三方技能安装实测；部分外链未独立打开。Cinetic安装命令及Framer MCP官方资料经公开网页核实。",
+    "top": [
+      5,
+      6,
+      1
+    ],
+    "items": [
+      {
+        "title": "Meng To：用二维图层、深度图与 Shader 制作沉浸式网页",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "2026-12-21 11:59（北京时间）",
+        "summary": "作者用 Astra 6.3 与 Figma Weave 生成布局、图层及深度图，在 Blender 中布光并结合动画 Shader 制作落地页。适合文旅专题网页、空间展示及低成本 2.5D 动效试验；先生成分层资产和深度图，再设计光影、视差与动画。原帖附工作流，未独立复测。",
+        "link": "https://x.com/MengTo/status/2134861308743012605",
+        "x": "https://x.com/MengTo/status/2134861308743012605",
+        "extra": "https://app.weavy.ai/flow/ziYWkTGjaKqR3RQFMmmTxZ",
+        "command": "",
+        "metrics": [
+          7094,
+          62,
+          18,
+          0,
+          3
+        ],
+        "rank": 1
+      },
+      {
+        "title": "Framer MCP 正式进入 Antigravity Marketplace",
+        "category": "MCP",
+        "author": "@framer",
+        "when": "2026-12-22 01:43（北京时间）",
+        "summary": "Framer 官方宣布 MCP 可在 Antigravity Marketplace 获取，连接后可创建、编辑和管理 Framer 网站。适合现有站点迭代，先安装并授权 Framer，再提供项目链接、在分支内修改并审核。此次新增的是集成渠道，而非首次发布 MCP。",
+        "link": "https://x.com/framer/status/2135068718590005297",
+        "x": "https://x.com/framer/status/2135068718590005297",
+        "extra": "https://github.com/framer/agent-plugins",
+        "command": "",
+        "metrics": [
+          3387,
+          70,
+          10,
+          1,
+          4
+        ],
+        "rank": 2
+      },
+      {
+        "title": "AR 多 Agent 工作台：手势和语音替代传统聊天输入",
+        "category": "产品原型",
+        "author": "@simonleon_xr",
+        "when": "2026-12-22 00:42（北京时间）",
+        "summary": "作者使用 Specs 展示可通过语音和手势与多个 AI Agent 沟通的原型，分别映射到各 Agent 的会话。适合研究空间交互、意图路由和多助手界面；原帖为周末原型演示，不代表已上市的完整产品。",
+        "link": "https://x.com/simonleon_xr/status/2135053343789609110",
+        "x": "https://x.com/simonleon_xr/status/2135053343789609110",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          2642,
+          64,
+          8,
+          3,
+          7
+        ],
+        "rank": 3
+      },
+      {
+        "title": "Figma Agent 从真实设计系统生成界面，再转为可点击代码原型",
+        "category": "实战案例",
+        "author": "@janm_uiux",
+        "when": "2026-12-22 01:42（北京时间）",
+        "summary": "设计师分享实际工作流程：让 Figma Agent 基于已有设计系统生成画面，再将界面转换为团队可以真实操作的代码原型，减少在静态稿和开发之间的往返。适合已有组件库的 SaaS 功能验证；这是新增实操案例，非功能首发。",
+        "link": "https://x.com/janm_uiux/status/2135068403811360899",
+        "x": "https://x.com/janm_uiux/status/2135068403811360899",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          2948,
+          47,
+          7,
+          0,
+          6
+        ],
+        "rank": 4
+      },
+      {
+        "title": "Clay 团队的 /designer-mode：把 UI 微调变成易审核的小型 PR",
+        "category": "Skill",
+        "author": "@tisebuilds",
+        "when": "2026-12-22 01:45（北京时间）",
+        "summary": "作者总结约50次 UI 微调 PR 后，团队将设计师的工作习惯封装成内部 Skill：禁止越界改动后端、状态与核心设计系统 API，单个界面 PR 控制在约400行，检查意外修改，附 Playwright 前后截图，处理 AI 审查意见。可借鉴到 SaaS UI 迭代与验收；未公开安装包。",
+        "link": "https://x.com/tisebuilds/status/2135069115324748057",
+        "x": "https://x.com/tisebuilds/status/2135069115324748057",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          1228,
+          40,
+          7,
+          0,
+          0
+        ],
+        "rank": 5
+      },
+      {
+        "title": "Cinetic v3：面向 Codex 与 Claude Code 的代码原生动效制作 Skill",
+        "category": "Skill",
+        "author": "@OBAxbt",
+        "when": "2026-12-22 01:22（北京时间）",
+        "summary": "新版 Cinetic Studio 提供脚本、动画、音乐同步、节奏检查及导出验证，并交付可编辑源码。适合产品功能演示、政策机制动画与知识视频。官方 README 已确认独立 Skill 安装命令；本地渲染依赖 Python 3.10+、FFmpeg 及相关可选库。原帖为社区分享，非作者首发。",
+        "link": "https://x.com/OBAxbt/status/2135063408009523654",
+        "x": "https://x.com/OBAxbt/status/2135063408009523654",
+        "extra": "https://github.com/Leonxlnx/cinetic",
+        "command": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+        "metrics": [
+          956,
+          21,
+          10,
+          0,
+          2
+        ],
+        "rank": 6
+      },
+      {
+        "title": "Figma Linter：让 Claude 自查并修复不符合规范的设计稿",
+        "category": "设计系统",
+        "author": "@alexandrejoly",
+        "when": "2026-12-21 22:16（北京时间）",
+        "summary": "作者发现不断增加提示词仍会违反规则，于是把设计约束转换为可执行的 Figma Linter，让 Claude 自动检查并修复自己的画面。适合团队设计 Token 和组件规则治理，建议先从间距、颜色、组件复用三类确定性规则做试验。原帖链接到详细文章；未验证独立安装包。",
+        "link": "https://x.com/alexandrejoly/status/2135016625426354340",
+        "x": "https://x.com/alexandrejoly/status/2135016625426354340",
+        "extra": "https://x.com/i/article/2135005848573190144",
+        "command": "",
+        "metrics": [
+          414,
+          5,
+          3,
+          0,
+          1
+        ],
+        "rank": 7
+      },
+      {
+        "title": "design-ui：先确认艺术指导，再让 AI 编写页面",
+        "category": "Agent",
+        "author": "@lydra28",
+        "when": "2026-12-21 22:00（北京时间）",
+        "summary": "作者开源 UI 设计 Agent，输入设计灵感后先提出简短的艺术指导，等待确认才进入实现。这种审批节点适合减少网页视觉方向反复返工。仓库名称来自原帖配图；本次未能打开仓库确认安装方法。",
+        "link": "https://x.com/lydra28/status/2135012415859261821",
+        "x": "https://x.com/lydra28/status/2135012415859261821",
+        "extra": "https://github.com/Lydra28/design-ui",
+        "command": "",
+        "metrics": [
+          82,
+          4,
+          2,
+          0,
+          1
+        ],
+        "rank": 8
+      },
+      {
+        "title": "Huekern：让设计 MCP 与真实页面检查器协同工作",
+        "category": "MCP",
+        "author": "@crackdfelix",
+        "when": "2026-12-21 23:00（北京时间）",
+        "summary": "开发者展示将设计参考与可执行规则交给编码 Agent，再通过本地 check_design 检查实际网页的工作流。作者自报演示从1项失败、4项警告降至0项，未独立复测；适合研究 AI 页面验收，官方安装方式及完整规则数尚未独立核实。",
+        "link": "https://x.com/crackdfelix/status/2135027516796715206",
+        "x": "https://x.com/crackdfelix/status/2135027516796715206",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          3,
+          0,
+          1,
+          0,
+          0
+        ],
+        "rank": 9
+      },
+      {
+        "title": "单消息 AI 交互原型：用任务聚焦界面替代长聊天流",
+        "category": "交互设计",
+        "author": "@MarjeKikas",
+        "when": "2026-12-22 03:31（北京时间）",
+        "summary": "作者提出不必将自然语言界面等同于无限滚动的聊天记录，并制作了单消息界面原型：一次呈现一条消息、底部保留输入框。适合探索聚焦任务的 AI 咨询工作台；需进一步验证用户能否回看上下文及处理长任务，在线原型链接来自原帖，未实测。",
+        "link": "https://x.com/MarjeKikas/status/2135095812275528138",
+        "x": "https://x.com/MarjeKikas/status/2135095812275528138",
+        "extra": "https://one-message-words-as-the-main-interface-ues2.pages.grok.bot/",
+        "command": "",
+        "metrics": [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 10
+      }
+    ],
+    "supplement": []
   }
 }
