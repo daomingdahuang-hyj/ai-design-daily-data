@@ -1282,5 +1282,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-22": {
+    "note": "来源：优设文章、细节猎人、行业新闻及2026-12-22 AI情报（https://www.uisdc.com/news）；北京时间12月22日上午检索，优先近24小时，百度Skill为12月8日发布、今日收录的14天内补充。文章日期按页面相对时间估计。独立文章按已显示点赞降序，缺少可比数据的案例及快讯随后按应用价值排序；浏览量及可靠评论总数未取得，不计算三指标综合分，缺失为null，页面评论提示不作为可靠总数。快讯链接为核实的官方发布资料，非独立优设详情。未实测工具；不强行凑数。",
+    "top": [
+      3,
+      1,
+      5
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Apple设计总监：如何把你的AI修炼成世界一流的设计师？",
+        "category": "设计方法",
+        "author": "Ant Design 元尧（推荐；原作者 Anshu Chimala）",
+        "when": "2026-12-22（约，页面相对时间）",
+        "summary": "从创意发散、设计定义到交付，使用独立评审Agent基于截图和参考图评估视觉差距，再迭代代码、专业生图与动效，最后去除冗余装饰。适合网页、UI和设计质检流程。",
+        "link": "https://www.uisdc.com/vibe-coding-expansion",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          30,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "从 GPT-6.3 Astra 看AI的长期趋势，设计师该如何应对？",
+        "category": "设计方法",
+        "author": "彩云Sky",
+        "when": "2026-12-22（约）",
+        "summary": "作者讨论建模、动效和软件制作成本下降后的竞争变化：标准产出不再稀缺，真实需求、体验和创意判断更重要。适合设计团队规划AI能力与产品研究方向；属于作者观点。",
+        "link": "https://www.uisdc.com/big-software-era",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          26,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "别再手动截图了！分享一套AI自动采集设计灵感的工作流",
+        "category": "Skill",
+        "author": "CE青年",
+        "when": "2026-12-22（约）",
+        "summary": "开源技能结合浏览器操作，采集官网及产品任务路径的界面和交互状态，按模块保存截图并生成Markdown分析记录。适用于竞品分析、设计灵感库和UX审查。仅采集有权访问的页面，并人工复核脱敏；安装指令来自优设原文，未实际安装。",
+        "link": "https://www.uisdc.com/web-inspiration-capture",
+        "x": "",
+        "extra": "",
+        "command": "npx skills add youthce/ce-web-inspiration-capture",
+        "metrics": [
+          null,
+          21,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "资讯/神器/素材全都有！2026年12月设计周刊来啦",
+        "category": "设计资源",
+        "author": "张老三",
+        "when": "2026-12-22（约）",
+        "summary": "汇集设计行业报告、UX文章、品牌案例及年度报告灵感资源。作者维护的年度报告图库支持按年份和应用对比，适合数据叙事、年报设计和产品体验复盘。",
+        "link": "https://www.uisdc.com/cctv-gala-visual",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          20,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "腾讯混元 Hy Image3.5 正式版发布！专业生图模型格局迎来变化",
+        "category": "设计工具",
+        "author": "优设行业新闻（未显示署名）",
+        "when": "2026-12-21晚（约；模型12月17日发布）",
+        "summary": "文章实测批注图局部修改、多轮编辑、透明背景、系列IP海报，以及结合WorkBuddy生成深度和法线等素材制作互动网页。适合品牌IP延展、商品图及2.5D网页制作；性能为文章案例，非独立测评。",
+        "link": "https://www.uisdc.com/hangye/hy-image",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          1,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "AI 时代 GUI 会不会消亡？Claude 桌面小组件给出新答案",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-22（约）",
+        "summary": "案例讨论将AI临时生成的工具变成手机桌面可长期使用的小组件，减少反复寻找对话和重新输入指令的成本。适合高频数据看板、快捷工作流及生成式界面设计。优设页面显示9分、2人评分；评论模板计数未作为可靠指标。",
+        "link": "https://www.uisdc.com/hunter/0221692789.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：对话式3D建模",
+        "category": "动效与3D",
+        "author": "Anthropic",
+        "when": "2026-12-21官方发布；12月22日优设收录",
+        "summary": "两款模型提升编程与专业工作能力，Opus强化空间理解、三维模型及可视化。新3D Builds测试功能可用于草图转可编辑模型及打印原型，适合产品结构探索；正式制造仍需工程验证。",
+        "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Seedance 2.6 正式开放 API",
+        "category": "设计工具",
+        "author": "字节跳动 / BytePlus",
+        "when": "2026-12-21官方文档更新；12月22日优设收录",
+        "summary": "官方确认正式版已开放在线试用及API，支持文本、首尾帧、多模态参考生成、编辑与延长，单次最长30秒；Flash尚未开放。适合视频分镜及自动化视频制作。这是此前预告之后的实质开放更新。",
+        "link": "https://console.byteplus.com/ark/region%3Aap-southeast-1/docs/seedance-2-5-and-2-6",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Google Antigravity 正式推出 Android 和 iOS 客户端",
+        "category": "Agent",
+        "author": "Google Antigravity 团队",
+        "when": "2026-12-21官方发布；12月22日优设收录",
+        "summary": "通过移动端统一查看本地或远程Agent的任务进度、审阅结果并实时指导执行。适合移动端管理网页开发、设计原型迭代及多Agent协作。",
+        "link": "https://antigravity.google/blog/antigravity-mobile/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "百度收录 Skill：Agent创作网页的搜索诊断与提交",
+        "category": "Skill",
+        "author": "百度搜索资源平台",
+        "when": "2026-12-08官方公告；12月22日优设收录（14天内补充）",
+        "summary": "面向Agent生成的HTML资源，提供搜索友好性诊断、优化建议和授权上报。适合AI网页及公开工具的搜索可发现性优化；提交不保证收录或排名，传统站点应走常规通道。",
+        "link": "https://ziyuan.baidu.com/wiki/3570",
+        "x": "",
+        "extra": "https://ziyuan.baidu.com/webopen/index",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
