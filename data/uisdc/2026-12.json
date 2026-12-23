@@ -1483,5 +1483,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-23": {
+    "note": "北京时间2026-12-23 10时检索，优先近24小时优设首页、细节猎人、AI情报及行业新闻；相对时间仅为估算。两条快讯以官方论文或公告核验，优设入口：https://www.uisdc.com/news 。独立文章按可见点赞降序，其他按类别、时效及应用价值排列，非三指标综合排名。浏览与可靠评论总数未取得，留null；猎人页面提示评论分别1、2、1条，但评论列表未独立验证，故不作为可靠指标。Lovart为品牌推广。与历史归档去重，Seedance为独立实测而非重复API发布。未进行本地实测。",
+    "top": [
+      3,
+      5,
+      9
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "超多案例！OpenAI发布最强模型GPT-Ada",
+        "category": "动效与3D",
+        "author": "数字生命卡兹克",
+        "when": "约2026-12-22至23（页面相对时间）",
+        "summary": "文章介绍Voyager合作计划及GPT-Ada在可编辑三维场景、角色动画和游戏原型上的展示案例。当前面向特定合作伙伴，并非公众可用工具；可参考其三维创作流程，不应视为已可试用的能力。",
+        "link": "https://www.uisdc.com/ada-access-divide",
+        "x": "",
+        "extra": "https://openai.com/index/voyager/",
+        "command": "",
+        "metrics": [
+          null,
+          33,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "AI桌宠杀疯了！80后小哥用Codex搓出爆款桌面猫，网友抢着要",
+        "category": "实战案例",
+        "author": "AI星踪岛",
+        "when": "约2026-12-23凌晨",
+        "summary": "拆解Comnyang像素桌宠，通过键鼠行为反馈、任务完成通知与角色动效提供陪伴体验。原文附轻量网页原型创作思路，适合研究Agent状态可视化、桌面小组件和独立产品试制。",
+        "link": "https://www.uisdc.com/codex-desktop-cat",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          24,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "深度实测！用Seedance 2.6拍动作短片，效果出乎意料！",
+        "category": "动效与3D",
+        "author": "Wincy_Fu",
+        "when": "约2026-12-23凌晨",
+        "summary": "作者用角色参考图和分段叙事测试复杂运镜、动作连续性、跨画风角色一致性与音画表现。与此前API发布资讯不同，这是独立实测案例，可借鉴到动画短片和分镜测试；效果为作者体验。",
+        "link": "https://www.uisdc.com/seedance-action-test",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          18,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "赖江湖墨暖圆书：圆润自然的手写字体",
+        "category": "设计资源",
+        "author": "字体猎人",
+        "when": "约2026-12-23凌晨",
+        "summary": "手写圆体适合文创包装、生活方式海报和温暖风格的视频字幕。优设转载作者授权说明，个人和企业可免费使用，不得擅自改编再发行或倒卖。非AI工具，作为视觉资源收录。",
+        "link": "https://www.uisdc.com/lai-jianghu-font",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          16,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "刷小红书发现点点新玩法，它把评论区蹲后续做成了 AI 助手！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-23上午",
+        "summary": "利用评论和笔记上下文理解用户想持续关注的具体事项，并提供AI跟进入口。可借鉴到项目进展订阅、情报监控及知识库提醒。",
+        "link": "https://www.uisdc.com/hunter/0221692926.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "输入框的大面积留白怎么用？Google AI Studio 拿来放彩蛋打冰球了！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-23上午",
+        "summary": "案例利用空闲输入区的矩形形态设计结冰与滑冰微动效，在低干扰场景中增加趣味。可借鉴到AI工具空状态、节日动效和品牌细节。",
+        "link": "https://www.uisdc.com/hunter/0221692886.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "从地球图标到城市风光，拆解语言切换背后的情绪价值！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-22（页面显示21小时前）",
+        "summary": "UI Library以文字翻页和城市风光动效呈现语言切换，结合低频操作与情绪反馈。适合国际化网站、城市文化展示的微交互研究。非AI交互案例。",
+        "link": "https://www.uisdc.com/hunter/0221692847.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "一张白底图完成上新！Lovart 视频智能体助力电商内容快速落地",
+        "category": "设计工具",
+        "author": "Lovart（品牌推广）",
+        "when": "约2026-12-22晚至23凌晨",
+        "summary": "品牌案例展示单张商品图生成主图、详情页、短视频和活动物料，并可对配音和音乐局部调整。适合多渠道营销素材生产；一致性和实际成本仍需独立测试。",
+        "link": "https://www.uisdc.com/hangye/lovart-agent",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "腾讯混元 Hy World 3：可漫游、可编辑的三维世界",
+        "category": "动效与3D",
+        "author": "腾讯混元 HyWorld Team",
+        "when": "2026-12-21论文；12-22发布；12-23优设收录",
+        "summary": "通过全景及多视角生成、三维重建和Agent场景编辑构建可探索环境，并整合可编辑网格资产。适合建筑漫游、空间概念原型和动画场景试制；不等同于测绘级模型。",
+        "link": "https://arxiv.org/abs/2612.34622",
+        "x": "",
+        "extra": "https://3d-models.hunyuan.tencent.com/world/",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Meta Muse Network：个人Agent之间的授权协作",
+        "category": "Agent",
+        "author": "Meta",
+        "when": "2026-12-21官方发布；12-23优设收录",
+        "summary": "允许可信用户的个人助手协商任务、日历和共享空间，通过用户控制连接、共享内容与批准操作。适合研究跨账户协作、团队协调和Agent权限设计。",
+        "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
