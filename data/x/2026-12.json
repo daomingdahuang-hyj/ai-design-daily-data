@@ -4155,5 +4155,206 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-23": {
+    "note": "北京时间2026-12-23 09:38前后检索；主要范围12月22日09:38至12月23日09:38，曼哈顿三维案例发表于12月22日06:58，扩展至近7天。X首页不可访问，通过公开搜索索引及AnyAPI发现候选，再由ScrapeCreators逐条核实帖子ID、账号、原文、日期与五项互动指标（采集快照；部分来源缓存最长1日）。浏览量、点赞及讨论量（回复+引用）分别Min-Max归一化等权计算；转发单列。仅代表候选相对热度，不覆盖全站；三维曼哈顿高互动导致其余相对得分压缩。已按原帖ID与历史归档去重，工具未实际安装。Open Artifacts、Create UI、Jitter、Framer及OP Studio另参考公开资料。",
+    "top": [
+      1,
+      4,
+      6
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "100多个 Claude Agent 制作可骑行的三维曼哈顿",
+        "category": "动效与3D",
+        "author": "@anmoltukrel",
+        "when": "2026-12-22 06:58",
+        "summary": "Anthropic 研究员展示用逾百个 Opus 5.6 Agent 复建可在浏览器骑行探索的曼哈顿。适合研究城市三维交互、任务分解、通行测试与加载性能优化；作者案例规模较大，不代表低成本。建议先对单街区验证。",
+        "link": "https://x.com/anmoltukrel/status/2135147978532737435",
+        "x": "https://x.com/anmoltukrel/status/2135147978532737435",
+        "extra": "https://bikearoundnyc.com",
+        "command": "",
+        "metrics": [
+          3003222,
+          20474,
+          969,
+          625,
+          1492
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Lovable 实战：设计师为陶艺工作室搭建经营管理系统",
+        "category": "实战案例",
+        "author": "@Lovable",
+        "when": "2026-12-23 01:49",
+        "summary": "官方展示产品设计师 Olivia 用 Lovable 管理远程经营的陶艺工作室 Bumii，整合预约、授课和会员状态。适合研究小型商业SaaS的真实任务与信息架构；先用模拟数据验证角色权限、预约冲突及会员状态。",
+        "link": "https://x.com/Lovable/status/2135432567532945589",
+        "x": "https://x.com/Lovable/status/2135432567532945589",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          5953,
+          68,
+          9,
+          2,
+          7
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "OP Studio 0.10.0：在设计画布内编辑三维模型与交互原型",
+        "category": "设计工具",
+        "author": "@HanaFutureAI",
+        "when": "2026-12-22 11:04",
+        "summary": "社区作者介绍原 OpenPencil 的新版本；12月20日发布的0.10.0加入3D舞台、材质与灯光调整、GLB导出、原型热点与幻灯播放。可在独立项目中验证设计、三维模型和交互展示的一体化流程；非本日首次发布。",
+        "link": "https://x.com/HanaFutureAI/status/2135209875626201102",
+        "x": "https://x.com/HanaFutureAI/status/2135209875626201102",
+        "extra": "https://tryfresh.app/apps/op-studio",
+        "command": "",
+        "metrics": [
+          1818,
+          91,
+          10,
+          0,
+          74
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Create UI 2.0 Beta：可统一调节形状、密度与AI组件规范",
+        "category": "设计系统",
+        "author": "@createuico",
+        "when": "2026-12-22 21:00",
+        "summary": "官方新版本提供形状模式、密度、面向Agent的Skills与MCP、12个新增组件、对比度改善及更谨慎的CLI。官方日志说明2.0仍为Beta，已有1.x项目需检查破坏性变更；建议独立验证数据看板的紧凑和舒适模式。",
+        "link": "https://x.com/createuico/status/2135359922908930070",
+        "x": "https://x.com/createuico/status/2135359922908930070",
+        "extra": "https://createui.co/docs/changelog/2026-12-create-ui-2-0-0",
+        "command": "",
+        "metrics": [
+          1048,
+          23,
+          10,
+          2,
+          6
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Framer Agent 新增 Claude Opus 5.6 与 Sonnet 5.6 模型",
+        "category": "设计工具",
+        "author": "@framer",
+        "when": "2026-12-22 23:01",
+        "summary": "官方确认可在Agent聊天模型选择器切换两款新模型。适合用同一网页需求对比响应式布局、交互和修改效率；实际可用性以账户模型选择器为准。",
+        "link": "https://x.com/framer/status/2135390209458184644",
+        "x": "https://x.com/framer/status/2135390209458184644",
+        "extra": "https://www.framer.com/help/articles/choosing-a-model-in-the-framer-agent/",
+        "command": "",
+        "metrics": [
+          4145,
+          49,
+          6,
+          1,
+          1
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Open Artifacts 实战：把 Figma 设计稿迁移至可版本管理的本地文件",
+        "category": "设计转代码",
+        "author": "@jimnox",
+        "when": "2026-12-22 13:45",
+        "summary": "作者报告将一个项目的全部设计稿迁移到 Open Artifacts，多数资产为文本格式，利于Git版本管理。开源项目支持本地可编辑UI、看板与设计系统等成果。建议先迁移一个独立页面，比较编辑、评论、导出及与Agent协作的效果。",
+        "link": "https://x.com/jimnox/status/2135250388760789060",
+        "x": "https://x.com/jimnox/status/2135250388760789060",
+        "extra": "https://github.com/openartifactsai/open-artifacts",
+        "command": "",
+        "metrics": [
+          9120,
+          24,
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Figma × Claude × Mobbin MCP：从设计探索到可交互交付",
+        "category": "实战案例",
+        "author": "@kumailnanji",
+        "when": "2026-12-23 04:02",
+        "summary": "设计师分享先在Figma构思、让Claude使用Mobbin MCP寻找参考、并行探索多个设计方向，再在Figma继续迭代并生成交付规范、iOS演示的流程。适合在复杂产品改版中保留人工选择与实际原型验证；需相关工具授权。",
+        "link": "https://x.com/kumailnanji/status/2135465974685950006",
+        "x": "https://x.com/kumailnanji/status/2135465974685950006",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          1811,
+          34,
+          7,
+          1,
+          2
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Jitter 新模型升级：更复杂的动效与AI Shader",
+        "category": "动效与3D",
+        "author": "@jittervideo",
+        "when": "2026-12-22 23:11",
+        "summary": "官方日志确认Balanced使用Sonnet 5.6、Smart及AI Shaders使用Opus 5.6，积分成本与上一代相同。打开图层或场景旁的AI入口，选择模型并输入动效描述；可测试产品宣传片、交互过渡与参考视频驱动的动效。",
+        "link": "https://x.com/jittervideo/status/2135392691768684632",
+        "x": "https://x.com/jittervideo/status/2135392691768684632",
+        "extra": "https://jitter.video/changelog/2026-12-22-opus-5-6-sonnet-5-6",
+        "command": "",
+        "metrics": [
+          1439,
+          18,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Flash Starter：先读取设计系统再逐次检查与截图",
+        "category": "实战案例",
+        "author": "@flashdgenome",
+        "when": "2026-12-22 20:10",
+        "summary": "开发者展示改造启动模板的思路：让Claude Code先读设计系统、检查每次编辑并截图，用两个不同品牌验证风格不趋同。源码链接本轮未能独立打开，因此仅作为原帖工作流参考，不提供安装命令。",
+        "link": "https://x.com/flashdgenome/status/2135347294505431264",
+        "x": "https://x.com/flashdgenome/status/2135347294505431264",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          15,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "从组件说明升级为可执行的组件选择规则",
+        "category": "设计方法",
+        "author": "@itsmaddlyn",
+        "when": "2026-12-23 04:45",
+        "summary": "作者提出用条件、组件选择、替代方案和例外组成Agent可执行的决策规则。例如仅有两个互斥选项时优先单选而非下拉。适合补充设计系统中的非视觉UX标准；不需安装工具。",
+        "link": "https://x.com/itsmaddlyn/status/2135476761605353957",
+        "x": "https://x.com/itsmaddlyn/status/2135476761605353957",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          6,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
