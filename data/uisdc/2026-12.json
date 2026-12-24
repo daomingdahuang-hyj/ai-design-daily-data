@@ -1684,5 +1684,156 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-24": {
+    "note": "北京时间2026-12-24，核查优设首页、全部文章、细节猎人及AI情报；近24小时新发现并对照历史归档去重，补充优设今日收录的两条近7天官方发布资讯。共7条，其中1个可核验安装的Skill；非AI设计案例已注明。独立文章按可见点赞降序，快讯无可比指标按应用相关性排列；浏览与评论未可靠取得，缺失为null，不计算三指标综合分。优设快讯无独立详情页，使用官方原文并附优设频道。部分日期由相对发布时间判断。未确认图片嵌入许可及直链加载，省略image；未实际安装测试。",
+    "top": [
+      1,
+      2,
+      6
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "AI配色好看却不好用？这个Skill专门解决设计师的配色难题！",
+        "category": "Skill",
+        "author": "程远（推荐）；meodai（Skill作者）",
+        "when": "2026-12-24（优设相对时间）",
+        "summary": "color-expert 是供 Codex、Claude Code、Cursor 等调用的色彩科学知识库，涵盖 OKLCH 色阶、语义色彩变量、无障碍对比度、色彩转换及印刷知识。官方仓库确认安装命令；安装后可要求 Agent 读取现有 CSS 变量，生成浅色/深色主题及检查文字与背景的实际对比度，适用于网页、设计系统和品牌配色。计算结果仍需实际验证。",
+        "link": "https://www.uisdc.com/color-expert-skill",
+        "x": "",
+        "extra": "https://github.com/meodai/skill.color-expert",
+        "command": "npx skills add meodai/skill.color-expert",
+        "metrics": [
+          null,
+          36,
+          null,
+          null,
+          null
+        ],
+        "brief": "meodai 将专业色彩知识整理成可安装的 Agent Skill，可用它生成界面色阶并检查文字对比度。"
+      },
+      {
+        "rank": 2,
+        "title": "AI 时代怎么学习？试试这个帮你拓展认知边界的Prompt",
+        "category": "设计方法",
+        "author": "数字生命卡兹克",
+        "when": "2026-12-24（优设相对时间）",
+        "summary": "作者分享以发现未知知识为目标的提示词与定时学习流程：让 AI 每日挑选一个不熟悉的知识主题，撰写解释文章并避免重复。可用于跨领域学习、设计研究选题及积累专业知识；这是提示词工作流，不是可安装 Skill。",
+        "link": "https://www.uisdc.com/daily-cognition-prompt",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          34,
+          null,
+          null,
+          null
+        ],
+        "brief": "卡兹克分享一套让 AI 主动发现认知盲区的学习提示词，可用于每天探索陌生设计知识与研究主题。"
+      },
+      {
+        "rank": 3,
+        "title": "Figma桌面端怎么汉化？这个开源工具一次搞定中文界面！",
+        "category": "设计工具",
+        "author": "土拨鼠",
+        "when": "2026-12-24（优设相对时间）",
+        "summary": "优设介绍 FigCN 3.0 的桌面端中文工作流，通过本地选择性转发与语言包替换配合原版 Figma 客户端，并介绍网页端替代方案。适用于中文 UI/UX 工作环境；涉及本地代理及系统网络配置，使用前应审查权限与项目来源。本次项目官网访问未成功，未提供安装命令，也未进行安全测试。",
+        "link": "https://www.uisdc.com/figma-chinese-workflow",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          30,
+          null,
+          null,
+          null
+        ],
+        "brief": "土拨鼠介绍 FigCN 的桌面端中文工作流，可减少 Figma 英文界面使用障碍，但需先核查网络权限。"
+      },
+      {
+        "rank": 4,
+        "title": "2027广告创意怎么玩？这7种最新出圈手法，设计师直接抄作业！",
+        "category": "实战案例",
+        "author": "程远",
+        "when": "2026-12-24（优设相对时间）",
+        "summary": "文章通过立体异形广告牌、情境装置、裸眼3D与真实空间互动等户外广告案例，分析如何在生成式内容普及的背景下利用真实物理体验、场景叙事及情感共鸣创造记忆点。适用于商业空间、品牌营销、文旅装置创意；属于非AI设计案例。",
+        "link": "https://www.uisdc.com/outdoor-ad-playbook",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          28,
+          null,
+          null,
+          null
+        ],
+        "brief": "程远拆解七类户外广告创意，设计师可借鉴真实空间互动和情境叙事来构思品牌装置与线下传播。"
+      },
+      {
+        "rank": 5,
+        "title": "页问 2.0 正式上线！美团光年之外 AI 浏览器全新升级",
+        "category": "Agent",
+        "author": "优设行业新闻（未显示署名）",
+        "when": "近24小时（优设页面显示13小时前）",
+        "summary": "优设行业推广文章介绍页问 2.0 的可定制首页、本地任务及妙用功能。作者展示本地视频粗剪、素材整理和生成 GIF 压缩工具的案例，支持导出 .magic 文件。可用于制作设计师专用小工具及素材处理；权限、数据流向与生成质量尚未独立测试。",
+        "link": "https://www.uisdc.com/hangye/meituan-ai",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          1,
+          null,
+          null,
+          null
+        ],
+        "brief": "美团页问升级了本地任务和自制应用能力，可尝试生成素材处理小工具或辅助完成视频粗剪。"
+      },
+      {
+        "rank": 6,
+        "title": "World Labs Martel：从单张图片生成可编辑三维世界",
+        "category": "动效与3D",
+        "author": "World Labs Martel Team",
+        "when": "2026-12-21 官方发布；2026-12-24 优设收录",
+        "summary": "World Labs 公布研究项目 Martel，利用显式三维几何生成可持续漫游的场景，支持高斯泼溅或带 PBR 材质的网格、地图控制和局部编辑。官方展示约一分钟生成一个10米区块及大型场景演示，可用于建筑空间、文旅场景与三维创意验证。当前为研究展示，未确认生成器面向公众开放。",
+        "link": "https://worldlabs.ai/blog/martel",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "World Labs 展示了从图片生成可编辑三维场景的研究系统，适合研究空间漫游与建筑概念验证。"
+      },
+      {
+        "rank": 7,
+        "title": "微软 Copilot 接入 Claude Opus 5.6 和 Sonnet 5.6",
+        "category": "Agent",
+        "author": "Microsoft",
+        "when": "2026-12-22 官方发布；2026-12-24 优设收录",
+        "summary": "微软官方确认两款 Claude 模型逐步向符合条件的 Copilot Cowork、Copilot Studio、Copilot Chat、Word、Excel 和 PowerPoint 用户开放。可尝试报告整理、数据分析和演示文稿制作。实际可用性取决于地区、组织与管理员设置，部分组织启用 Opus 涉及数据留存选项。",
+        "link": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "微软将 Claude 两款新模型逐步接入 Copilot，符合条件的用户可在 Office 中辅助制作报告和演示文稿。"
+      }
+    ],
+    "supplement": []
   }
 }
