@@ -4356,5 +4356,196 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-24": {
+    "note": "北京时间2026-12-23 09:38至12-24 09:38近24小时。X登录态首页无法加载，使用AnyAPI公开帖子检索与互动快照，ScrapeCreators逐条核对原帖ID及时间，主要功能另核官方仓库与文档。浏览、点赞、讨论量（回复＋引用）Min-Max等权排序，转发另列；仅限本期候选。历史归档去重；4项Skill（Icon Morphs作者技能页未能独立加载，安装命令留空）。无确认可直接加载并允许嵌入的原帖图片，未填写image。未独立安装或复测。",
+    "top": [
+      3,
+      5,
+      2
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Figma Agent 实战：把内容规划看板做成可交互原型",
+        "category": "实战案例",
+        "author": "@AndyMarlowg",
+        "when": "2026-12-24 05:25",
+        "summary": "作者展示从文字需求生成 ContentFlow 看板、调整组件，再通过 Code Layers 实现按钮、排期及动态筛选的过程。属于带 FigmaCreator 标签的创作者案例，并非新功能发布。适合用同一套设计稿验证数据筛选与任务操作；先复制官方社区示例，在测试文件中尝试。",
+        "brief": "Andy Marlow 展示如何从需求生成内容规划看板并加入动态筛选和排期，可参考其流程验证后台业务交互。",
+        "link": "https://x.com/AndyMarlowg/status/2135849271023050878",
+        "x": "https://x.com/AndyMarlowg/status/2135849271023050878",
+        "extra": "https://www.figma.com/community/file/1636475245178613559/figma-agent",
+        "command": "",
+        "metrics": [
+          5337,
+          110,
+          8,
+          1,
+          12
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "NVIDIA SkillEvaluator：用对照实验检验设计技能是否真正有效",
+        "category": "设计方法",
+        "author": "@Chendafu0",
+        "when": "2026-12-24 08:12",
+        "summary": "分享者介绍 NVIDIA 开源的通用技能评测框架，官方仓库确认提供质量门禁、安全与兼容检查、语义重叠检测及真实 Agent 行为评估。可用于设计 Skill 同题测试：固定模型、需求与评分标准，对比加载前后的结果；先阅读项目 README 和 CI 模板，不将其误认为设计生成 Skill。",
+        "brief": "分享者介绍英伟达的技能评测框架，设计团队可用它排查技能重叠，并通过同题测试判断实际质量提升。",
+        "link": "https://x.com/Chendafu0/status/2135891202503585864",
+        "x": "https://x.com/Chendafu0/status/2135891202503585864",
+        "extra": "https://github.com/NVIDIA/SkillEvaluator",
+        "command": "",
+        "metrics": [
+          553,
+          10,
+          11,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Senior Frontend 2.0：在真实浏览器验收界面和异常状态",
+        "category": "Skill",
+        "author": "@Chendafu0",
+        "when": "2026-12-24 02:03",
+        "summary": "分享者推荐 Claude Code Templates 的 senior-frontend。仓库 SKILL.md 确认要求复用组件与设计变量，覆盖加载、空数据、错误、长文本、移动端及键盘可访问性，运行项目检查并用 Playwright 在 375px 和 1280px 截图验收。先阅读技能及脚本，按仓库说明安装到独立项目，再运行真实页面检查；浏览器验证不能代替人工体验评审。",
+        "brief": "分享者推荐一套前端验收技能，可让 Agent 先复用组件，再检查移动端、异常状态和键盘操作，而非只看编译结果。",
+        "link": "https://x.com/Chendafu0/status/2135798340990198234",
+        "x": "https://x.com/Chendafu0/status/2135798340990198234",
+        "extra": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/senior-frontend",
+        "command": "",
+        "metrics": [
+          223,
+          5,
+          8,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "html.to.design 官方演示：Claude 网页四步转为可编辑 Figma 图层",
+        "category": "设计转代码",
+        "author": "@divriots",
+        "when": "2026-12-23 22:23",
+        "summary": "官方演示先让 Claude 生成页面，再通过 html.to.design 的 Chrome 扩展捕获页面、复制到剪贴板并粘贴至 Figma。作者称可保留文本、填充与自动布局；官网确认支持多种 AI 工具的网页导入。适合把自有网页原型送入 Figma 进行视觉精修，复杂组件与状态需人工核对。",
+        "brief": "html.to.design 团队演示网页复制粘贴进 Figma 的流程，可将 AI 生成的自有页面转成可编辑设计稿。",
+        "link": "https://x.com/divriots/status/2135743217304031503",
+        "x": "https://x.com/divriots/status/2135743217304031503",
+        "extra": "https://html.to.design/",
+        "command": "",
+        "metrics": [
+          686,
+          11,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Elaya：两项开源 Skill 支持真实 Figma 设计系统与落地页制作",
+        "category": "Skill",
+        "author": "@elayadesigns",
+        "when": "2026-12-24 05:07",
+        "summary": "作者分享自己使用两个既有开源 Skill 完成客户设计的流程。figma-designer 规定变量、文本样式、自动布局与组件状态；landing-page-design 负责需求采集、转化目标、页面结构与视觉规范。仓库确认 MIT 许可与安装命令。先列出技能，审查文件，再在测试项目选择所需技能；Figma 操作还需配置相应连接。",
+        "brief": "设计师 Elaya 分享两项免费技能，分别负责 Figma 结构化设计和落地页规划，可用于建立统一的设计生产规范。",
+        "link": "https://x.com/elayadesigns/status/2135844808715567118",
+        "x": "https://x.com/elayadesigns/status/2135844808715567118",
+        "extra": "https://github.com/elayadesign/ai-design-skills",
+        "command": "npx skills add elayadesign/ai-design-skills",
+        "metrics": [
+          526,
+          9,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Video-to-skill：把设计实操教程沉淀为可验证的 Agent Skill",
+        "category": "Skill",
+        "author": "@Chendafu0",
+        "when": "2026-12-24 00:05",
+        "summary": "分享者推荐 brenoepics 的开源 video-to-skill。仓库确认从视频提取讲解与屏幕操作，生成带时间引用的步骤，并在沙箱中测试可执行环节；不能验证的 GUI 操作会标记。适合将有权使用的 Figma、动效或设计开发录屏沉淀为团队技能。安装后提供视频文件或教程链接，审核生成步骤及安装计划；首次运行需下载工具及语音模型。",
+        "brief": "分享者介绍将视频教程转换成可复用技能的开源项目，可把设计软件录屏变成带证据的步骤，并标注未验证操作。",
+        "link": "https://x.com/Chendafu0/status/2135768645334684009",
+        "x": "https://x.com/Chendafu0/status/2135768645334684009",
+        "extra": "https://github.com/brenoepics/video-to-skill",
+        "command": "npx skills@latest add brenoepics/video-to-skill",
+        "metrics": [
+          191,
+          1,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Chort 0.2.0：设计画布默认进入 Agent 评审模式",
+        "category": "设计工具",
+        "author": "@deeflectcom",
+        "when": "2026-12-24 03:53",
+        "summary": "开发者分享 Chort 0.2.0 的 Agent 协作流程，默认收起编辑工具，设计师在画布上评论与评审，Agent 将 HTML 草稿转换为代码并复用组件。官方更新日志标注版本日期为12月16日，本次为新演示，不是今日首发；项目开源，提供 Apple Silicon macOS Beta。可在独立画布试验评审与代码同步。",
+        "brief": "Chort 开发者演示让设计师专注画布评审、由 Agent 处理组件和代码的工作方式，适合探索设计交付协作。",
+        "link": "https://x.com/deeflectcom/status/2135826224618639740",
+        "x": "https://x.com/deeflectcom/status/2135826224618639740",
+        "extra": "https://chort.design/changelog",
+        "command": "",
+        "metrics": [
+          24,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "GLSL Studies：可复用的程序化材质与网页视觉特效参考库",
+        "category": "设计资源",
+        "author": "@Chendafu0",
+        "when": "2026-12-24 03:03",
+        "summary": "分享者介绍 GLSL Studies，官方仓库确认提供 GLSL ES 3.00/WebGL2 程序化图形示例、着色器源码和渲染预览，涵盖自然地形、材质、光学及动态效果。适合让 Agent 学习实现水面、光影及沉浸式网页视觉；挑一个效果单独测试，核实许可、移动端性能和降级方案。不是 Agent Skill，不使用帖子与仓库不一致的案例数量。",
+        "brief": "分享者推荐带源码和预览的 GLSL 图形案例库，可供 Codex 参考材质、自然光影及沉浸式网页特效的实现方式。",
+        "link": "https://x.com/Chendafu0/status/2135813441176613088",
+        "x": "https://x.com/Chendafu0/status/2135813441176613088",
+        "extra": "https://github.com/gokayfem/glsl-studies",
+        "command": "",
+        "metrics": [
+          83,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Icon Morphs：用笔画变形制作连续图标过渡",
+        "category": "Skill",
+        "author": "@batukrskl",
+        "when": "2026-12-24 08:51",
+        "summary": "作者发布 /icon-morphs 技能，强调图标之间通过笔画形状变化连续过渡，而非直接替换或交叉淡入淡出。可用于播放/暂停、菜单/关闭、收藏状态等微交互。原帖附有演示和作者技能页面；该页面本次未能独立加载，尚未验证下载及安装命令，先通过原帖了解效果。",
+        "brief": "Batuhan 发布图标变形技能，让图标的笔画随状态连续变化，可用于优化播放、菜单和收藏按钮的微交互。",
+        "link": "https://x.com/batukrskl/status/2135901237518234065",
+        "x": "https://x.com/batukrskl/status/2135901237518234065",
+        "extra": "https://itsbatu.com/skills/icon-morphs/",
+        "command": "",
+        "metrics": [
+          163,
+          5,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
