@@ -1835,5 +1835,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-25": {
+    "note": "北京时间2026-12-25，主要检索优设首页、文章、细节猎人及AI情报近24小时资讯，少量近7天补充。日期依据页面相对时间估算，快讯注明官方发布及优设收录日期；快讯以官方说明或可靠报道补核，优设未提供单条独立链接。独立文章按可见点赞降序（同分优先可实操Skill），其余按应用价值分组，缺乏可比浏览、点赞、评论数据，不计算三项综合评分。缺失指标为null；页面评论提示不视为可靠总数。仅2项确认可复用Skill，不凑数；历史月份条目按原文链接及标题去重。未确认图片嵌入授权，省略image。未执行本地安装测试。",
+    "top": [
+      1,
+      2,
+      5
+    ],
+    "items": [
+      {
+        "x": "",
+        "extra": "https://www.skills.sh/ibelick/skills/find-references",
+        "command": "npx skills add https://github.com/ibelick/skills --skill find-references",
+        "rank": 1,
+        "title": "找灵感不用再翻网站了！这个Skill能帮你找到整套设计参考！",
+        "category": "Skill",
+        "author": "程远（推荐）；ibelick（Skill作者）",
+        "when": "2026-12-25（约9小时前）",
+        "summary": "Find References 可从图片、网址或设计需求抽取特征，搜集相关作品，输出带来源链接、分组和可继续筛选的本地 HTML 灵感板。安装后向 Agent 提供参考图并指定希望借鉴的元素，适用于 UI、品牌、网页设计。需 Node.js 和兼容浏览器；优设建议 Node.js 22.20 以上。安装前审查第三方脚本权限。",
+        "brief": "程远分享了自动搜集设计参考的技能，可按构图、风格或交互需求生成带原始链接的可浏览灵感板。",
+        "link": "https://www.uisdc.com/find-references-design",
+        "metrics": [
+          null,
+          25,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "https://github.com/irenerachel/azhen-xiaohongshu-layout",
+        "command": "",
+        "rank": 2,
+        "title": "排版不用手搓了！这套开源Skill内置11种设计风格",
+        "category": "Skill",
+        "author": "阿真Irene",
+        "when": "约2026-12-25（页面显示10小时前）",
+        "summary": "作者公开3:4图文卡片排版技能，提供11种风格、主题插画和自定义IP两种模式，可输入文案及插图自动渲染2K配图。将作者提供的项目地址交给Agent安装，调用小红书排版Skill，选择X01至X11风格并确认IP模式。适合资讯图卡、系列科普及社媒封面；字体及素材商用须分别检查许可。",
+        "brief": "阿真公开了十一套图文排版模板，输入文案后选择风格即可批量制作系列资讯卡片，并可替换个人IP。",
+        "link": "https://www.uisdc.com/gemini-neon-layout",
+        "metrics": [
+          null,
+          17,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "",
+        "command": "",
+        "rank": 3,
+        "title": "GPT-Ada游戏案例拆解！这4个创作思路值得设计师学习",
+        "category": "实战案例",
+        "author": "AI星踪岛",
+        "when": "2026-12-25（约9小时前）",
+        "summary": "文章以两款虚幻引擎游戏的公开案例讨论先做多个可玩原型再筛选、自建角色表情与地图规划工具、持续测试及复用影视资产。可借鉴参数面板和验收清单方法，用于交互式空间展示或游戏原型；文中能力与工期属于案例描述，不是普通账户可复现的保证。",
+        "brief": "AI星踪岛拆解游戏团队的原型筛选与自建编辑器经验，可用于设计实时调参工具和迭代交互原型。",
+        "link": "https://www.uisdc.com/ada-game-development",
+        "metrics": [
+          null,
+          17,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "",
+        "command": "",
+        "rank": 4,
+        "title": "AI时代怎么做UI设计？一次讲清3类工具和6大应用场景！",
+        "category": "设计方法",
+        "author": "酸梅干超人",
+        "when": "2026-12-25（约3小时前）",
+        "summary": "文章区分专业设计软件、图像生成工具和可调用本地资源的AI开发环境，梳理位图探索、可编辑设计稿、设计系统复用、代码原型、直接代码交付及前端还原等应用。适合按实际交付物规划Figma与编程Agent的协作流程，而非盲目替换设计软件。",
+        "brief": "酸梅干超人梳理了AI辅助UI的工具分类与交付路径，可帮助团队选择设计稿、代码原型或直接开发的工作方式。",
+        "link": "https://www.uisdc.com/ai-design-workflows",
+        "metrics": [
+          null,
+          15,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "https://www.uisdc.com/",
+        "command": "",
+        "rank": 5,
+        "title": "ChatGPT 与 Codex 支持分层立体声音频生成",
+        "category": "设计工具",
+        "author": "OpenAI；优设AI情报",
+        "when": "2026-12-23（官方更新日志）；2026-12-25（优设收录）",
+        "summary": "可通过文字生成并叠加环境声、音效、器乐配乐及合成语音，为视频和游戏指定声音出现时机。面向付费方案逐步开放，ChatGPT需在Work中使用较高推理设置；目前不支持上传音频作为参考、修改原录音、生成独立歌曲或API调用。适合原创动画及视频音效制作。",
+        "brief": "OpenAI新增项目声音生成能力，可为原创动画分层加入环境声、配乐和音效，但不能直接编辑已有录音。",
+        "link": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "https://open.doubao.com/",
+        "command": "",
+        "rank": 6,
+        "title": "豆包工作升级营销、短剧和游戏制作可视化工作台",
+        "category": "Agent",
+        "author": "豆包工作；优设AI情报",
+        "when": "2026-12-24（发布）；2026-12-25（优设收录）",
+        "summary": "新增按专业场景组织的可视化操作界面，即梦短剧工作台可在对话和画布中调整分镜，营销工作台聚合趋势和视频分析，游戏工作台支持原型试玩。用户还可通过对话定制个人工作台；电脑端可从工作台入口试用。发布详情由新京报报道核对。",
+        "brief": "豆包把短剧分镜、营销分析和游戏制作整合到专业操作面板，创作者可从电脑端工作台直接选择任务试用。",
+        "link": "https://www.bjnews.com.cn/detail/1798108205129011.html",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "https://www.uisdc.com/",
+        "command": "",
+        "rank": 7,
+        "title": "腾讯混元 Hy4.1 flash 更新：强化前端设计及 WorkBuddy 电脑操作",
+        "category": "Agent",
+        "author": "腾讯混元；优设AI情报",
+        "when": "2026-12-24（官方发布）；2026-12-25（优设收录）",
+        "summary": "官方更新日志确认新版本强化PPT编辑、Word及表格处理、SVG、二维动效、代码生图和前端设计，自动电脑操作已接入WorkBuddy。官方OSWorld 2.1测试成功率74.9%，并指出跨应用及精细专业任务仍有提升空间；不将基准结果视为真实项目成功率。",
+        "brief": "腾讯混元更新了前端生成和办公自动化能力，可在WorkBuddy试用网页操作、文档编辑及文件整理等任务。",
+        "link": "https://hunyuan.tencent.com/model/hy-model/update-log",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "",
+        "command": "",
+        "rank": 8,
+        "title": "灵感参考总变成生硬抄袭？用象物赋形AI把灵感拆成可调用的设计组件",
+        "category": "交互设计",
+        "author": "小狮子锋锋",
+        "when": "2026-12-25（约9小时前）",
+        "summary": "优设细节猎人记录工业设计工具象物赋形的节点式创作方式：把参考图中的造型、配色、材质拆分后组合到新设计中。适合工业设计、产品概念和设计灵感库交互研究；仍须独立判断原创性及素材授权。页面提示1条评论，未核实完整评论总数。",
+        "brief": "小狮子锋锋展示了将参考图拆解为风格、材质和配色节点的创作方式，适合研究可复用的设计灵感管理工具。",
+        "link": "https://www.uisdc.com/hunter/0221693078.html",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "",
+        "command": "",
+        "rank": 9,
+        "title": "比 AI 直出稳太多！Fotor 给视频叠动效稳住文字",
+        "category": "动效与3D",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-24（近7天补充，页面显示1天前）",
+        "summary": "作者介绍先生成不带文字的背景视频，再通过Fotor按需求叠加由代码生成的动态图形层的方法。适合需要保持品牌标识、字幕和数据准确的宣传片及知识视频。可先用短镜头验证叠加效果。页面提示1条评论，完整总数未核实。",
+        "brief": "龙爪槐守望者分享了先生成背景视频、再叠加代码动效的方式，可减少广告字幕与图形随生视频变形的问题。",
+        "link": "https://www.uisdc.com/hunter/0221693055.html",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "x": "",
+        "extra": "",
+        "command": "",
+        "rank": 10,
+        "title": "年度报告只会算账听歌？试试用 ChatGPT 记忆生成心理复盘！",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-24至25日（页面显示12小时前）",
+        "summary": "作者以对话历史辅助撰写年度回顾为例，探讨如何将长期记忆转化为用户可见的个性化叙事，而不是仅用于后台推荐。适合年度总结、知识管理及AI产品体验研究；应尊重用户授权，避免将生成的主观观察视为专业心理评估。页面提示1条评论，完整总数未核实。",
+        "brief": "龙爪槐守望者以AI年度回顾为例，探索把长期对话记忆转化为个性化叙事的产品设计方式。",
+        "link": "https://www.uisdc.com/hunter/0221693059.html",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
