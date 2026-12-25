@@ -4547,5 +4547,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-25": {
+    "note": "北京时间2026-12-25 09:38；优先近24小时，9条位于窗口内，另1条扩至近7天。通过公开X搜索服务AnyAPI取得原帖作者、ID、内容及五项互动指标，并结合公开产品文档、仓库及索引核实；未访问登录态首页，互动为采集快照。浏览量、点赞、讨论量（回复+引用）分别Min-Max归一化后等权计算，转发单列，仅代表本期候选相对热度。历史归档按原帖及主题去重，已有技能的新应用明确标注；未本地实测。未确认公开嵌入权限及直接加载的原文配图，省略image字段。",
+    "top": [
+      6,
+      5,
+      10
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Yash 更新 UI 动效 Skill：弹簧物理与自然光标交互",
+        "category": "Skill",
+        "author": "@heyyashd",
+        "when": "2026-12-24 10:40",
+        "summary": "作者发布免费动效技能的更新版，强调弹簧物理、流畅转场、自然光标运动及60/120 FPS导出。可先提供自有UI截图与动效参考，要求Agent应用技能并逐轮检查动画；作者发布页本次未能打开，下载方式及实际帧率未独立测试。原帖与公开存档均可核实。",
+        "brief": "Yash 更新免费的界面动效技能，可结合自己的界面截图尝试弹簧动画、光标反馈和自然转场。",
+        "extra": "https://heyyashd-skills.pages.dev",
+        "command": "",
+        "metrics": [
+          71705,
+          656,
+          22,
+          1,
+          37
+        ],
+        "link": "https://x.com/heyyashd/status/2135928460640125381",
+        "x": "https://x.com/heyyashd/status/2135928460640125381"
+      },
+      {
+        "rank": 2,
+        "title": "Meng To 分享可用于真实交互网页的六套 Shader 资源",
+        "category": "动效与3D",
+        "author": "@MengTo",
+        "when": "2026-12-24 23:56",
+        "summary": "作者整理自己用于交互网站和三维场景的Shader资源，包括Canvas UI、Paper Shaders、WebGPU组件及Distortion Waves等。已核实Canvas UI为开源HTML-in-Canvas组件库，支持多种框架；Paper Shaders提供玻璃、水面、渐变等可调效果。建议先在独立页面选择一个效果测试点击操作、移动端兼容性与性能，不是新Skill首发。",
+        "brief": "Meng To 分享实际用于交互网页的着色器资源，可挑选玻璃折射或粒子效果，为页面加入仍可操作的动效。",
+        "extra": "https://canvasui.dev/",
+        "command": "",
+        "metrics": [
+          10939,
+          227,
+          7,
+          1,
+          13
+        ],
+        "link": "https://x.com/MengTo/status/2136128931862651344",
+        "x": "https://x.com/MengTo/status/2136128931862651344"
+      },
+      {
+        "rank": 3,
+        "title": "Manifest：内置五项 Agent Skills 的免费 Framer SaaS 模板",
+        "category": "设计工具",
+        "author": "@ZumiStudio_",
+        "when": "2026-12-24 18:10",
+        "summary": "Maryam Zumi发布面向物流和B2B SaaS的Framer模板。官方市场确认模板免费、12月24日更新，包含设计系统、响应式布局、CMS FAQ、定价切换和五项技能：saas-copywriter、add-page、add-section、rebrand、design-system。通过市场Remix模板，再在Framer Agent中按需调用项目技能；模板采用Limited许可，商用前核对条件。",
+        "brief": "Maryam Zumi 发布带五项内置技能的 SaaS 模板，可在 Framer 中复用设计系统并快速改品牌、增页面。",
+        "extra": "https://www.framer.com/marketplace/templates/manifest/",
+        "command": "",
+        "metrics": [
+          314,
+          10,
+          13,
+          0,
+          1
+        ],
+        "link": "https://x.com/ZumiStudio_/status/2136041809419948145",
+        "x": "https://x.com/ZumiStudio_/status/2136041809419948145"
+      },
+      {
+        "rank": 4,
+        "title": "Design Harness 年度复盘：把设计系统规则变成 Agent 必读索引和整页模板",
+        "category": "设计方法",
+        "author": "@KOF97AI",
+        "when": "2026-12-24 09:17",
+        "summary": "社区分享者介绍京都艺术大学跨技术管理团队12月23日发布的复盘。原文研究如何让AI遵守设计系统：将规则区分优先级，压缩成易检索摘要，并配合整页UI模板及设计决策记录。适合组件繁多的业务后台；案例内部组件与校验工具未确认公开，不能直接安装。该X帖子较24小时窗口早约21分钟，作为扩展补充。",
+        "brief": "京都艺术大学相关团队复盘设计系统实践，可借鉴必读规则索引和整页模板，减少 Agent 生成页面时的规范偏移。",
+        "extra": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+        "command": "",
+        "metrics": [
+          279,
+          4,
+          9,
+          0,
+          1
+        ],
+        "link": "https://x.com/KOF97AI/status/2135907684406960376",
+        "x": "https://x.com/KOF97AI/status/2135907684406960376"
+      },
+      {
+        "rank": 5,
+        "title": "Unslop Anything：用检测脚本审查 AI 界面的重复模式",
+        "category": "Skill",
+        "author": "@HeyGurisaroy",
+        "when": "2026-12-24 19:16",
+        "summary": "社区分享者介绍erkamyaman的开源Skill。仓库确认它结合SKILL.md、按需读取的参考规则与检测脚本，检查AI生成感强的UI和UX，支持Codex等Agent。适合对已有SaaS或App先做只读审查，保留品牌规范并人工确认修复。帖子中的大规模评论训练说法未独立验证，不作为结论。安装前检查脚本。",
+        "brief": "社区分享的 Unslop Anything 技能可扫描已有应用的通用模板痕迹和交互问题，再按优先级审查修复。",
+        "extra": "https://github.com/erkamyaman/unslop-anything",
+        "command": "npx skills add erkamyaman/unslop-anything",
+        "metrics": [
+          406,
+          7,
+          8,
+          0,
+          0
+        ],
+        "link": "https://x.com/HeyGurisaroy/status/2136058337829777836",
+        "x": "https://x.com/HeyGurisaroy/status/2136058337829777836"
+      },
+      {
+        "rank": 6,
+        "title": "OpenPencil 0.19：可编辑 Lottie、双向设计规范与画布计划模式",
+        "category": "设计工具",
+        "author": "@OpenPencilDev",
+        "when": "2026-12-24 19:24",
+        "summary": "官方发布0.19.0，版本说明确认Lottie可导入为可编辑关键帧并导出，DESIGN.md与变量、文字样式双向同步；AI可先在画布写计划，审核后再构建。新增组件浏览器及网页导入为可编辑图层。适合测试动效原型与设计系统维护；共享云端文档升级有版本兼容限制，团队应统一升级。",
+        "brief": "OpenPencil 新版本让设计规范与变量同步，支持编辑 Lottie 动画，也能先审核 AI 的画布计划再构建。",
+        "extra": "https://github.com/open-pencil/open-pencil/releases/tag/v0.19.0",
+        "command": "",
+        "metrics": [
+          2338,
+          37,
+          2,
+          3,
+          5
+        ],
+        "link": "https://x.com/OpenPencilDev/status/2136060412714180760",
+        "x": "https://x.com/OpenPencilDev/status/2136060412714180760"
+      },
+      {
+        "rank": 7,
+        "title": "Claude Code × Figma MCP：同一需求探索三种落地页风格",
+        "category": "实战案例",
+        "author": "@its_rahulchavda",
+        "when": "2026-12-24 18:20",
+        "summary": "Rahul Chavda分享客户项目，使用Claude Code与Figma MCP探索编辑风、极简风和复古风三种落地页方向。适合先固定客户需求、信息结构和素材，再比较不同视觉方向；作者未公开完整提示词或工程文件，不能把案例视为还原能力评测。",
+        "brief": "Rahul 用 Claude Code 联动 Figma 探索三种落地页风格，可固定同一业务需求来比较不同艺术指导方案。",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          59,
+          1,
+          2,
+          0,
+          0
+        ],
+        "link": "https://x.com/its_rahulchavda/status/2136044311909421320",
+        "x": "https://x.com/its_rahulchavda/status/2136044311909421320"
+      },
+      {
+        "rank": 8,
+        "title": "Better Interface 实战：用多维审查代替模糊的审美修改",
+        "category": "Skill",
+        "author": "@onetoarjun",
+        "when": "2026-12-25 05:17",
+        "summary": "作者分享为设计公司建站时使用better-interface的体验。Jakub Krehel的官方仓库确认该技能综合布局、排版、颜色、动效、无障碍及文案，返回按优先级排序的审查报告。先安装作者的技能集合，再指定一个页面或流程进行审查；这属于已有技能的新实践，不是新发布。",
+        "brief": "一位开发者分享使用 Better Interface 改进网站的经验，可让 Agent 从多个维度审查界面并排列问题优先级。",
+        "extra": "https://github.com/jakubkrehel/skills",
+        "command": "npx skills add jakubkrehel/skills",
+        "metrics": [
+          165,
+          2,
+          1,
+          0,
+          0
+        ],
+        "link": "https://x.com/onetoarjun/status/2136209642267038124",
+        "x": "https://x.com/onetoarjun/status/2136209642267038124"
+      },
+      {
+        "rank": 9,
+        "title": "Product Engineering：把需求、原型和上线验收组织为 Agent Skills",
+        "category": "Skill",
+        "author": "@AIchanyi",
+        "when": "2026-12-25 06:30",
+        "summary": "社区分享Product Compass的开源技能包。项目仓库确认覆盖竞争研究、产品提案、可交互原型、UI设计、独立审查及发布门禁。可在测试项目内按官方安装说明配置，再通过start-here技能判断当前阶段并输出下一步；重要变更保留产品负责人验收。并非本日首次开源。",
+        "brief": "Product Compass 将产品研究、原型试用和发布门禁封装成技能，可让多个开发 Agent 遵循同一交付流程。",
+        "extra": "https://github.com/phuryn/product-engineering",
+        "command": "",
+        "metrics": [
+          51,
+          0,
+          1,
+          0,
+          0
+        ],
+        "link": "https://x.com/AIchanyi/status/2136227928027631658",
+        "x": "https://x.com/AIchanyi/status/2136227928027631658"
+      },
+      {
+        "rank": 10,
+        "title": "Gemini DemoLab 的 Research Visuals：把研究证据变成可验收图解",
+        "category": "Skill",
+        "author": "@ll685998568638",
+        "when": "2026-12-25 09:18",
+        "summary": "社区分享Gemini团队DemoLab技能。官方仓库及research-visuals SKILL.md确认，可将已核实的证据组织成HTML/SVG图表、流程图和带标注剖面；表格保留原生格式，量化图表要求准确数据，并在输出后检查比例、单位和标签。适合研究报告及产品数据表达；部分图片流程依赖Gemini模型，项目非Google官方支持产品。建议先以无外部图片依赖的SVG图表试验。",
+        "brief": "Gemini 团队的研究可视化技能把已核实证据转换为图表和图解，可用于数据看板、研究报告及空间分析表达。",
+        "extra": "https://github.com/google-gemini/demolab/blob/main/skills/research-visuals/SKILL.md",
+        "command": "npx skills add google-gemini/demolab --skill research-visuals",
+        "metrics": [
+          34,
+          0,
+          0,
+          0,
+          0
+        ],
+        "link": "https://x.com/ll685998568638/status/2136270416478105818",
+        "x": "https://x.com/ll685998568638/status/2136270416478105818"
+      }
+    ],
+    "supplement": []
   }
 }
