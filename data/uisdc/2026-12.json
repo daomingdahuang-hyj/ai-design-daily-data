@@ -2046,5 +2046,156 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-26": {
+    "note": "来源：优设首页、全部文章、Skill 标签、细节猎人及 AI 情报（https://www.uisdc.com/news）；12月26日部分频道快照不同，交叉核对12月25–26日情报与公开发布资料。优先近24小时，补充近7天未归档内容。本期7条，其中Nano Code2Video条目含两项同仓库独立Skill（合并介绍，未凑足4条Skill）。快讯无独立优设链接时以官方文档、项目或可核验发布报道为直接链接。仅一条取得优设浏览约数，无法三指标等权归一化，按可实操Skill优先、应用价值及时间分组排列，缺失指标为null，约9.8k浏览按9800记录。无已确认可嵌入且能直接加载的原图地址，省略image；未实测工具。",
+    "top": [
+      1,
+      2,
+      3
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "英伟达开源 Nano Code2Video：从代码生成可编辑的三维视频",
+        "category": "Skill",
+        "author": "NVIDIA Research / NVlabs",
+        "when": "2026-12-25发布，12-26优设收录",
+        "summary": "Nanolize 仓库公开了 Nano Code2Video 视频制作 Skill 和 nano-coding 精简代码 Skill。前者指导 Agent 编写 Blender 场景、相机动画及声音同步代码，后者控制代码冗余。可先复制独立 Skill 到 Agent 技能目录并制作一个短镜头；完整多智能体渲染管线需要 Linux Slurm、GPU 及付费模型调用，官方40秒赛车案例仅模型成本就超过4500美元，不能视为低成本方案。",
+        "brief": "英伟达公开了面向代码生视频的技能和制作管线，可用 Codex 试做可编辑的 Blender 短镜头，完整生产成本需谨慎评估。",
+        "link": "https://github.com/NVlabs/nanolize",
+        "extra": "https://m.ithome.com/html/1047775.htm",
+        "command": "mkdir -p ~/.codex/skills/nano-code2video && cp -R nano-code2video/skill/. ~/.codex/skills/nano-code2video/",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": ""
+      },
+      {
+        "rank": 2,
+        "title": "DeepSeek Search API 新增以文搜图、以图搜图及局部搜索",
+        "category": "设计工具",
+        "author": "DeepSeek",
+        "when": "2026-12-25更新，12-26优设收录",
+        "summary": "官方搜索 API 新增 text_to_image 和 image_to_image 两类图片检索，支持文本辅助查询及指定图像区域，返回图文结果。适合构建设计参考搜集、产品图像检索和视觉资料归档工具。开发者可按官方文档配置接口并用自己的素材测试搜索相关性，注意返回图片的使用授权。",
+        "brief": "DeepSeek 开放了文字与图片混合检索接口，可将参考图或局部细节接入设计灵感搜索与素材整理工作流。",
+        "link": "https://api-docs.deepseek.com/zh-cn/guides/search/",
+        "extra": "https://www.ithome.com/1/047/740.htm",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": "",
+        "command": ""
+      },
+      {
+        "rank": 3,
+        "title": "商汤 Seko：全剧 3D 预演与可编辑三维片场",
+        "category": "动效与3D",
+        "author": "商汤 Seko",
+        "when": "2026-12-22前后功能更新，12-25至26优设收录",
+        "summary": "Seko 的短剧漫剧流程新增三维预演台，从策划及分镜进入动态白模，提前检查人物走位、摄影机位置和镜头衔接，再进入正式视频生成。适合动画、广告及文旅宣传片的分镜验收。官方活动页面确认预演台功能及部分模型限时优惠，正式生成费用与适用范围以实际账户为准。",
+        "brief": "商汤 Seko 将三维白模预演接入短剧制作流程，创作者可以在正式生成视频前检查人物调度、构图和运镜。",
+        "link": "https://seko.sensetime.com/activity/2135269657996734465",
+        "extra": "https://www.woshipm.com/ai/6516966.html",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": "",
+        "command": ""
+      },
+      {
+        "rank": 4,
+        "title": "阿里 HappyShrimp 2.0：参考音乐生成与局部编辑",
+        "category": "设计工具",
+        "author": "阿里巴巴 / 阿里云百炼",
+        "when": "2026-12-25发布，12-26优设收录",
+        "summary": "百炼模型文档显示，HappyShrimp 2.0 支持文字生成音乐、最多三条参考音频及音乐编辑，输出10秒至10分钟的44.1kHz MP3和WAV。适合原创短片配乐、品牌音乐与音频试稿。可通过百炼 API 调用，文档所列无参考及有参考音频的原价分别为0.2元及0.4元每首，实际费用以平台为准；参考素材应具有使用授权。",
+        "brief": "阿里推出支持多参考音频和局部编辑的音乐模型，可为原创动画、广告和宣传片试制不同长度的背景音乐。",
+        "link": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+        "extra": "https://m.ithome.com/html/1047576.htm",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": "",
+        "command": ""
+      },
+      {
+        "rank": 5,
+        "title": "以前比谁生成快，如今 ChatGPT 靠替换旧回答赢了体验",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-23（原文显示3天前），近7天补充",
+        "summary": "作者观察到补充正确资料后，ChatGPT 曾用新分析替换旧长篇回答，减少用户辨认失效结论的负担。可借鉴到专业研究 Agent、报告修订和项目协作：区分当前有效版本与历史记录，明确改动范围，保留必要的回溯机制。这是作者记录的具体交互案例，不表示所有账号或场景均支持。优设页面显示约9.8k观众、9.7分（27人评分），评分并非点赞；评论总量未可靠取得。",
+        "brief": "优设作者记录了 ChatGPT 替换旧回答的交互案例，可借鉴到报告修订与研究助手，减少过时结论造成的阅读负担。",
+        "link": "https://www.uisdc.com/hunter/0221692952.html",
+        "metrics": [
+          9800,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": "",
+        "extra": "",
+        "command": ""
+      },
+      {
+        "rank": 6,
+        "title": "昆仑万维 Mureka-Synth：乐谱驱动的歌声与独奏乐器合成",
+        "category": "设计工具",
+        "author": "Mureka / 昆仑万维",
+        "when": "2026-12-24发布，12-26优设收录",
+        "summary": "技术报告介绍以 MIDI 音符或连续音高曲线控制歌声与独奏乐器的零样本合成模型，支持哼唱转乐器、乐器旋律转歌声等研究方向。适合原创音乐分轨构思及音色试制。报告于12月1日公开，产品发布报道为12月24日；国内实际开放范围尚需确认，不等同于可生成完整多轨编曲的通用工具。",
+        "brief": "昆仑万维发布乐谱驱动的音频合成模型，可将原创旋律用于歌声或独奏乐器的音色试制，国内开放范围待确认。",
+        "link": "https://arxiv.org/abs/2612.01613",
+        "extra": "https://stcn.com/article/detail/4394910.html",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": "",
+        "command": ""
+      },
+      {
+        "rank": 7,
+        "title": "京东 PC 端上线面向 Computer Use 的语音支付",
+        "category": "交互设计",
+        "author": "京东",
+        "when": "2026-12-25发布，12-26优设收录",
+        "summary": "据公开发布报道，AI 协助完成选购及进入收银台后，界面展示订单金额，由用户通过语音明确确认，经声纹核验及风控后付款。其交互设计价值在于区分 Agent 代办和用户对高风险操作的授权，适合研究电商智能体、支付确认及权限控制流程，并非允许 AI 自主扣款。",
+        "brief": "京东将语音确认接入 AI 网页购物的支付环节，产品设计师可参考其保留每笔付款人工确认权的交互机制。",
+        "link": "https://www.ithome.com/1/047/739.htm",
+        "extra": "https://www.uisdc.com/news",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "x": "",
+        "command": ""
+      }
+    ],
+    "supplement": []
   }
 }
