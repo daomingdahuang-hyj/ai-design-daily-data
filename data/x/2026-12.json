@@ -4758,5 +4758,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-26": {
+    "note": "北京时间2026-12-25 09:38至12-26 09:38为主，另补12月24日2条近7天内容。通过公开搜索索引及AnyAPI检索X公开帖，ScrapeCreators核对原帖ID与互动快照；X首页不可访问，非全站覆盖。浏览、点赞、讨论（回复+引用）Min-Max归一化等权，转发单列；Karim帖浏览量采用AnyAPI快照，其余采用ScrapeCreators快照。与月度历史归档去重。作者演示与自报功能不等于独立测试，未能确认直接加载及嵌入许可的原图未写入。优先可复用Skill，未能独立打开的仓库或技能页面已注明。",
+    "top": [
+      2,
+      3,
+      7
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "author": "@Sujay__Raj",
+        "when": "2026-12-25 21:01",
+        "title": "一套面向生产级网页的 AI 界面去模板化审查提示词",
+        "category": "设计方法",
+        "metrics": [
+          168850,
+          1099,
+          83,
+          8,
+          80
+        ],
+        "brief": "Sujay 分享专业产品设计审查提示词，帮助开发者在功能已完成后识别冗余卡片、徽标和视觉噪声。",
+        "summary": "作者公开面向 Claude Code、Codex 等编码助手的 UI 审查提示词，从卡片过多、无意义徽标、随机渐变、空白和多余解释等常见问题切入。适合已有 SaaS、后台或网页：先保留真实功能，要求 Agent 审查并记录问题，再逐页修订与验证；不是可安装 Skill。",
+        "link": "https://x.com/Sujay__Raj/status/2136447337807429837",
+        "x": "https://x.com/Sujay__Raj/status/2136447337807429837",
+        "extra": "",
+        "command": ""
+      },
+      {
+        "rank": 2,
+        "author": "@gwevans6",
+        "when": "2026-12-26 04:45",
+        "title": "deslop-ui：用七条具体规则精简 AI 生成界面",
+        "category": "Skill",
+        "metrics": [
+          6090,
+          95,
+          5,
+          1,
+          4
+        ],
+        "extra": "https://github.com/gwevans/skills",
+        "command": "npx skills add gwevans/skills --skill deslop-ui",
+        "brief": "Grant 用新视频演示界面精简原则，并公开可安装的 deslop-ui，适合清理业务后台的视觉噪声。",
+        "summary": "作者展示七类常见修改，包括删除发光、无意义渐变和闪烁点，减少无用文字及分隔线，仅用颜色表达含义，隐藏不适用区块，改善空状态并避免滥用 KPI 卡片。仓库 README 已核实安装命令。先审查 SKILL.md，在独立分支对一个真实业务页面做前后对比，保留必要的业务信息。",
+        "link": "https://x.com/gwevans6/status/2136563933653688808",
+        "x": "https://x.com/gwevans6/status/2136563933653688808"
+      },
+      {
+        "rank": 3,
+        "author": "@halfxai",
+        "when": "2026-12-24 23:20",
+        "title": "A2UI 实操分享：用官方 Skill 让 Agent 组合可交互的原生组件",
+        "category": "Skill",
+        "metrics": [
+          3559,
+          25,
+          10,
+          0,
+          5
+        ],
+        "extra": "https://a2ui.org/",
+        "command": "npx skills add a2ui-project/a2ui",
+        "brief": "HalfX 演示 A2UI 生成式界面思路，可借助官方 Skill 将对话结果转化为品牌一致的表单与交互图表。",
+        "summary": "近7天补充，社区作者分享 A2UI 的交互表单和图表示例。官方站已核实开源框架、原生组件目录、声明式 JSON 渲染、双向绑定及安装命令。适合探索 Agent 根据任务生成业务界面：先运行官方快速入门，在测试应用注册表单、图表和按钮，再检查数据绑定、权限和操作反馈。不是框架今日首发，勿将所有生成代码模式混同为安全的原生目录模式。",
+        "link": "https://x.com/halfxai/status/2136119937957855294",
+        "x": "https://x.com/halfxai/status/2136119937957855294"
+      },
+      {
+        "rank": 4,
+        "author": "@tarasshyn",
+        "when": "2026-12-25 23:59",
+        "title": "Paper × Claude 实战：把散落在代码里的组件变成可视化设计系统",
+        "category": "实战案例",
+        "metrics": [
+          1823,
+          33,
+          8,
+          0,
+          2
+        ],
+        "extra": "https://paper.design/",
+        "brief": "Taras 展示用 Paper 和 Claude 整理复用组件及产品流程的实践，适合已有代码但设计规范不统一的项目。",
+        "summary": "作者分享将原本只存在于代码、且一致性不足的设计系统迁移到 Paper 画布的个人实践，以 Claude 协助构建可复用组件并逐步整理界面及流程。可先选导航、表单、列表三个核心组件建立一致规则，再逐步迁移页面；尚未公开完整操作脚本，非新功能首发。",
+        "link": "https://x.com/tarasshyn/status/2136491979454193719",
+        "x": "https://x.com/tarasshyn/status/2136491979454193719",
+        "command": ""
+      },
+      {
+        "rank": 5,
+        "author": "@simciudev",
+        "when": "2026-12-25 21:06",
+        "title": "Refkit 新发布：从参考网站提取设计系统并交给 MCP Agent",
+        "category": "MCP",
+        "metrics": [
+          257,
+          9,
+          7,
+          0,
+          1
+        ],
+        "brief": "开发者展示 Refkit 将参考网站的设计系统交给编码 Agent 的做法，可用于研究合法授权的网页设计规范。",
+        "summary": "作者在原帖宣布 Refkit，称可读取网站设计系统并通过 MCP 交给 Agent，减少仅凭截图猜测样式的工作。适合分析自有或获授权的参考页面。当前仅核实作者公开演示，未取得匹配的独立配置文档或安装方式，不能确认支持范围、定价或还原精度；不与其他同名项目混淆。",
+        "link": "https://x.com/simciudev/status/2136448437314871758",
+        "x": "https://x.com/simciudev/status/2136448437314871758",
+        "extra": "",
+        "command": ""
+      },
+      {
+        "rank": 6,
+        "author": "@halfxai",
+        "when": "2026-12-26 07:51",
+        "title": "原生 HTML/CSS/JS 组件库增加 Agent 可读 Skill 与机器接口",
+        "category": "Skill",
+        "metrics": [
+          561,
+          7,
+          7,
+          0,
+          0
+        ],
+        "extra": "https://ui.halfxai.com/skill/SKILL.md",
+        "brief": "HalfX 为自己的原生组件库增加 Skill 与机器可读代码入口，旨在帮助 Agent 按需选择并嵌入真实组件。",
+        "summary": "作者称为 54 个原生组件提供 SKILL.md、llms-full.txt 和 components.json，统一 hx- 类名前缀并支持减弱动效，减少框架依赖和样式冲突。建议先让 Agent 读取作者提供的技能说明及 https://ui.halfxai.com/llms.txt，在隔离页面验证实际组件与可访问性。本站与技能文件本轮未能独立加载，数量与兼容性为作者自述，不填写安装命令。",
+        "link": "https://x.com/halfxai/status/2136610841130913949",
+        "x": "https://x.com/halfxai/status/2136610841130913949",
+        "command": ""
+      },
+      {
+        "rank": 7,
+        "author": "@karimsaif0",
+        "when": "2026-12-25 22:30",
+        "title": "Design Skill 浏览器扩展发布：选择网页区块后交给 AI 或 Framer",
+        "category": "设计转代码",
+        "metrics": [
+          212,
+          3,
+          3,
+          0,
+          1
+        ],
+        "extra": "https://www.framer.com/marketplace/plugins/design-skill-for-framer/",
+        "brief": "Karim Saif 发布可选择网页区块的浏览器扩展，支持将授权参考设计导入 Framer 并继续编辑。",
+        "summary": "原作者宣布 Chrome 扩展上线，选择网页区域后可交给编码 Agent 重建。Framer Marketplace 确认配套插件支持可编辑图层、响应式变体、代码组件和样式导入；复杂脚本、三维及视频不保证完整还原。扩展免费安装，部分导入能力需要付费。仅对自有或获授权设计使用。安装入口：https://chromewebstore.google.com/detail/design-skill/aclhlclleofkcjjolaaiedifkmfgdcpn 。产品名虽为 Design Skill，但属于浏览器扩展/插件，并非通用 Agent Skill。",
+        "link": "https://x.com/karimsaif0/status/2136469518897586524",
+        "x": "https://x.com/karimsaif0/status/2136469518897586524",
+        "command": ""
+      },
+      {
+        "rank": 8,
+        "author": "@LaBestiaELC",
+        "when": "2026-12-26 03:28",
+        "title": "desloping：针对徽标噪声、嵌套弹窗与布局位移的 UI Skill",
+        "category": "Skill",
+        "metrics": [
+          93,
+          1,
+          1,
+          0,
+          0
+        ],
+        "extra": "https://github.com/openrise-hub/skills",
+        "command": "npx skills add openrise-hub/skills --skill desloping",
+        "brief": "作者公开自己日常使用的 desloping 技能，集中处理多余标签、嵌套弹窗、布局跳动及生硬文案。",
+        "summary": "原作者在 X 发布可复用的 desloping Skill 与安装命令，目标是清理标题上方冗余小字、过量徽标、嵌套弹窗、累积布局偏移（CLS）和僵硬文案。适合现有表单及工作台的交互审查。仓库本轮未独立打开，命令仅来自已核实的作者原帖；安装前应先查看源码及权限，不能视作已实测。",
+        "link": "https://x.com/LaBestiaELC/status/2136544702019039245",
+        "x": "https://x.com/LaBestiaELC/status/2136544702019039245"
+      },
+      {
+        "rank": 9,
+        "author": "@cyclotoco",
+        "when": "2026-12-26 00:58",
+        "title": "Morrow Wearable：内置六项 Agent Skills 的 Framer 健康产品模板",
+        "category": "设计工具",
+        "metrics": [
+          133,
+          2,
+          0,
+          0,
+          0
+        ],
+        "extra": "https://www.framer.com/marketplace/templates/morrow-wearable/",
+        "brief": "Cycloto 发布面向健康设备与会员产品的 Framer 模板，内置六项技能，可协助新增页面及统一品牌内容。",
+        "summary": "官方 Marketplace 确认模板包含设计系统页、互动传感器图、数据动效、CMS 与响应式组件，并内置六项面向 Framer Agent 的技能，用于加页、撰写文案、发布故事、品牌重设和检查。作者宣布上线后72小时免费，具体权益以领取页面为准。适合作为产品叙事及 Agent-ready 模板的参考，不把整套模板误标为独立 Skill。",
+        "link": "https://x.com/cyclotoco/status/2136507004315422842",
+        "x": "https://x.com/cyclotoco/status/2136507004315422842",
+        "command": ""
+      },
+      {
+        "rank": 10,
+        "author": "@solsol9292",
+        "when": "2026-12-24 11:56",
+        "title": "SkillRuns 更新：安装前先看 Skill 与原始 AI 输出的可视化对照",
+        "category": "设计资源",
+        "metrics": [
+          27,
+          0,
+          0,
+          0,
+          0
+        ],
+        "extra": "https://skillruns.com/",
+        "brief": "SkillRuns 团队公布新的可视化预览与输出差异对照方式，帮助设计师先观察技能效果，再决定是否下载安装。",
+        "summary": "近7天补充，作者宣布 SkillRuns 更新为视觉优先的体验，新增可交互预览、使用与不使用 Skill 的对照和 UI/动效/视觉 QA 等技能。官网已核实可查看同题对照、回放及在线试用，但网页索引与作者宣布的最新总量不一致，故不采用具体数量。部分在线测试消耗积分、部分技能需要付费，平台自报结果不等于独立基准评测。",
+        "link": "https://x.com/solsol9292/status/2135947593641345375",
+        "x": "https://x.com/solsol9292/status/2135947593641345375",
+        "command": ""
+      }
+    ],
+    "supplement": []
   }
 }
