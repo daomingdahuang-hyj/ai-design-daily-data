@@ -2197,5 +2197,116 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-27": {
+    "note": "北京时间2026-12-27 10时检索。优设首页、全部文章、Skill标签、细节猎人、AI情报、行业热榜及优设旗下AI星踪岛。首页与情报频道存在12月26/27日快照差异；重复快讯及已归档文章剔除。近24小时交互案例日期为相对时间估计；另补近期未归档的12月25日工具更新，以及两项近14天发布、近期收录的内容，已注明实际发布日期或收录时间。未发现新增且可单独核验的可安装设计Agent Skill，不凑数；Elyx为设计工具而非独立Skill，安装命令是官方CLI。缺少可靠可比的点赞、浏览与评论数据，按实用性及与设计工作的相关性排序，metrics均为null，不计算综合评分。未独立安装测试；未确认可公开嵌入及直接加载的配图，省略image。",
+    "top": [
+      1,
+      2,
+      3
+    ],
+    "items": [
+      {
+        "title": "Elyx：让可编辑设计文件与代码共用 Git 版本管理",
+        "category": "设计工具",
+        "author": "Elyx 团队；AI星踪岛",
+        "when": "2026-12-17正式发布；12-25优设旗下AI星踪岛收录",
+        "summary": "官方发布页确认纯文本 .elyx 格式、可视化画布、React 组件导入及免费 CLI，可由编程 Agent 读取、修改、检查并渲染设计文件。适合既有产品的设计与开发协同。先在隔离项目导入一个页面，验证组件、变量及 Git 差异；多 Agent 并行画布属于 Pro 功能。属于近14天发布、近期收录的补充工具，不是今日首发。",
+        "brief": "Elyx 团队让可编辑设计稿与代码共用版本管理，设计师可先导入单个页面测试与 Codex 的协作流程。",
+        "link": "https://aixzd.com/elyx",
+        "extra": "https://elyx.design/updates/launch",
+        "command": "npm i -g @elyx-design/cli",
+        "rank": 1,
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "title": "Renderforest 接入 GPT Image 2.6：多图参考与 SVG 输出",
+        "category": "设计工具",
+        "author": "Renderforest",
+        "when": "2026-12-25官方更新；12-26优设热榜收录",
+        "summary": "Renderforest 官方更新日志介绍 Flare 与 Sunburst 两个选项，最多10张参考图，支持 JPG、透明背景 PNG 与 SVG 输出。可用自有品牌参考图试制图标、插画和系列视觉素材，先验证 SVG 是否便于编辑及风格一致性。功能来自平台官方说明，未独立实测；实际权益和生成费用以账户为准。",
+        "brief": "Renderforest 新增多参考图与 SVG 输出能力，设计师可用自有品牌素材试制系列图标和插画。",
+        "link": "https://www.renderforest.com/release-notes",
+        "extra": "https://hot.uisdc.com/",
+        "command": "",
+        "rank": 2,
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "title": "阶跃星辰 StepCanvas：面向网页、3D与代码生视频创作者的模型支持计划",
+        "category": "设计资源",
+        "author": "阶跃星辰",
+        "when": "2026-12-16发布；12-26至27优设情报收录（近14天补充）",
+        "summary": "官方申请页确认面向网页、三维、游戏及 Code2Video 创作者提供审核制专属模型与额度支持。申请者需登录开放平台，提供1至3个可访问代表作及下一步创意计划，通常1至3个工作日获得审核结果。适合需要反复试验的交互网站和可编辑视频项目；并非人人免费获得额度，具体支持方式以审核为准。",
+        "brief": "阶跃星辰开放创意支持计划，网页、三维和代码视频创作者可提交代表作申请专属模型及额度。",
+        "link": "https://platform.stepfun.com/stepcanvas",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "rank": 3,
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "title": "Google Antigravity 原生支持简体中文等30种界面语言",
+        "category": "设计工具",
+        "author": "Google Antigravity 团队",
+        "when": "2026-12-25官方宣布；12-26优设热榜收录",
+        "summary": "官方设置文档确认桌面和网页界面支持30种语言，可通过 Settings > Appearance > Language 选择简体中文。12月24日 v2.43.1 修复部分已登录用户找不到语言菜单的问题。适合降低设计师使用 Agent 开发环境的学习门槛；该设置仅影响界面，不改变 Agent 按提示词语言回答的机制，功能逐步开放。",
+        "brief": "Google 为 Antigravity 增加简体中文等界面语言，设计师可在外观设置切换，降低使用开发工具的门槛。",
+        "link": "https://antigravity.google/docs/settings/",
+        "extra": "https://hot.uisdc.com/",
+        "command": "",
+        "rank": 4,
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "title": "控件占空间一定要改小吗？阿里云双 11 活动页给出了另一种答案",
+        "category": "交互设计",
+        "author": "天邪&慧慧",
+        "when": "约2026-12-26（优设详情页显示1天前）",
+        "summary": "优设细节猎人记录阿里云 AI 活动页的角色切换设计：选中项放大并自动居中，配合价值说明联动下方案例和数据。可用于角色化导航、AI 工具入口、产品展示与专题页设计，同时应明确选中角色与推荐产品的关系。页面9分、2人评分，不作为点赞；评论提示未独立验证。",
+        "brief": "优设作者拆解阿里云的角色导航，设计师可借鉴放大选中项并联动案例的方式，让导航同时承担内容表达。",
+        "link": "https://www.uisdc.com/hunter/0221693189.html",
+        "extra": "",
+        "command": "",
+        "rank": 5,
+        "x": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
