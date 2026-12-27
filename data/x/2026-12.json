@@ -4969,5 +4969,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-27": {
+    "note": "北京时间2026-12-26 09:38至2026-12-27 09:38；X首页不可直接访问，通过公开搜索、AnyAPI发现及ScrapeCreators逐条复核原帖与互动快照，结合项目公开仓库和官网查证，排除历史重复。浏览量、点赞量、回复+引用分别Min-Max归一化等权排名，转发单列；非全站排名。所有五项指标均已取得。Skill源码未安装实测；原帖或官方图片的直接加载与嵌入授权未同时确认，故不填image。",
+    "top": [
+      6,
+      9,
+      5
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Scrolltide 新案例：随光标转动的时尚网站三维角色",
+        "category": "Skill",
+        "author": "@amananimates",
+        "when": "2026-12-26 11:37",
+        "summary": "Aman Singh 展示了以 Claude 驱动的时尚网站，人物跟随光标转动。既有 Scrolltide AI Studio Skill 的新实战，仓库现列出12个免费完整示例，含 WebGL 随光标转动、逐帧滚动及桌面与手机五个进度点的截图验收。适合沉浸式文旅、品牌页面。先安装 Claude Code 插件，选择接近的示例并替换自有素材。",
+        "brief": "Aman 展示了跟随光标转动的时尚网页，可借助更新后的开源技能制作具有空间感的品牌或文旅网站。",
+        "link": "https://x.com/amananimates/status/2136667786588180820",
+        "x": "https://x.com/amananimates/status/2136667786588180820",
+        "extra": "https://github.com/scrolltide/ai-studio-skill",
+        "command": "/plugin marketplace add scrolltide/ai-studio-skill\n/plugin install ai-studio@scrolltide",
+        "metrics": [
+          92031,
+          1322,
+          26,
+          11,
+          112
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "D3 Motion 更新：弹簧物理与自然光标动效 Skill",
+        "category": "Skill",
+        "author": "@UxDamini_",
+        "when": "2026-12-27 00:33",
+        "summary": "作者更新 D3 Motion 技能，原帖介绍弹簧物理、流畅过渡、自然光标运动及60/120 FPS输出目标。作者的下载页同时列出 D3 Motion 与 Showcase Motion 两个 SKILL.md ZIP，免费但需要粘贴其帖子链接并关注作者后使用 JavaScript 下载；未实际安装或验证导出表现。适合界面微交互及产品演示。",
+        "brief": "Damini 更新了用于自然界面动效的技能，可尝试改善光标运动和过渡手感；免费下载需按作者要求解锁。",
+        "link": "https://x.com/UxDamini_/status/2136863080235868256",
+        "x": "https://x.com/UxDamini_/status/2136863080235868256",
+        "extra": "https://uxdamini-skills.pages.dev/",
+        "command": "",
+        "metrics": [
+          27843,
+          438,
+          5,
+          1,
+          28
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "六套官方设计体系如何沉淀为项目 DESIGN.md",
+        "category": "设计方法",
+        "author": "@python_xxt",
+        "when": "2026-12-26 12:01",
+        "summary": "作者给出完整提示词：在 Apple HIG、Material 3、Fluent 2、Carbon、Atlassian 和 Ant Design 中按业务与技术栈选一套，提取布局栅格、间距、字体、层级及响应式规则，生成 DESIGN.md 与可复用规则，渲染后截图复查。不是已发布安装包，适合已有网站和企业后台的规范治理；避免混用冲突的 Token。",
+        "brief": "作者把六套成熟设计体系组织成一套可执行提示词，帮助团队选定规范、统一设计变量并在改版后截图验收。",
+        "link": "https://x.com/python_xxt/status/2136673769246830930",
+        "x": "https://x.com/python_xxt/status/2136673769246830930",
+        "extra": "https://developer.apple.com/design/human-interface-guidelines/",
+        "command": "",
+        "metrics": [
+          15552,
+          177,
+          2,
+          2,
+          32
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Design Harness 八项职责：从设计规范到影响分析和客户汇报",
+        "category": "设计方法",
+        "author": "@llsbetdigital",
+        "when": "2026-12-26 17:53",
+        "summary": "作者进一步公开既有设计系统 Harness 的八项分工：初始化规范、按客户组织、检查 Agent 可执行程度、比较 Figma 与代码、预判修改影响、记录决策依据及批准人、周度摘要、客户报告。新内容为具体职责拆解而非重复概念。可在项目内建立变更决策日志和影响评估流程，尚未核实公开可安装技能包，因此归为设计方法。",
+        "brief": "作者拆解了设计系统维护的八项工作，尤其强调记录变更原因和审批人，帮助多 Agent 项目持续保持一致。",
+        "link": "https://x.com/llsbetdigital/status/2136762385125814447",
+        "x": "https://x.com/llsbetdigital/status/2136762385125814447",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          717,
+          16,
+          7,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Compo：点击视频中的元素让 Claude 或 Codex 修改",
+        "category": "动效与3D",
+        "author": "@berkant_thedev",
+        "when": "2026-12-27 08:16",
+        "summary": "开发者发布 Compo 原型。官网确认其以项目文件和文本镜头代码为基础，支持点选画面元素后用自然语言修改、可编辑平面图形和文字、节拍对齐、版本回退及最高1080p MP4输出，提供 Mac 下载及在线演示。并非能无损逆向任意视频的完整工程；视频反编译质量及收费未实测。适合产品发布短片与代码动效局部返修。",
+        "brief": "Berkant 制作了与 Claude、Codex 协作的动效编辑器，可点选画面元素提出修改要求，减少整段动画返工。",
+        "link": "https://x.com/berkant_thedev/status/2136979598655062068",
+        "x": "https://x.com/berkant_thedev/status/2136979598655062068",
+        "extra": "https://trycompo.com/",
+        "command": "",
+        "metrics": [
+          203,
+          6,
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "UI/UX Master：三套首屏竞争与真实操作验收",
+        "category": "Skill",
+        "author": "@Legendaryy",
+        "when": "2026-12-27 05:35",
+        "summary": "原帖介绍免费开源 UI/UX Master，仓库 README 已核实。工作流先明确用户目标，生成三套首屏并筛选，再完成空状态、撤销等实际交互，使用 Playwright/Pillow 检查点击、对比度、文字裁切、触控目标及布局。作者公布的六个需求、两个模型评审共12次对照中11次选择使用 Skill 的页面，属项目自测而非独立结论。适合业务原型与界面验收，安装后重开会话并通过 $ui-ux-master 调用 Codex。",
+        "brief": "UI/UX Master 将多方案设计、真实操作和自动验收串起来，适合用同一业务需求测试界面设计与交互质量。",
+        "link": "https://x.com/Legendaryy/status/2136939020651507979",
+        "x": "https://x.com/Legendaryy/status/2136939020651507979",
+        "extra": "https://github.com/vibecodooor/ui-ux-master",
+        "command": "npx skills add vibecodooor/ui-ux-master",
+        "metrics": [
+          1388,
+          8,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Design Canvas：在无限画布中并排探索四个可交互方案",
+        "category": "产品原型",
+        "author": "@ramgoel_",
+        "when": "2026-12-26 15:57",
+        "summary": "Ram Goel 展示基于 Vercel AI SDK 的无限画布原型：连接自己的 Agent 与 MCP，生成多个布局变体，选中并操作真实交互，再尝试导出 Figma 或交付开发。演示站已读取到餐饮列表样例；未实测连接与导出功能。适合同题比较业务界面，不必先修改生产代码。",
+        "brief": "Ram 制作了面向 Agent 的设计探索画布，可以在同一空间比较多个可交互界面，再选择方案进入设计交付。",
+        "link": "https://x.com/ramgoel_/status/2136733174755733668",
+        "x": "https://x.com/ramgoel_/status/2136733174755733668",
+        "extra": "https://design-canvas-coral.vercel.app/",
+        "command": "",
+        "metrics": [
+          1329,
+          17,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Figma Console MCP：桌面桥接、界面生成与代码交付实操",
+        "category": "MCP",
+        "author": "@faizintifada",
+        "when": "2026-12-26 09:59",
+        "summary": "作者发布约18分钟教程，演示创建 Figma access token、在 Claude Code 配置 MCP、导入 Desktop Bridge、连接检测、首屏与深色模式、Slides、动效和设计转代码。项目文档确认本地模式需 Node.js 18+、Figma Desktop 与 MCP 客户端；远程 SSE 单独使用为只读，云配对及本地模式权限不同，不将作者所称 unlimited 视为所有账户无限额。",
+        "brief": "Faiz 演示如何连接本地 Figma 桌面桥接，让 Agent 读取和修改设计稿，再将界面交给开发工具实现。",
+        "link": "https://x.com/faizintifada/status/2136643134344102282",
+        "x": "https://x.com/faizintifada/status/2136643134344102282",
+        "extra": "https://github.com/southleft/figma-console-mcp",
+        "command": "",
+        "metrics": [
+          1134,
+          47,
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "macloud-ui：面向后台表格、看板与表单的设计 Skill",
+        "category": "Skill",
+        "author": "@macloudgo",
+        "when": "2026-12-26 22:45",
+        "summary": "MaCloud 发布自身后台设计方法，仓库确认包含间距、颜色、组件取舍、弹窗和动效规范，以及可运行检查脚本 check.js、示例与同题前后对照；会优先沿用现有 shadcn、Ant Design、MUI 等组件。MIT许可，默认浅色桌面端，不是宣传页专用。Codex 安装可使用 skills CLI，文档要求 Node.js 22.20+，建议先审查源码并在测试项目运行。",
+        "brief": "MaCloud 把自己的后台设计方法封装成技能，适合利用现有组件库整理订单列表、经营看板和高频业务表单。",
+        "link": "https://x.com/macloudgo/status/2136835821814841584",
+        "x": "https://x.com/macloudgo/status/2136835821814841584",
+        "extra": "https://github.com/indotalent01/macloud-ui",
+        "command": "npx skills add indotalent01/macloud-ui",
+        "metrics": [
+          23,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Majestic UI Skill：38套参考页与12项真实浏览器检查",
+        "category": "Skill",
+        "author": "@AayanShips",
+        "when": "2026-12-26 19:33",
+        "summary": "作者在设计技能推荐帖中介绍自己的 Majestic UI。公开仓库确认包含38个手工调整的参考页面、去模板化规则、12项质量检查与浏览器测量脚本，MIT许可。适合落地页、产品界面及仪表盘，先在独立项目安装并固定需求进行对照，避免和已有审美 Skill 职责冲突。本期为新推荐而非首次发布。",
+        "brief": "Aayan 推荐自己开发的界面设计技能，用真实参考页与浏览器检查帮助 Agent 改善布局并减少模板化输出。",
+        "link": "https://x.com/AayanShips/status/2136787358263755088",
+        "x": "https://x.com/AayanShips/status/2136787358263755088",
+        "extra": "https://github.com/Aayan15728/majestic-ui-skill",
+        "command": "npx skills add https://github.com/Aayan15728/majestic-ui-skill",
+        "metrics": [
+          611,
+          9,
+          0,
+          0,
+          5
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
