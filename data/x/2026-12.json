@@ -5180,5 +5180,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-28": {
+    "note": "北京时间2026-12-27 09:38至12-28 09:38为主；Cinetic 3.1 为近7天补充。以公开X搜索（AnyAPI）发现候选，ScrapeCreators逐条核对原帖ID、时间和五项互动快照；未读取X登录态首页。浏览、点赞、讨论（回复+引用）Min-Max归一化等权计算，转发单列，仅代表本期候选。结合公开仓库及官方文档核实功能；部分作者官网/技能页未能打开，已逐条注明，未独立安装。已核对月度历史原帖及主题，既有产品仅收实质更新或不同实战。原帖图片的公开直链加载与嵌入许可未同时核实，省略image。",
+    "top": [
+      1,
+      8,
+      4
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Cinetic 3.1：可编辑字形遮罩、路径文字和配音时间轴",
+        "category": "Skill",
+        "author": "LexnLin",
+        "when": "2026-12-27 03:05",
+        "summary": "Leon Lin 发布 Cinetic Studio 3.1，并用该技能制作自己的更新短片。新增在文字内部播放影像、沿路径排字、依据录音逐词对齐的 Phrasing 编辑器和四组交互动效研究，可将产品发布、功能演示及知识动画保留为可编辑工程。官方发布页提供源码、示例、字幕和动效资产；安装后打开 assets/phrasing.html 试验配音同步。此为此前 v3 的实质更新，原帖在近24小时之外，作为近7天补充。",
+        "brief": "作者开放新版文字动效与录音同步工作流，设计师可以从一段配音出发制作可编辑的产品演示短片。",
+        "link": "https://github.com/Leonxlnx/cinetic",
+        "extra": "https://github.com/Leonxlnx/cinetic/releases",
+        "command": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+        "metrics": [
+          37729,
+          839,
+          49,
+          14,
+          28
+        ],
+        "x": "https://x.com/LexnLin/status/2136901233567027589"
+      },
+      {
+        "rank": 2,
+        "title": "Meng To 分享四种可复用的三维角色动作与绑定工具",
+        "category": "设计资源",
+        "author": "MengTo",
+        "when": "2026-12-27 17:45",
+        "summary": "作者整理 Gait Motion、Scenario Blender 插件、Motion Lab 及 Conceptual Smooth Rigging 四种角色动画资源。已核实 Gait Motion 能生成行走与小跑的 BVH 骨架和接地、膝角数据；Conceptual Smooth Rigging 是可安装的 Blender Agent Skill，包含绑定、关节变形、场景接触和多角度验收流程。建议先安装后者，以一个已有角色的脚底接触或关节穿插为测试，需本地 Blender 和可访问场景文件。其余工具以原帖为准，未逐一实测。",
+        "brief": "Meng To 推荐了从步态生成到关节修复的角色动画资源，可用来改善三维角色动作的自然度和场景接触。",
+        "link": "https://github.com/gokayfem/conceptual-smooth-rigging",
+        "extra": "https://github.com/na-bey/gait-motion",
+        "command": "npx skills add gokayfem/conceptual-smooth-rigging",
+        "metrics": [
+          44683,
+          675,
+          23,
+          6,
+          59
+        ],
+        "x": "https://x.com/MengTo/status/2137122619698909310"
+      },
+      {
+        "rank": 3,
+        "title": "Scrolltide 新案例：让雨水、热量与积雪改变网页文字",
+        "category": "实战案例",
+        "author": "himanshubuildss",
+        "when": "2026-12-28 03:03",
+        "summary": "作者展示使用 Claude 和既有 Scrolltide AI Studio Skill 制作天气主题的互动文字：雨水填充字形、热量融化字形、雪覆盖文字。不同于前一期时尚角色随光标旋转的案例，本次重点是环境状态与排版联动。仓库已核实提供滚动动画、分层视差以及桌面和移动端检查工作流，但原帖特效的完整工程未独立核实。可先用一个标题做天气状态切换实验，检查性能、可读性及减少动效模式。",
+        "brief": "作者用天气变化驱动文字的视觉状态，可借鉴这一方式制作沉浸式网页标题和互动专题页面。",
+        "link": "https://github.com/scrolltide/ai-studio-skill",
+        "extra": "https://scrolltide.co",
+        "command": "",
+        "metrics": [
+          1009,
+          27,
+          3,
+          0,
+          3
+        ],
+        "x": "https://x.com/himanshubuildss/status/2137263169504743817"
+      },
+      {
+        "rank": 4,
+        "title": "Outclass MCP 实操：把 ChatGPT 中的设计送入 Figma 编辑",
+        "category": "MCP",
+        "author": "aadarshhx8",
+        "when": "2026-12-27 13:44",
+        "summary": "Outclass 创建者分享从产品想法、页面生成到 Figma 交付的工作流。官方 MCP 文档确认可将 Agent 生成的屏幕转为可编辑文本、命名图层和 Auto Layout，返回项目链接及 Copy to Figma 页面；不读取现有 Figma 文件。最短上手：在支持远程 MCP 的客户端配置 https://outclass.design/mcp，登录并授权，先生成单个设置页，再粘贴进 Figma。MCP 需要有效 Pro 或 Team 方案，具体账号接入资格以客户端为准。",
+        "brief": "Outclass 创建者演示了把对话中生成的产品界面交付为 Figma 可编辑图层，便于设计师继续精修。",
+        "link": "https://outclass.design/mcp-server",
+        "extra": "https://outclass.design/",
+        "command": "claude mcp add --transport http --scope user outclass https://outclass.design/mcp",
+        "metrics": [
+          143,
+          4,
+          2,
+          0,
+          1
+        ],
+        "x": "https://x.com/aadarshhx8/status/2137062151647068391"
+      },
+      {
+        "rank": 5,
+        "title": "Paper Folds：将卡片设计成可逐层展开的折纸面板",
+        "category": "Skill",
+        "author": "batukrskl",
+        "when": "2026-12-27 13:06",
+        "summary": "作者发布 /paper-folds，展示类似地图折页的铰接面板展开方式，强调折痕、光影与面板之间的空间关系。适合专题地图、项目详情或有层次的内容揭示；可先在局部组件中验证展开与收起、键盘可达、减少动效及移动端布局。作者的独立 Skill 指南地址来自原帖，但本轮未能打开，安装方式及源码未核实。",
+        "brief": "Batuhan 展示了带折痕和光影的卡片展开交互，可用于地图专题或项目详情的分层信息揭示。",
+        "link": "https://itsbatu.com/skills/paper-folds/",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          768,
+          16,
+          0,
+          0,
+          1
+        ],
+        "x": "https://x.com/batukrskl/status/2137052426691567994"
+      },
+      {
+        "rank": 6,
+        "title": "Arego：开发者展示支持本地运行和 MCP 的设计编辑器",
+        "category": "设计工具",
+        "author": "lassejlv",
+        "when": "2026-12-28 09:33",
+        "summary": "开发者在原帖展示 Arego，称其采用 Rust 与 GPU 渲染 HTML/CSS，支持本地运行、MCP 和跨平台使用，云同步与协作另有服务。可关注本地设计文件与编码 Agent 的协同，先在独立样例中验证设计编辑、导出及数据保存。官网本轮未成功打开，因此平台支持、免费范围和实际安装方式均仅为作者自述，尚未独立验证。",
+        "brief": "开发者展示了可本地运行并连接 Agent 的设计编辑器，值得测试设计资产能否在本机持续维护。",
+        "link": "https://arego.design/",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          42,
+          3,
+          1,
+          1,
+          0
+        ],
+        "x": "https://x.com/lassejlv/status/2137361244730339450"
+      },
+      {
+        "rank": 7,
+        "title": "Canvas4agents：在一条需求下探索多个产品原型",
+        "category": "产品原型",
+        "author": "ocabraljuao",
+        "when": "2026-12-28 00:41",
+        "summary": "作者展示 canvas4agents，声称可从一条提示词探索三个方案、生成设计系统及组件与页面，并支持评论修改和链接评审，兼容 Claude Code、ChatGPT 等 MCP 客户端。适合在开发前比较同一业务需求的不同页面布局。官网未能独立打开，接入配置、价格及实际生成范围仍待确认，不建议直接用于生产项目。",
+        "brief": "开发者展示了通过对话探索多个原型并集中评审的方式，可用于产品早期的设计方向选择。",
+        "link": "https://canvas4agents.dev/",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          29,
+          0,
+          1,
+          0,
+          0
+        ],
+        "x": "https://x.com/ocabraljuao/status/2137227498459128203"
+      },
+      {
+        "rank": 8,
+        "title": "Canvas UI：用实时对照画布检验设计是否真正回答用户问题",
+        "category": "Skill",
+        "author": "rizwanulrudra",
+        "when": "2026-12-27 22:21",
+        "summary": "作者用同模型同需求比较两个旅游页面，指出界面应直接回答初学者关心的海浪条件，而非仅放宣传语。开源 canvas-ui 仓库已核实为编码 Agent 的设计技能，支持探索不同方向、实时画布对比、调整设计变量及依据真实截图精修。作者给出安装命令并自报已在 Claude Code 和 Codex 测试；建议先选一个真实业务页面，明确用户首要问题，再对照不同方案。本轮未独立安装，在线示例页未能打开。",
+        "brief": "作者用同题实验展示如何让界面直接回答用户问题，设计师可借助实时画布比较方案并调整设计变量。",
+        "link": "https://github.com/riz007/canvas-ui",
+        "extra": "https://riz007.github.io/canvas-ui/",
+        "command": "npx skills add riz007/canvas-ui",
+        "metrics": [
+          10,
+          0,
+          1,
+          0,
+          0
+        ],
+        "x": "https://x.com/rizwanulrudra/status/2137192029243445728"
+      },
+      {
+        "rank": 9,
+        "title": "Thumbnail Scrubs：无需打开相册即可快速浏览缩略图",
+        "category": "Skill",
+        "author": "batukrskl",
+        "when": "2026-12-27 13:09",
+        "summary": "作者发布 /thumbnail-scrubs，通过在缩略图上移动来切换相册内的图片，并用细线显示当前位置。适合素材管理、项目图片库、视频帧预览和设计作品集；建议验证鼠标、触屏与键盘替代操作，避免仅靠悬停。独立技能页本轮无法访问，未验证具体安装方式及源码。",
+        "brief": "Batuhan 展示了无需打开相册的连续缩略图预览，可用来提高素材库和项目图片列表的浏览效率。",
+        "link": "https://itsbatu.com/skills/thumbnail-scrubs/",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          359,
+          4,
+          0,
+          0,
+          0
+        ],
+        "x": "https://x.com/batukrskl/status/2137053219654418918"
+      },
+      {
+        "rank": 10,
+        "title": "Swiss Design Skill：把瑞士现代主义排版沉淀为可执行规范",
+        "category": "Skill",
+        "author": "al1__x（分享）；zeke（项目作者）",
+        "when": "2026-12-28 05:15",
+        "summary": "社区分享 zeke 的 Swiss Design Skill，仓库已确认以 Tailwind CSS 实现 IBM Plex Sans、12列网格、8px间距基准、克制的单强调色及明暗主题。安装后要求 Agent 将该风格应用于一个已有页面并对照响应式效果；适合专业研究网站、作品集、报告式信息界面。它主要是视觉设计系统，不能代替完整交互、无障碍和业务逻辑验收；不是今日首次发布。",
+        "brief": "Zeke 将瑞士风格的网格、字体与色彩整理成 Agent Skill，可用于研究型网站及克制的专业界面。",
+        "link": "https://github.com/zeke/swiss-design-skill",
+        "extra": "https://github.com/zeke/swiss-design-skill/blob/main/swiss-design/SKILL.md",
+        "command": "npx skills add zeke/swiss-design-skill",
+        "metrics": [
+          247,
+          2,
+          0,
+          0,
+          0
+        ],
+        "x": "https://x.com/al1__x/status/2137296347053085182"
+      }
+    ],
+    "supplement": []
   }
 }
