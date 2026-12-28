@@ -2308,5 +2308,176 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-28": {
+    "note": "北京时间2026-12-28上午，核对优设首页、全部文章、细节猎人、AI情报、行业新闻及Skill搜索；近24小时优先，补充12月25–27日优设今日收录的资讯。不同页面快照的情报列表有差异，依据12月28日全部文章页的快讯及官方资料核验。与月份归档去重，圆明园、StepCanvas、Elyx等已收录不再重复。独立字体文章取得点赞11，其余缺少可比指标，按可见点赞优先及实际应用价值编排，非三指标综合榜；评分与评论模板提示不当作点赞或可靠评论总数。快讯采用官方文档或可靠发布报道直链，无独立优设详情。未发现符合日期且未重复的可核验独立Skill，不凑数。非AI设计案例与品牌推广已注明。未实测工具，未确认可嵌入且可直载的原图许可，省略image。",
+    "top": [
+      2,
+      3,
+      5
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "袖珍像素体：复古游戏风格的免费商用字体",
+        "category": "设计资源",
+        "author": "字体猎人（推荐）",
+        "when": "约2026-12-27（页面显示1天前）",
+        "summary": "优设介绍适用于短标题、复古游戏和像素风海报的点阵式中文字体，细小字号下复杂汉字可能较难辨认。原文注明个人和企业免费商用，分发须保留版权和许可说明，不得单独出售字体；下载需登录。非AI工具。",
+        "brief": "字体猎人推荐一款复古像素字体，可为游戏界面、动画标题和怀旧风格海报增添统一的视觉语言。",
+        "link": "https://www.uisdc.com/xiuzhen-xiangsu-ti",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          11,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Google Antigravity 云端部署：从对话生成可访问的应用",
+        "category": "Agent",
+        "author": "Google Antigravity",
+        "when": "2026-12-27报道；12-28优设收录",
+        "summary": "官方文档确认 Remote Agents 可连接 Google Cloud，部署应用并返回 HTTPS 地址，支持 Cloud Run、Firestore 与登录能力。优设称向所有用户开放，但官方文档明确要求个人 Google AI Pro 或 Ultra 账户；免费 Starter Tier 还有地区及账号限制。先在远程会话中请求构建测试应用，连接同一账号的 Google Cloud，核对费用及权限后发布。适合交互原型与独立网页测试。",
+        "brief": "谷歌将远程 Agent 与云端部署衔接，符合条件的用户可从对话生成可访问的应用，减少手动配置服务器的工作。",
+        "link": "https://antigravity.google/docs/apps/",
+        "x": "",
+        "extra": "https://www.ithome.com/1/048/042.htm",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "DeepSeek Harness 0.4.0-rc.1：全文搜索与辅助模型配置",
+        "category": "Agent",
+        "author": "DeepSeek",
+        "when": "北京时间2026-12-27 00:14发布；12-28优设收录",
+        "summary": "官方发布日志确认新增会话全文搜索、按任务选择辅助模型、多目录工作区，并改进电脑操作与审批等待状态。适合复杂设计开发项目的资料检索、工作区组织和自动审查。该版本为候选版，包含不兼容变更及工具移除；先在独立环境阅读升级指南并测试，不宜直接升级生产。",
+        "brief": "DeepSeek 更新了 Agent 工作环境，可在长会话中检索历史操作，并按任务配置辅助模型，适合多文件设计开发项目。",
+        "link": "https://github.com/deepseek-ai/deepseek-harness/releases",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "蚂蚁百灵 Ling-3.3-flash：开源多模态模型与交互设计",
+        "category": "设计工具",
+        "author": "蚂蚁集团",
+        "when": "2026-12-26官方发布；12-28优设收录",
+        "summary": "官方公告确认 MIT 许可、文本图像视频输入及多步骤 Agent 能力，并展示海报转交互网页、参考图构建三维场景、可编辑海报和文字动画。可在模型平台或 API 中用固定设计任务比较指令遵循、画质和代码可编辑性；完整模型本地部署需要大量硬件，示例效果及基准并非独立实测。",
+        "brief": "蚂蚁开源新一代多模态模型，设计师可尝试把静态视觉转成网页或动效，并比较它在可编辑创意任务中的表现。",
+        "link": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "即刻网页端：分享内容本身而非只分享链接",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-27晚至28日（页面显示11小时前）",
+        "summary": "作者观察即刻网页版可以复制内容分享图，再粘贴至微信等聊天应用。相较单纯转发链接，接收者能直接预览重点、降低逐个打开的成本。可为资讯站、研究报告或知识库设计内容卡片与原文入口并行的分享方式。非AI交互案例，评分9.0（2人评分），并非点赞；评论模板提示未核实总数。",
+        "brief": "优设作者拆解即刻复制分享图的交互，资讯站可借鉴这种直接展示内容的方式，让接收者无需逐一打开链接。",
+        "link": "https://www.uisdc.com/hunter/0221693255.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "航旅纵横年度报告：固定核心布局，用四季场景形成连续叙事",
+        "category": "实战案例",
+        "author": "龙爪槐守望者（投稿：亚当的红果）",
+        "when": "约2026-12-27晚至28日（页面显示11小时前）",
+        "summary": "案例分析航旅纵横年报以飞机位置、俯视角度与信息布局保持统一，再用四季的材质、光影及环境变化表现时间推移。适合系列化数据叙事、动态年度报告及品牌内容设计；可固定信息网格与核心图形，再逐屏改变环境。非AI案例，页面9.0分（3人评分），不作为点赞数。",
+        "brief": "优设作者分析航旅纵横的四季年报设计，读者可将固定布局和变化场景结合，用于系列报告或连续视觉叙事。",
+        "link": "https://www.uisdc.com/hunter/0221693258.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "中国移动 Mobile Token：跨支持工具使用算力额度",
+        "category": "设计工具",
+        "author": "优设行业新闻（未显示署名）",
+        "when": "约2026-12-27晚（页面显示15小时前）",
+        "summary": "品牌推广文章展示通过移动手机号订购额度后，在支持的 WorkBuddy 等工具中抵扣，并结合设计连接器制作电商物料、交互邀请函与PPT。原文称5元起购，MT是平台计量单位，不等同各模型原生Token；套餐、折算规则、连接器费用及账户资格需以官方页面为准。本次未购买或实际测试。",
+        "brief": "中国移动推出面向支持工具的算力额度包，优设展示了结合 WorkBuddy 制作海报、网页和汇报材料的用法。",
+        "link": "https://www.uisdc.com/hangye/token-china-mobile",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "蚂蚁灵光 AI许愿：将长期目标转为持续跟进的任务",
+        "category": "交互设计",
+        "author": "蚂蚁灵光",
+        "when": "2026-12-25发布；12-28优设收录",
+        "summary": "据发布报道，灵光App于12月25日至2027年1月3日开展许愿活动，用户从首页或对话入口填写目标，Agent将其拆为具体计划并跟进、支持回看和调整。适合研究长期任务的状态展示、目标拆解及动态计划交互。活动期限不等同任务持续服务保证，具体提醒权限和长期可用性需在账户内核实。",
+        "brief": "灵光把新年心愿设计成可持续跟进的计划，产品设计师可借鉴它将抽象目标转化为任务和进度反馈的交互思路。",
+        "link": "https://static.cdsb.com/micropub/Articles/202612/f1119d66081f8ed7f1c2263ef46e79e8.html",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
