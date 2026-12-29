@@ -2479,5 +2479,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-29": {
+    "note": "北京时间2026-12-29上午，核查优设首页、AIGC、AI情报及细节猎人，多个页面缓存有日期差异，以显示12月29日新文章和情报的页面及各详情页为准；优先近24小时，补充12月28日未归档文章与12月25日发布、今日收录的Bloodshot。3篇Skill专题涉及至少4个技能（其中jargon-map据作者原文确认，仓库无法独立加载；NB3仓库现已更名）。独立文章按可见点赞降序，同分优先可实操技能；其他按应用价值排序。缺少可靠可比浏览和评论，不计算三指标综合评分；缺失为null。快讯无独立优设详情时采用官方文档或可靠报道直链。未独立安装实测，不写未经确认有嵌入许可的配图；与本月归档去重。",
+    "top": [
+      4,
+      1,
+      3
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "像素动画总走样？这个开源 Skill 让 AI 搞定整套角色动画！",
+        "category": "Skill",
+        "author": "程远（推荐）；cayden970207（项目作者）",
+        "when": "2026-12-28（约，优设页面显示1天前）",
+        "summary": "NB3 Pixel Character Craft 结合动作模板、Nano Banana 3 生图与本地切帧、抠底、像素网格对齐，输出透明精灵图及动作数据。作者仓库已更名为 nb3-pixel-craft，包含角色、场景及换装技能。安装后提供自有角色参考图，先生成单方向走路循环，确认后再增加动作。需兼容 Agent 及生图途径；生成费用及实际一致性需测试。",
+        "brief": "优设介绍一套像素动画技能，设计师可先用自己的角色图试做走路循环，再批量生成跑步、跳跃等游戏素材。",
+        "link": "https://www.uisdc.com/nb3-pixel-character-craft",
+        "x": "",
+        "extra": "https://github.com/cayden970207/nb3-pixel-craft",
+        "command": "npx skills add cayden970207/nb3-pixel-craft",
+        "metrics": [
+          null,
+          32,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "AI做游戏真有人玩么？有人用Codex一周干出千万，有人只赚2毛钱",
+        "category": "设计方法",
+        "author": "AI星踪岛",
+        "when": "2026-12-28（约）",
+        "summary": "文章以不同AI游戏的市场表现讨论低门槛开发与商业成功之间的差距。适合独立开发者研究玩法、用户需求和发行验证，先做小型可玩原型并观察真实反馈；标题中的收入及在线数字属于文章案例，本次未独立复核，不作为收益预期。",
+        "brief": "AI星踪岛比较不同AI游戏的市场表现，可借鉴其中的产品验证思路，而不是仅凭生成速度判断游戏价值。",
+        "link": "https://www.uisdc.com/ai-game-profitability",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          26,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "外行不懂专业术语怎么指挥AI？我写了个行话清单Skill",
+        "category": "Skill",
+        "author": "阿真Irene",
+        "when": "2026-12-28至29（约；作者另站发布于12-28）",
+        "summary": "作者公开 jargon-map 技能，按领域生成专业术语、解释、动态图解及用法句，输出离线HTML和Markdown。可用于学习Blender、Figma、三维游戏及代码视频术语。作者建议将仓库地址交给Agent安装，再请求指定领域行话清单。仓库详情本次无法独立打开，但作者原文及其授权发布文章均确认项目与用法；安装前先核实仓库可用性，关键知识仍查官方资料。",
+        "brief": "阿真Irene 分享行话清单技能，可在接触陌生设计软件或技术领域时，先生成带图解的术语手册再向AI提出需求。",
+        "link": "https://www.uisdc.com/jargon-map-skill",
+        "x": "",
+        "extra": "https://github.com/irenerachel/jargon-map",
+        "command": "",
+        "metrics": [
+          null,
+          22,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "谷歌开源的「减法配图」Skill，彻底治好廉价AI模板感！",
+        "category": "Skill",
+        "author": "程远（推荐）；Gemini DemoLab 团队",
+        "when": "2026-12-29（约，8小时前）",
+        "summary": "优设实操文章介绍 DemoLab 的 deep-research 与 research-visuals 两个独立技能：前者核实资料与证据，后者将可信信息转换成HTML/SVG图表、带标注剖面及地图，数据表保留原生结构。仓库确认两项安装命令及Apache-2.0许可；该项目非Google官方支持产品。可先提供一份已核验的数据报告，生成少量有解释价值的图解并复查数值与单位。",
+        "brief": "程远介绍Gemini团队的研究与配图技能组合，读者可将核实后的资料制作成简洁的报告图表、剖面和路线示意。",
+        "link": "https://www.uisdc.com/gemini-deep-research-skill",
+        "x": "",
+        "extra": "https://github.com/google-gemini/demolab",
+        "command": "npx skills add google-gemini/demolab --skill deep-research\nnpx skills add google-gemini/demolab --skill research-visuals",
+        "metrics": [
+          null,
+          18,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "从预制卡片到实时生成！拆解ChatGPT的智能UI设计方案",
+        "category": "交互设计",
+        "author": "觉之设计",
+        "when": "2026-12-28（约）",
+        "summary": "文章比较Markdown、固定卡片及实时生成界面，讨论如何定义组件颗粒度、默认状态、组合规则以及何时使用图表或交互。强调流式生成过程中的布局稳定性和用户操作连续性。适合设计咨询Agent与动态业务工作台；可先为一个业务场景建立组件目录与使用条件。",
+        "brief": "觉之设计拆解生成式界面的设计方法，产品设计师可从固定页面转向定义可复用组件、选择规则及生成过程中的反馈。",
+        "link": "https://www.uisdc.com/openai-intelligent-ui",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          18,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "2027年的AI影视创作，我看到了三种不同的未来",
+        "category": "设计方法",
+        "author": "数字生命卡兹克",
+        "when": "2026-12-29（约，9小时前）",
+        "summary": "作者讨论AI视频生成、三维制作与影视生产流程的交汇，强调单个镜头的视觉效果不能代替完整叙事、表演与剪辑。可借鉴可编辑三维资产和不同机位的后期选择机制，先在短场景测试叙事、镜头衔接和制作成本。属于作者对未来的研判，并非已实现的通用能力。",
+        "brief": "卡兹克从影视生产角度讨论AI生成与三维技术的结合，创作者可据此重新审视镜头连续性、资产复用和导演控制。",
+        "link": "https://www.uisdc.com/ai-filmmaking-futures",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          13,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Bloodshot：OpenCode团队开源代码原生影视制作工具",
+        "category": "动效与3D",
+        "author": "Anomaly / Kit Langton",
+        "when": "2026-12-25发布；12-29优设收录",
+        "summary": "开源工具使用Blood语言统一三维建模、光线追踪、模拟、二维动效、合成、剪辑和混音，支持独立确定性帧渲染。官方README明确项目仍为早期0.1版本，不保证1.0前兼容性。适合程序化知识视频与可编辑短镜头测试；先阅读官方示例并在隔离环境试制，不直接替换成熟视频管线。",
+        "brief": "OpenCode背后的团队开源了代码影视工具，创作者可尝试把三维场景、动态图形和声音统一为可修改的短片工程。",
+        "link": "https://github.com/anomalyco/bloodshot/blob/dev/README.md",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Codex Cloud 新增 iPhone 与 iPad 应用实时预览",
+        "category": "产品原型",
+        "author": "OpenAI",
+        "when": "2026-12-28（美国时间）宣布；12-29优设收录",
+        "summary": "OpenAI帮助文档确认符合条件的Plus、Pro、Business用户可在Codex Cloud对话旁预览并操作iPhone/iPad原型，支持部分SwiftUI布局；手机需用拥有云环境的账号打开私有预览链接。预览无需配置Xcode，但原生签名、安装仍需Mac及Xcode；Android和Apple Watch暂不支持。适合移动端交互验证，先试一个独立原型。",
+        "brief": "OpenAI为Codex Cloud增加移动应用预览，符合条件的设计师可直接在手机或浏览器操作原型并反馈界面修改。",
+        "link": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "腾讯 WorkBuddy Code 小程序上线：用微信远程协作桌面开发",
+        "category": "Agent",
+        "author": "腾讯 WorkBuddy Code",
+        "when": "2026-12-28发布；12-29优设收录",
+        "summary": "据12月28日发布报道，扫码绑定电脑后可在微信小程序查看任务进度、发起指令、处理审批、查看代码差异及调用已有Skills，桌面IDE负责执行。适合远程管理设计开发任务；先在测试工程验证设备绑定、权限与审查流程。该功能不是手机独立运行完整IDE。",
+        "brief": "腾讯将桌面开发任务的控制入口带到微信，设计师离开电脑时也可查看进度、补充指令及审阅关键变更。",
+        "link": "https://www.ithome.com/1/048/475.htm",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "被做了这么多年的年度报告，还能用AI怎么玩？",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-28晚至29（约，页面11小时前）",
+        "summary": "细节猎人以小红书年度诗篇为例，分析AI依据用户搜索、收藏及笔记等记录生成个性化诗歌，并允许重新选择音乐风格。适合研究年度报告、会员回顾及可编辑个性化叙事；页面评分9分、2人评分，不作为点赞，评论模板提示未独立核实。设计时需保留用户对个性化数据的控制。",
+        "brief": "优设作者拆解小红书的AI年度诗篇，设计师可借鉴从固定数据模板转向个性化内容生成的年度报告交互思路。",
+        "link": "https://www.uisdc.com/hunter/0221693341.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
