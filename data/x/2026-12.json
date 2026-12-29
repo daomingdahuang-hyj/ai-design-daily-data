@@ -5391,5 +5391,196 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-29": {
+    "note": "2026-12-29 北京时间09:38；检索近24小时（12月28日09:38至12月29日09:38），来源为 AnyAPI 公开 X 帖子结构化记录（未访问登录态首页、未覆盖全站），辅以公开仓库/官方文档。按浏览量、点赞量及回复+引用分别 Min-Max 归一化等权排序，转发单列；互动数据是采集快照。既有技能新分享或实测明确标注，排除历史重复原帖与重复工具；工具未本地实测。原帖配图直接加载验证失败，故未写入 image 字段。 本期实际收录9条。",
+    "top": [
+      4,
+      5,
+      6
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Hewar：从真实产品研究到可交互原型的十一阶段交付流程",
+        "category": "设计方法",
+        "author": "@hewarsaber",
+        "when": "2026-12-29 01:21",
+        "summary": "设计师分享先梳理功能及页面、删除冗余，再用 Mobbin MCP 研究成熟产品，以 Claude 探索10—20种方案，组合最佳部分并测试全部状态及最坏数据，最后以交互原型交付并将批准组件接入代码。与此前状态地图案例不同，本次明确了研究、方案竞争、极端数据和开发交付环节。建议先选择一个后台模块试行；其关于 Figma 交付的判断为个人观点。",
+        "brief": "Hewar 把 Mobbin 研究、多方案探索、极端数据测试和真实组件交付串联起来，适合复杂产品改版。",
+        "link": "https://x.com/hewarsaber/status/2137599712412787015",
+        "x": "https://x.com/hewarsaber/status/2137599712412787015",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          8256,
+          87,
+          7,
+          2,
+          6
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "deslop-ui 真实网站实测：去除界面冗余也可能误删业务信息",
+        "category": "实战案例",
+        "author": "@pgllmt",
+        "when": "2026-12-28 20:25",
+        "summary": "作者使用 Opus 5.6 在真实摄影师网站的三个页面应用 deslop-ui，报告移除了7个装饰图标、15条大写文字及大量边框，但同时丢失一项服务描述，需人工补回。相较12月26日的技能介绍，此次新增独立案例和失败发现。建议要求 Agent 输出删除内容清单、逐项核对信息保留，再进行视觉优化。结果为作者自述。仓库 README 确认安装方式。",
+        "brief": "摄影师网站改版实测发现，去模板化技能可能同时删掉关键服务描述，适合建立删改内容核对流程。",
+        "link": "https://x.com/pgllmt/status/2137525243056893989",
+        "x": "https://x.com/pgllmt/status/2137525243056893989",
+        "extra": "https://github.com/gwevans/skills",
+        "command": "npx skills add gwevans/skills --skill deslop-ui",
+        "metrics": [
+          2614,
+          30,
+          6,
+          0,
+          4
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "用 Claude 制作带图层、关键帧和时间轴的矢量动画工具",
+        "category": "实战案例",
+        "author": "@ReubenRane",
+        "when": "2026-12-29 00:57",
+        "summary": "设计师展示自制矢量动画编辑器，包含图层面板、时间轴、关键帧和合成设置，用来补足其在 Figma 工作流中的路径动画需求。可借鉴为城市知识视频制作专用 SVG 动画编辑器：先定义可编辑路径、关键帧与预览，再测试导出。尚无公开源码和安装包，不宣称生产可用。",
+        "brief": "Reuben 为解决矢量路径动效编辑需求，用 Claude 制作可控制图层和关键帧的动画工具，适合研究专用编辑器。",
+        "link": "https://x.com/ReubenRane/status/2137593753372365219",
+        "x": "https://x.com/ReubenRane/status/2137593753372365219",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          369,
+          8,
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "site-design：先学习现有网站品牌，再生成新页面",
+        "category": "Skill",
+        "author": "@smmd999a",
+        "when": "2026-12-29 07:46",
+        "summary": "作者展示以 Notion、Raycast 和 Nothing 网站为参考制作新功能的非官方概念页，并在同一线程提供免费 Skill 仓库地址，称兼容 Codex、Claude Code、Cursor。适合已有明确品牌的网站扩页；建议从自有或授权网站抽取规范，再制作一页并核对一致性。仓库本次未能独立加载，安装命令留空，效果未实测。",
+        "brief": "Sarmad 发布用于学习现有网站品牌语言的技能，并展示虚构产品页面，适合自有网站扩展新栏目。",
+        "link": "https://x.com/smmd999a/status/2137696835305419060",
+        "x": "https://x.com/smmd999a/status/2137696835305419060",
+        "extra": "https://github.com/smmd999/site-design | https://x.com/smmd999a/status/2137696848743682062",
+        "command": "",
+        "metrics": [
+          363,
+          7,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "LimiUI：为 AI 工作台和经营看板准备的 React 组件库",
+        "category": "设计系统",
+        "author": "@limi_lab",
+        "when": "2026-12-29 09:02",
+        "summary": "项目发布帖与仓库确认89个组件、10个可导入区块及4个源码示例、12套应用模板，并提供 MCP 和 Agent Skill 接入入口。可在 Playground 试用日期选择器、聊天界面、图表，再将需要的组件引入 React 项目；MIT 许可。库本身不是单一 Skill，因此归为设计系统。",
+        "brief": "Limi Lab 开源极简 React 组件库，提供聊天、数据图表和应用模板，适合快速搭建 AI 工作台。",
+        "link": "https://x.com/limi_lab/status/2137715816535917032",
+        "x": "https://x.com/limi_lab/status/2137715816535917032",
+        "extra": "https://github.com/limileo/LimiUI",
+        "command": "npm install limiui",
+        "metrics": [
+          13,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Crystal 开源：在原生设计画布中与 Codex 并行探索方案",
+        "category": "设计工具",
+        "author": "@filip_wnek",
+        "when": "2026-12-29 00:03",
+        "summary": "作者宣布开源 Crystal。仓库确认支持可编辑图层、组件、变体、设计 Token、自动布局、类似 JSX 的文本设计文件及本地 MCP，并可将 Figma 文件和网页导入可编辑图层。Mac 可免费下载安装，Windows/Linux 仍为候补名单，模型调用可能使用已有订阅或 API。建议先用单个组件测试协作、导入和导出；AGPL-3.0 许可。",
+        "brief": "Crystal 开源原生设计编辑器，设计师可以在 Mac 画布手动精修，同时让 Agent 生成可编辑的备选方案。",
+        "link": "https://x.com/filip_wnek/status/2137580237403861097",
+        "x": "https://x.com/filip_wnek/status/2137580237403861097",
+        "extra": "https://github.com/crystal-inc/crystal",
+        "command": "",
+        "metrics": [
+          409,
+          10,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "transitions.dev：将界面动效扫描与四项专业 Skill 结合",
+        "category": "Skill",
+        "author": "@95endless_rain",
+        "when": "2026-12-29 00:23",
+        "summary": "社区分享既有项目的使用方法，官方仓库确认 Motion Agent 可扫描代码库并评分，提供66种转场（51免费、15 Pro）及四项 Skill，覆盖转场、动效精修、组件状态与生成式界面。建议先在隔离项目审查扫描器行为，再选免费转场测试并建立 motion tokens。工具链 MIT，转场库另有条款；本次不验证作者所报星数增长。",
+        "brief": "transitions.dev 将动效审查、现成转场与 Agent 技能结合，可先诊断既有界面，再针对高频操作优化。",
+        "link": "https://x.com/95endless_rain/status/2137585203543736618",
+        "x": "https://x.com/95endless_rain/status/2137585203543736618",
+        "extra": "https://github.com/Jakubantalik/transitions.dev",
+        "command": "npx skills add Jakubantalik/transitions.dev",
+        "metrics": [
+          80,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "UILeap：为代码 Agent 提供弹簧动效与可复用 React 组件的 Skill",
+        "category": "Skill",
+        "author": "@Alex0cu",
+        "when": "2026-12-28 23:11",
+        "summary": "作者分享146个动画组件、Expo 页面及配套技能；仓库确认公开 Skill 的 shadcn 安装命令及免费组件 registry，并提供键盘、主题、减弱动效、布局的浏览器测试。先在独立项目安装 Skill，再挑选一个微交互组件测试真实手感；部分高级源码与 MCP 需要登录或付费权益。",
+        "brief": "UILeap 作者开放动效组件与配套 Agent 技能，可在现有 React 项目测试弹簧运动和按钮反馈。",
+        "link": "https://x.com/Alex0cu/status/2137567033059615042",
+        "x": "https://x.com/Alex0cu/status/2137567033059615042",
+        "extra": "https://github.com/alexchen-ui/uileap",
+        "command": "npx shadcn@latest add https://uileap.dev/r/uileap-skill.json",
+        "metrics": [
+          87,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Wondel.ai：把产品研究和 UX 设计方法封装为 Agent Skills",
+        "category": "Skill",
+        "author": "@zxcvbnm762981",
+        "when": "2026-12-29 07:46",
+        "summary": "官方仓库确认67项技能，其中14项是引导式项目。设计相关包括 jobs-to-be-done、ux-heuristics、refactoring-ui 和 improve-app 等。建议只挑当前需求对应的技能，例如先做可用性审查，再优化视觉层级；不必全装。技能是第三方对方法论的整理，并非原书作者官方授权课程或效果保证。",
+        "brief": "社区分享 Wondel.ai 的方法型技能集合，可按任务选择产品研究、可用性评估或界面层级优化的独立技能。",
+        "link": "https://x.com/zxcvbnm762981/status/2137696788316406191",
+        "x": "https://x.com/zxcvbnm762981/status/2137696788316406191",
+        "extra": "https://github.com/wondelai/skills | https://skills.wondel.ai/skills/refactoring-ui/",
+        "command": "npx skills add wondelai/skills/refactoring-ui --global",
+        "metrics": [
+          155,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
