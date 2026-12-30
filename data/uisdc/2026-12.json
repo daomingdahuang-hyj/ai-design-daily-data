@@ -2690,5 +2690,176 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-30": {
+    "note": "北京时间2026-12-30上午；优设首页、Skill标签、细节猎人、行业新闻及AI情报，优先近24小时，TapNow为近7天补充，MAGI-2以12月29日官方许可发布日期为准。对照历史月份归档去重。独立文章按可见点赞降序，其余按时效和应用相关性排序，缺少可比浏览、点赞、评论三项指标，不计算归一化综合评分，缺失为null。硬件教程包含两项可复用Skill，RicoUI为组件库及风格规范，不凑足4条Skill。快讯用官方原文补核，优设情报页面快照有时间差；图片未确认嵌入许可与直链，省略image。未本地安装实测。",
+    "top": [
+      2,
+      1,
+      3
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "我把几万张好海报按审美拆解了，让AI找对图、用对图！",
+        "category": "实战案例",
+        "author": "贝塞尔砍刀",
+        "when": "2026-12-30凌晨（约）",
+        "summary": "作者介绍 DesignPod 的参考图库工作流：先筛选图片，再抽取构图、色彩、排版和光影信息，以视觉向量检索候选参考，最后依据设计需求筛选并生成新方案。适合建立品牌视觉灵感库、海报与广告设计工作流；素材来源及原创性仍须核查。原文提供项目官网和仓库，未独立测试其检索准确性。",
+        "link": "https://www.uisdc.com/poster-aesthetic-analysis",
+        "x": "",
+        "extra": "https://designpod.cc",
+        "command": "",
+        "metrics": [
+          null,
+          38,
+          null,
+          null,
+          null
+        ],
+        "brief": "贝塞尔砍刀分享 DesignPod 的视觉参考库方法，可按构图、光影和色彩检索素材，为海报创作寻找更合适的参考。"
+      },
+      {
+        "rank": 2,
+        "title": "Vibe Coding不止能做软件了！3步搞定你的专属硬件设计",
+        "category": "Skill",
+        "author": "花叔",
+        "when": "2026-12-30凌晨（约）",
+        "summary": "介绍 EasyEDA CLI Skill 与作者自己的 huashu-hardware 两项技能，借助嘉立创EDA专业版绘制电路、导出生产文件并设计外壳及网页模拟。官方 EasyEDA 仓库确认需桌面版4.1.70以上；下载技能ZIP至Agent技能目录，运行检测脚本，再从简单低压项目试验。实际生产前须由具备资质或经验的工程人员核对电路、电源、元件和安全性，不能把自动生成视为制造验收。另一技能地址：https://github.com/alchaincyf/huashu-hardware 。",
+        "link": "https://www.uisdc.com/vibe-coding-hardware",
+        "x": "",
+        "extra": "https://github.com/easyeda/easyeda-cli-skill",
+        "command": "",
+        "metrics": [
+          null,
+          37,
+          null,
+          null,
+          null
+        ],
+        "brief": "花叔演示用两个硬件设计技能驱动嘉立创EDA，从想法生成电路与外壳方案，适合先试制简单互动装置原型。"
+      },
+      {
+        "rank": 3,
+        "title": "我用GPT做了一套开源组件库，16个创意动效组件免费用！",
+        "category": "设计资源",
+        "author": "Ricoui",
+        "when": "2026-12-30凌晨（约；作者博客12月17日已介绍）",
+        "summary": "RicoUI Blocks v1.0 提供16个基于React和Tailwind CSS的创意动效组件，可直接复制源代码或用shadcn CLI引入。包括网点波普风控件、ASCII动态背景、放大镜和加载动效；作者还公开Dither Pop风格规范及视觉提示词，可让Agent阅读后设计同系列组件。适合品牌展示页及局部微交互，先在独立页面测试性能与可访问性。作者博客确认仓库与文档路径，仓库本轮未独立打开，不将整个组件库误标为Skill。",
+        "link": "https://www.uisdc.com/ricoui-motion-blocks",
+        "x": "",
+        "extra": "https://ricoui.com/blog/20261217-ricoui-blocks/",
+        "command": "npx shadcn@latest add https://blocks.ricoui.com/r/flip-switch.json",
+        "metrics": [
+          null,
+          33,
+          null,
+          null,
+          null
+        ],
+        "brief": "Ricoui 开放了十六个风格化动效组件及设计规范，可复制源码或让 Agent 按同一视觉语言改造网页控件。"
+      },
+      {
+        "rank": 4,
+        "title": "没有积累一年的用户数据，也能用AI做年度报告？",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-30上午（约）",
+        "summary": "优设案例记录 Bonjour 通过网站提供提示词，让用户自己的编码Agent读取获准的本地开发记录并生成年度报告，未适配的工具可由Agent编写采集程序。可借鉴到个人工作总结、专业知识管理和跨应用报告设计。仅限用户授权数据，需检查敏感字段、统计口径和上传范围；优设页面显示暂无评分，浏览、点赞和可靠评论数未取得。",
+        "link": "https://www.uisdc.com/hunter/0221693532.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "龙爪槐守望者介绍 Bonjour 的年度报告交互，可让用户自己的 Agent 分析获准的本地记录，减少额外数据接入。"
+      },
+      {
+        "rank": 5,
+        "title": "字节发布 SeedWorld：可编程世界模型",
+        "category": "动效与3D",
+        "author": "字节跳动 Seed",
+        "when": "2026-12-29官方发布；12月30日优设收录",
+        "summary": "官方介绍SeedWorld支持通过键鼠、自然语言及编程控制空间、相机、物体运动和事件规则，并生成带声音的动态场景。适合研究虚拟片场、空间交互和建筑漫游；1.0 Preview目前仅向受邀企业伙伴开放，其他用户可在官网查看案例及候补名单，不等同于可直接导出测绘级三维模型。",
+        "link": "https://seed.bytedance.com/zh/seedworld",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "字节展示了可控制空间、物体和镜头的世界模型，创作者可研究虚拟片场与交互漫游，目前仅受邀企业可试用。"
+      },
+      {
+        "rank": 6,
+        "title": "Kimi K3.2 Flash 开放 API：长上下文与多模态输入",
+        "category": "Agent",
+        "author": "月之暗面",
+        "when": "2026-12-29官方资料；12月30日优设收录",
+        "summary": "Kimi官方价格指南确认新Flash模型提供百万Token上下文和原生图片、视频输入，已支持开放平台API以及Kimi Code、Work等入口。适合设计素材分析、代码原型和多步骤资料整理；先用非敏感小样本测试，比较质量、延迟和实际调用费用。",
+        "link": "https://www.kimi.com/resources/kimi-k3-2-flash-pricing",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "月之暗面推出支持长上下文和图像视频输入的 Flash 模型，开发者可通过 API 试验设计资料分析与代码原型。"
+      },
+      {
+        "rank": 7,
+        "title": "Sand AI 公布 MAGI-2 基础模型权重与推理代码",
+        "category": "动效与3D",
+        "author": "Sand AI",
+        "when": "2026-12-29许可发布日期；12月30日优设收录",
+        "summary": "官方仓库确认支持文生视频、首帧图生视频及多模态参考，16步直接生成540p或720p音画同步视频。官方配置要求8张约240GB显存的GPU；社区许可仅允许符合条款的非商业使用，任何商业使用及营利机构内部评估均须书面授权。适合技术研究和模型选型，不建议普通工作站直接部署。",
+        "link": "https://github.com/SandAI-org/MAGI-2",
+        "x": "",
+        "extra": "https://huggingface.co/sand-ai/MAGI-2",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "Sand AI 公布了同步生成画面与声音的视频模型权重，可供技术研究，但硬件门槛高且商用须取得书面许可。"
+      },
+      {
+        "rank": 8,
+        "title": "TapNow 接入 Seedance 2.6，一句话搭建专属 AI 电影片场",
+        "category": "设计工具",
+        "author": "优设行业新闻（品牌推广，未显示署名）",
+        "when": "约2026-12-28（近7天补充）",
+        "summary": "推广文章演示 CreativeOS 2.0 多Agent协作、Cinemap 1.5 三维白模运镜预演、多参考视频生成和Monta剪辑时间线。可先用白模确定运镜，再把预演视频与角色参考交给视频模型生成正式镜头，适合动画、短剧及宣传片。原文效果为推广案例，费用、可用性和一致性未独立实测。",
+        "link": "https://www.uisdc.com/hangye/tapnow-seedance",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "TapNow 展示先用三维白模预演运镜、再生成正式视频并剪辑的流程，创作者可参考它减少复杂镜头的反复试稿。"
+      }
+    ],
+    "supplement": []
   }
 }
