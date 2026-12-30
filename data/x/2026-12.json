@@ -5582,5 +5582,322 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-30": {
+    "note": "北京时间2026-12-30 09:38；优先近24小时（12月29日09:38至12月30日09:38），Design Words与MAGI-2 Pro为近7天补充。X登录态首页无法读取，使用AnyAPI分别检索UI/UX设计、AI视频及AI动画（中英文），ScrapeCreators逐项验证作者、帖子ID、时间与互动快照，官方资料及公开仓库辅助核实。设计组和独立视频/动画补充组分别以浏览量、点赞量、回复+引用进行Min-Max等权排序，转发单列，补充组接续编号，跨主题同帖只保留一条。指标为采集快照，不代表全站排名；未本地安装、未独立复测作者声明。原帖配图的直接加载与嵌入许可未同时确认，故省略image字段。 本期收录7项设计资讯及7项独立视频/动画补充，含4项经原文或仓库核实的Skill。",
+    "top": [
+      2,
+      9,
+      12
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Fil：Meng To 开源面向 Codex 与 Claude 的多媒体创作画布",
+        "category": "设计工具",
+        "author": "@MengTo",
+        "when": "2026-12-29 17:58 北京时间",
+        "summary": "Meng To 公布 Fil，可在同一画布制作图片、视频、3D和网页，通过MCP连接代码Agent。官网确认提供多种模型；作者称开源本地版本可自带API Key运行，托管版协作、托管等服务另收费。适合在一个项目中管理分镜、角色参考和界面视觉素材。先用少量非敏感素材测试画布及模型成本。",
+        "brief": "Meng To 将图片、视频和三维创作整合到一个画布，并支持连接代码Agent，适合统一管理设计资产与视频分镜。",
+        "link": "https://fil.design/",
+        "x": "https://x.com/MengTo/status/2137850716891013527",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          48137,
+          713,
+          84,
+          22,
+          39
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Una 更新 unslop-ui：用50项检查改进AI界面",
+        "category": "Skill",
+        "author": "@Una",
+        "when": "2026-12-30 00:31 北京时间",
+        "summary": "作者根据 Gokhan 的五部分界面优化教程更新了可安装技能。MIT仓库确认包含50项审查规则，覆盖无意义装饰、文案、错误提示、按钮层级、对齐、重复反馈等；说明何时修改及何时保留原设计。可先在单个设置页运行审查并核对改动，不直接覆盖业务功能。",
+        "brief": "Una 把五部分界面优化经验变成50项可执行检查，设计师可让Codex审查已有页面并明确哪些问题需要修改。",
+        "link": "https://github.com/una/unslop-ui",
+        "x": "https://x.com/Una/status/2137949664351543369",
+        "extra": "",
+        "command": "npx skills add una/unslop-ui -g",
+        "metrics": [
+          9501,
+          240,
+          6,
+          0,
+          13
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Design Words：把模糊审美需求转化为可实施的UI规格",
+        "category": "Skill",
+        "author": "@AhmedDev25",
+        "when": "2026-12-29 01:36 北京时间",
+        "summary": "近7天补充，作者将设计师Isaac整理的50个UI术语制作成技能。已核实原始SKILL.md：先确认需求，解决浮层等概念歧义，按布局、组件、表面、文字、状态、动效写规格再实现。适合把高级一点、顺滑一点等意见转换为可检查的设计指令。可将原始Markdown置入Agent技能目录；未验证仓库许可和安装命令。",
+        "brief": "Ahmed 将50个UI专业术语封装为技能，设计师可先把含糊的改版意见转换为明确的布局、组件与动效规格。",
+        "link": "https://raw.githubusercontent.com/ahmed-dev25/skills/main/design-words/SKILL.md",
+        "x": "https://x.com/AhmedDev25/status/2137603719592312994",
+        "extra": "https://github.com/ahmed-dev25/skills/tree/main/design-words",
+        "command": "",
+        "metrics": [
+          1607,
+          14,
+          8,
+          2,
+          0
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "万物有戏：从28张参考图提炼吉祥物设计工作流",
+        "category": "实战案例",
+        "author": "@thinkszyg",
+        "when": "2026-12-30 09:03 北京时间",
+        "summary": "作者展示将产品图标延伸为吉祥物及九张表情包的工作流，自述使用28张参考图并开源Skill，另有角色三视图及透明表情素材。原帖及作者已核验，但仓库链接和长文无法独立读取，暂不提供安装命令或将其标为已核实Skill。可借鉴先固定形象规范、再批量生成表情的思路。",
+        "brief": "作者将参考图提炼成统一的吉祥物设计流程，从应用图标延伸到一组表情包，适合探索品牌角色的一致性表达。",
+        "link": "https://x.com/thinkszyg/status/2138078560258793863",
+        "x": "https://x.com/thinkszyg/status/2138078560258793863",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          221,
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Releem 创始人复盘：先重建设计系统，再用AI迁移成熟后台",
+        "category": "实战案例",
+        "author": "@agabekovroman",
+        "when": "2026-12-30 05:33 北京时间",
+        "summary": "作者复盘从低代码迁移到React的经历：直接复制截图的首版偏离既有产品，之后团队先整理45类组件、20种页面模式以及真实React示例，另写逐页API迁移指南，再让Agent组合页面。数字为团队自述。适合成熟SaaS后台改版：先冻结业务行为、组件和数据契约再重建页面。",
+        "brief": "Releem 团队把多年积累的后台设计规则和API迁移要求先沉淀成规范，再交给AI重建React页面，避免改版时丢失业务细节。",
+        "link": "https://releem.com/dba-advisor",
+        "x": "https://x.com/agabekovroman/status/2138025520768090308",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          153,
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "OpenFigma MCP：以桌面插件连接Agent与可编辑设计稿",
+        "category": "MCP",
+        "author": "@Lengyunoi",
+        "when": "2026-12-30 08:37 北京时间",
+        "summary": "本期社区分享，第三方MIT项目文档确认支持从Codex等工具读取和编辑Figma文件、创建真实图层、复用组件及导出。需Figma桌面客户端，在测试稿导入插件manifest并启动；不需要Figma API Key。插件默认匿名统计可关闭；注意模型客户端的数据处理权限。非Figma官方插件。",
+        "brief": "Lengyunoi 分享第三方OpenFigma MCP实操，设计师可以让Codex直接在测试画布创建和编辑真实Figma图层。",
+        "link": "https://github.com/mishafyi/OpenFigma-MCP",
+        "x": "https://x.com/Lengyunoi/status/2138071901293449297",
+        "extra": "",
+        "command": "codex mcp add OpenFigma-MCP -- npx -y @mishafyi/openfigma-mcp",
+        "metrics": [
+          43,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Humanstoknow：以技能原文证据筛选适合任务的设计Skill",
+        "category": "设计资源",
+        "author": "@AkshayApsingi",
+        "when": "2026-12-30 07:37 北京时间",
+        "summary": "作者分享自己的技能检索工具，建议让Agent依据源技能文件判断能否只用Figma截图开展审查。官方公开指南确认支持按任务关键词检索技能、查看作者及源码链接，无需API Key或安装。适合选择技能前先核实输入要求、权限和可用性，而非盲目安装热门技能。",
+        "brief": "Akshay 建立了可查询技能及其作者的目录，设计师可以按任务查找候选，并让Agent引用原始规则验证是否适用。",
+        "link": "https://www.humanstoknow.com/skill.md",
+        "x": "https://x.com/AkshayApsingi/status/2138056940877910178",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          15,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "MAGI-2 Pro：Higgsfield 预告更自然的表演与细节表现",
+        "category": "设计工具",
+        "author": "@higgsfield_ai",
+        "when": "2026-12-29 09:26 北京时间",
+        "summary": "近7天补充。官方宣布以482B架构为基础进行后训练、微调和蒸馏，主张改善角色表演、纹理细节、色彩层次并减少推理步数。开放权重尚未发布，效果与使用成本未独立验证。可关注其后续真实镜头实测，不将预告视作已可下载。",
+        "brief": "Higgsfield 公布 MAGI-2 Pro 后训练模型，重点提升表演、纹理和色彩，开放权重仍待发布，适合关注后续实测。",
+        "link": "https://higgsfield.ai/announcing-magi-2",
+        "x": "https://x.com/higgsfield_ai/status/2137721918732337594",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          130435,
+          998,
+          106,
+          96,
+          395
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Blender × Claude × Codex：从AI动作参考制作全三维短片",
+        "category": "实战案例",
+        "author": "@victorxva",
+        "when": "2026-12-29 20:19 北京时间",
+        "summary": "创作者公开全三维短片制作流程：使用图像模型生成角色参考，Claude通过代码操控Blender，Kling生成动作参考，SAM 3D Body提取姿态，结合MakeHuman、动作库与绑定指南修复脚滑，Poly Haven提供环境素材，FFmpeg制作影像风格。可先做一个角色、一段动作及单镜头的可复用测试。原作者成本与成果未独立复测。",
+        "brief": "创作者拆解从角色参考、视频动作提取到Blender渲染的完整三维短片工作流，适合研究如何沉淀可复用的角色动画。",
+        "link": "https://github.com/facebookresearch/sam-3d-body",
+        "x": "https://x.com/victorxva/status/2137886277349327090",
+        "extra": "https://polyhaven.com/",
+        "command": "",
+        "metrics": [
+          1884,
+          47,
+          8,
+          0,
+          6
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Shadow Starter：可编辑的十秒动画短片与本地渲染示例",
+        "category": "动效与3D",
+        "author": "@Nik7517",
+        "when": "2026-12-29 23:15 北京时间",
+        "summary": "分享者提供可复用动画工作流；原始仓库核实为十秒火柴人短片示例，可逐帧检查和改变围巾、动作等元素，使用Canvas、Playwright和FFmpeg导出MP4。原帖描述的更广泛2D/2.5D/3D能力不能仅凭该示例确认，不按完整动画平台宣传。先阅读README并运行原示例。",
+        "brief": "Nik 分享可编辑的动画短片工程，读者可以修改角色动作、检查逐帧效果，再通过本地渲染导出视频。",
+        "link": "https://github.com/valex0x/shadow-starter",
+        "x": "https://x.com/Nik7517/status/2137930496650760442",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          2925,
+          36,
+          3,
+          1,
+          4
+        ],
+        "topics": [
+          "animation"
+        ]
+      },
+      {
+        "rank": 11,
+        "title": "Luma Build 发布新版宣传片制作演示",
+        "category": "实战案例",
+        "author": "@LumaLabsAI",
+        "when": "2026-12-30 04:54 北京时间",
+        "summary": "官方展示从空工作室到Luma Build宣传片的制作对照。Luma Build于12月21日已宣布Beta，可创建、组合和复用创意工具；本次是后续演示，不是首发。未公开该片完整分镜或工程文件。适合研究将重复媒体处理封装为画布工具的方式。",
+        "brief": "Luma 展示从空工作室到产品宣传片的前后效果，读者可研究其Beta创意画布中可复用的工具组合方式。",
+        "link": "https://lumalabs.ai/build",
+        "x": "https://x.com/LumaLabsAI/status/2138015872317046786",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          3075,
+          18,
+          5,
+          2,
+          5
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 12,
+        "title": "Claymation：用Three.js代码制作黏土定格动画",
+        "category": "Skill",
+        "author": "@samsom32450",
+        "when": "2026-12-30 08:46 北京时间",
+        "summary": "社区分享的MIT开源技能及官方仓库已核实。Agent可生成黏土造型、材质、灯光和每秒12个姿态的定格动画，支持浏览器预览和本地视频导出；无需调用视频生成模型。需Node 22.20+及FFmpeg（导出视频）。适合小型场景、角色循环及网页展示，不适合复杂真实人脸或大型场景。",
+        "brief": "Claymation 让代码Agent用可编辑的三维场景制作黏土定格动画，适合低成本尝试角色循环和微缩场景短片。",
+        "link": "https://github.com/fournarin/claymation",
+        "x": "https://x.com/samsom32450/status/2138074133175181770",
+        "extra": "https://fournarin.github.io/claymation/",
+        "command": "npx skills add fournarin/claymation",
+        "metrics": [
+          381,
+          9,
+          5,
+          1,
+          0
+        ],
+        "topics": [
+          "animation"
+        ]
+      },
+      {
+        "rank": 13,
+        "title": "Ima Studio 分享 Kling 4.5 动画特效提示词",
+        "category": "设计方法",
+        "author": "@ImaStudio_ai",
+        "when": "2026-12-29 18:42 北京时间",
+        "summary": "官方账号公布两种具体动画特效提示词：冲击帧和水流带。将角色特征、镜头构图、效果触发时点、动作顺序及终态写入提示词，示例为预览模型生成，不代表稳定结果。适合借鉴描述动态效果的方法；先使用原创角色测试一个镜头并记录失败情况。",
+        "brief": "Ima Studio 给出两套动画特效的提示词示例，把角色、特效触发顺序和镜头终态写清，便于控制单镜头表现。",
+        "link": "https://x.com/ImaStudio_ai/status/2137861901862547886",
+        "x": "https://x.com/ImaStudio_ai/status/2137861901862547886",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          548,
+          8,
+          4,
+          0,
+          4
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 14,
+        "title": "Viral Remix Skill：将参考作品的表达结构变成可编辑视频工程",
+        "category": "Skill",
+        "author": "@zxcvbnm762981",
+        "when": "2026-12-30 04:46 北京时间",
+        "summary": "社区分享Li-Evan的开源双技能：先用相对账号表现与藏赞比筛选参考样本，再提炼结构，用自有素材生成可编辑HTML/JSON图文和逐帧视频，配合DOM溢出检测与ffprobe导出检查。已核实公开仓库；项目早期，需检查Python、浏览器、FFmpeg等依赖及素材授权。适合制作原创知识视频的可重复版式与验收流程，不建议搬运原作品。",
+        "brief": "这套双技能先判断参考作品的实际表现，再将表达结构转化为可编辑的图文与视频工程，适合原创知识短片的模板化制作。",
+        "link": "https://github.com/Li-Evan/viral-remix-skill",
+        "x": "https://x.com/zxcvbnm762981/status/2138013702825681185",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          104,
+          0,
+          0,
+          0,
+          0
+        ],
+        "topics": [
+          "video"
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
