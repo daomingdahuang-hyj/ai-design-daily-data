@@ -2861,5 +2861,216 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-31": {
+    "note": "北京时间2026-12-31上午；检索优设全部文章、Skill标签、细节猎人与AI情报。4篇新文章按可见点赞降序，5条12月31日优设快讯以官方资料或公开报道交叉核验，1条近期非AI微交互案例补充；缺失点赞、浏览、可靠评论记null，不计算三指标综合评分，其余按专业应用价值排列。部分日期依据相对时间估算；12月31日情报来自文章列表与首页，独立情报频道仍显示30日快照。未发现未归档且满足当期条件的独立可安装Skill，不重复已收录旧技能；未确认图片嵌入许可，省略image；未实际安装或复测。",
+    "top": [
+      3,
+      2,
+      5
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "从需求拆分到设计改稿，分享3个提高AI设计质量的技巧！",
+        "category": "设计方法",
+        "author": "小高的AI笔记",
+        "when": "2026-12-31凌晨（约）",
+        "summary": "作者总结B端Figma设计实践：每次先验证2至3个主页面，按主题拆分规范并减少低频组件变体，修改时同时说明业务目的和具体要求。适合复杂后台改版；效果来自个人经验，未做严格前后对照。",
+        "brief": "小高分享分批设计、精简组件规范和明确改稿目的的方法，可用于减少复杂后台界面反复返工。",
+        "link": "https://www.uisdc.com/prompt-with-purpose",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          27,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "告别抽卡式出图！AI时代的设计师该如何搭建设计系统？",
+        "category": "设计系统",
+        "author": "史宏爽",
+        "when": "2026-12-31凌晨（约）",
+        "summary": "将产品、页面、关键任务场景、组件和视觉基础组织为五层Markdown规则，强调优先定义完整交互任务，并配套视觉、图标、布局三份基础文档。适合Figma与Codex共用规范；先选一个高频业务场景验证组件和交互状态。",
+        "brief": "史宏爽提出五层可供AI读取的设计规范，可先为一个高频任务建立页面、组件和交互规则，减少生成结果偏移。",
+        "link": "https://www.uisdc.com/ai-native-design",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          24,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "我们折腾了一整年的AI+短视频制作的全套工作流，毫无保留分享！",
+        "category": "实战案例",
+        "author": "数字生命卡兹克",
+        "when": "2026-12-31凌晨（约）",
+        "summary": "作者分享脚本、粗剪、素材检索、LUT调色、修音、生成式空镜和代码动效的混合流程；用真实截图重建可编辑UI演示，按口播音频分段设计动画，并用LibTV CLI生成局部素材再由代码合成。建议先对一段知识视频验证时间轴与信息准确性。文中团队审美Skill未核实为公开安装包，归为案例。",
+        "brief": "卡兹克公开短视频制作流程，用AI整理素材、修音和生成空镜，再用代码精确控制图表、界面及动画。",
+        "link": "https://www.uisdc.com/ai-video-workflow-2",
+        "x": "",
+        "extra": "https://github.com/Vincentwei1021/mg-styles-15",
+        "command": "",
+        "metrics": [
+          null,
+          23,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "设计师如何转型AI产品设计？分享一套实用的能力自查方法！",
+        "category": "设计方法",
+        "author": "学交互的狸狸",
+        "when": "2026-12-30晚至31日凌晨（约）",
+        "summary": "文章从体验、产品、模型边界、人机协作及商业判断五方面自查。建议固定任务重复测试，记录失败、未察觉错误、人工核查和返工成本，验证何时自动执行、追问或人工接管。适合咨询Agent和AI工作台的需求及验收设计。",
+        "brief": "学交互的狸狸分享AI产品设计自查框架，可用真实失败样本测试纠错机制，并核算完成一次任务的实际成本。",
+        "link": "https://www.uisdc.com/ai-designer-levels",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          19,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Qwen-Image-3.5：多轮图片编辑与透明素材生成",
+        "category": "设计工具",
+        "author": "Qwen Team",
+        "when": "2026-12-30官方发布；12-31优设收录",
+        "summary": "阿里官方博客及云文档确认支持文生图、图生图、多轮编辑、最多10张参考图及原生RGBA透明输出。官方报告百轮编辑的一致性能力，非独立实测保证。适合系列IP、商品图、透明图标及分镜素材；可先用QwenCloud或Model Studio测试局部修改和透明输出。",
+        "brief": "通义团队推出统一生图和编辑模型，可用多张参考图制作系列视觉素材，并直接生成透明背景图标或商品图。",
+        "link": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "x": "",
+        "extra": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "豆包工作新增创作入口：模板化批量生成专业视觉素材",
+        "category": "设计工具",
+        "author": "豆包工作",
+        "when": "2026-12-30发布；12-31优设收录",
+        "summary": "优设快讯及亿邦动力、凤凰网科技报道确认新增面向电商、社媒和品牌的创作模板，可上传商品图，点选图像类型、平台语言、模型与画幅，批量生成主图或套图，并在作品库继续修改。适合营销物料试制；商用质量和费用尚未独立验证。",
+        "brief": "豆包工作把商品图、社媒及品牌创作做成可点选的模板，设计师可上传素材批量生成不同渠道的配图。",
+        "link": "https://www.ebrun.com/20261230/733694.shtml",
+        "x": "",
+        "extra": "https://tech.ifeng.com/c/8zGzY18fpLG",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "MiniCPM-o 5.5 正式开源：实时全模态交互与行动",
+        "category": "Agent",
+        "author": "面壁智能 / OpenBMB",
+        "when": "2026-12-23 API发布；12-29官方仓库开源；12-31优设收录",
+        "summary": "官方仓库确认模型权重、部署说明和在线体验，支持持续音视频理解、语音回应与Agent行动。适合实时设计评审、语音导览、交互式业务助手；先通过官方体验或API验证自然打断与工具操作边界，再评估本地部署资源。此次为模型开源，非独立设计Skill。",
+        "brief": "面壁智能公开可同时处理语音和画面的Agent模型，产品设计师可试验实时语音导览、屏幕协作与任务接管。",
+        "link": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README_zh.md",
+        "x": "",
+        "extra": "https://www.ithome.com/1/049/823.htm",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "TRAE Agent Team 支持本地运行与多设备协作",
+        "category": "Agent",
+        "author": "TRAE",
+        "when": "2026-12-29宣布；12-30报道；12-31优设收录",
+        "summary": "IT之家报道TRAE Agent Team可访问经授权的本地代码、文档及开发工具，并支持多台电脑，允许用户撤销设备访问。适合多Agent设计开发及素材生产；更新客户端后进入Agent Team的电脑标签查看设备，先使用独立测试工程和最小权限。未取得独立官方公告链接。",
+        "brief": "TRAE将多角色Agent团队接入授权的本地设备，可尝试让设计和开发助手在现有工程及工具环境内协作。",
+        "link": "https://www.ithome.com/1/050/050.htm",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "LLaDA3.0-Live：支持实时打断和任务委派的开源语音模型",
+        "category": "交互设计",
+        "author": "蚂蚁集团 Inclusion AI",
+        "when": "2026-12-29开源；12-31优设收录",
+        "summary": "官方仓库确认中英双语全双工语音模型，能在输出过程中继续接收语音，判断插话与附和，并向后台Agent更新任务。适合语音交互、实时协作及导览原型；先阅读仓库和部署说明，用模拟任务检查打断、恢复及错误操作。非设计Skill。",
+        "brief": "蚂蚁集团开源可边听边说的语音模型，可用于研究语音助手怎样处理用户插话、修改任务和自然接续对话。",
+        "link": "https://github.com/inclusionAI/LLaDA3.0-Live",
+        "x": "",
+        "extra": "https://arxiv.org/abs/2612.44721",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "把鼠标指针变成一只猫，能有多可爱？",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "2026-12-30晚至31日凌晨（约）",
+        "summary": "优设细节猎人介绍Cat Cursor将点击、加载等鼠标状态映射为11种猫咪动作，使IP成为交互反馈本身，而非额外入口。适合品牌IP、等待状态和微交互原型；非AI产品案例。页面9分、3人评分，不计为点赞；评论总量未可靠核验。",
+        "brief": "优设作者拆解猫咪鼠标指针的状态动效，设计师可借鉴这种把品牌IP融入日常点击与等待反馈的方式。",
+        "link": "https://www.uisdc.com/hunter/0221693536.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
