@@ -5899,5 +5899,275 @@
       }
     ],
     "supplement": []
+  },
+  "2026-12-31": {
+    "note": "北京时间2026-12-31，本轮以12月30日09:38—12月31日09:38为主要窗口；7条设计与5条独立视频/动画资讯，Paper Agent Rules扩展近7天（若收录）。X首页无法直接访问；通过AnyAPI公开帖子检索及ScrapeCreators逐条核实作者、原帖ID、日期和互动指标，非全站覆盖。设计及视频/动画两组分别对浏览、点赞、回复+引用做Min-Max归一化等权排序，转发单列，媒体编号接续设计。已有技能只纳入新案例或未归档的实用资源，不宣称首次发布。部分作者案例无完整教程、未独立实测；未核实可嵌入图像地址故省略。",
+    "top": [
+      5,
+      1,
+      3
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Chris Skills：按四步流程精修 AI 生成的产品界面",
+        "category": "Skill",
+        "author": "@halfxai",
+        "when": "2026-12-30 21:56（北京时间）",
+        "summary": "吴哲轩 Chris 的开源技能按间距、视觉降噪、图标图表、字体文案四个方面整理界面精修规则。X 分享者另推荐了设计灵感资源库；项目原始仓库已核实。适合先用一页真实后台测试，阅读仓库说明后按 Agent 支持的方式加载技能，再逐项比对修改结果。此为社区新推荐，并非今日首次发布。",
+        "brief": "吴哲轩把界面精修拆成四类可执行规则，适合让代码 Agent 对已有后台逐项审查，而不是重新生成整套页面。",
+        "link": "https://github.com/tinydesign-wq/chris-skills",
+        "x": "https://x.com/halfxai/status/2138273098038472837",
+        "extra": "https://github.com/SpaceZephyr/awesome-design-for-agents",
+        "command": "",
+        "metrics": [
+          9341,
+          69,
+          34,
+          1,
+          5
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Scrolltide 新案例：摇动饮料罐触发泡沫与口味切换",
+        "category": "Skill",
+        "author": "@himanshubuildss",
+        "when": "2026-12-30 15:38（北京时间）",
+        "summary": "作者演示可交互饮料产品网站：摇动罐体、泡沫溢出，切换口味时画面发生变化。底层开源 Skill 提供真实滚动与 WebGL 参考源码、跨设备截图检查。已报道过该 Skill，本次仅收录新的产品交互演示；可先复用交互模式设计商品展示页，实际效果和移动性能需测试。",
+        "brief": "作者用饮料罐的摇动与泡沫反馈展示商品口味变化，设计师可借鉴这一交互机制制作更有参与感的产品展示。",
+        "link": "https://github.com/scrolltide/ai-studio-skill",
+        "x": "https://x.com/himanshubuildss/status/2138177908984402387",
+        "extra": "https://scrolltide.co/",
+        "command": "/plugin marketplace add scrolltide/ai-studio-skill\n/plugin install ai-studio@scrolltide",
+        "metrics": [
+          8898,
+          162,
+          4,
+          0,
+          16
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "fal × Codex：滚动驱动房屋从地基到完工",
+        "category": "实战案例",
+        "author": "@fal",
+        "when": "2026-12-30 11:19（北京时间）",
+        "summary": "fal 官方展示使用 Codex 和 fal 制作的建筑滚动叙事，每次滚动推进房屋建设进程。适合城市更新、施工过程及空间改造前后对比的可交互网页。可先确定固定视角、建设阶段及滚动进度映射，使用自有素材制作小样；原帖未公布完整代码或提示词。",
+        "brief": "fal 用 Codex 制作随滚动逐步建成的房屋，可借鉴它把建筑改造过程组织成能够自主控制进度的网页叙事。",
+        "link": "https://x.com/fal/status/2138112601108156769",
+        "x": "https://x.com/fal/status/2138112601108156769",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          7072,
+          68,
+          9,
+          5,
+          6
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Claude 自建 Mockup 工具与 Figma MCP 协同品牌设计",
+        "category": "实战案例",
+        "author": "@newincreative",
+        "when": "2026-12-30 20:45（北京时间）",
+        "summary": "设计师公开品牌创作工具链：Midjourney 与 Flora 生成图像，Claude 自建 Mockup 工具，Figma MCP 进行调整，并由人工确定创意方向。可借鉴为品牌项目建立可复用的样机工具，将资产生成与视觉校对分开；未公开工具源码。",
+        "brief": "设计师把图像生成、Claude 自制样机和 Figma 调整串成品牌制作流程，可用于研究如何保持人工创意主导。",
+        "link": "https://x.com/newincreative/status/2138255029392015673",
+        "x": "https://x.com/newincreative/status/2138255029392015673",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          3613,
+          128,
+          13,
+          0,
+          2
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Paper Agent Rules：两个 Agent 与四项 Skill 管理设计系统",
+        "category": "Skill",
+        "author": "@dsaltaren",
+        "when": "2026-12-30 00:08（北京时间）",
+        "summary": "Danny Saltaren 分享 Paper 与 Claude Code 的协同规则，仓库确认包含决策 Agent、执行 Agent 和设计、Token、文档、流程四项 Skill。避免凭空重绘图标、直接修改主稿或重复发明 Token。需要 Claude Code、Paper MCP，按 README 安装后配置自己的图标库、主文件及字重。扩展近7天。",
+        "brief": "Danny 将设计判断和批量执行拆给两个 Agent，并用四项技能约束设计变量、组件与流程，适合维护已有设计系统。",
+        "link": "https://github.com/dsaltaren/paper-agent-rules",
+        "x": "https://x.com/dsaltaren/status/2137943728451203222",
+        "extra": "",
+        "command": "git clone https://github.com/dsaltaren/paper-agent-rules",
+        "metrics": [
+          4100,
+          62,
+          20,
+          1,
+          3
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Designer：支持本地 MCP 与命令行的 Mac 设计画布",
+        "category": "设计工具",
+        "author": "@demboacornmi",
+        "when": "2026-12-31 04:09（北京时间）",
+        "summary": "社区分享 fayazara 的原生 macOS 设计应用。仓库证实支持组件、变量、原型、截图检查、代码输出及本地 MCP。安装应用后可在 Settings → Agents 查看对应的连接命令；Codex 可使用下列默认安装路径的官方命令。建议先在测试设计文件上尝试。",
+        "brief": "fayazara 的 Mac 设计编辑器让人和代码 Agent 共用画布，可先测试组件编辑、截图校验和设计转代码。",
+        "link": "https://github.com/fayazara/Designer",
+        "x": "https://x.com/demboacornmi/status/2138366872315916698",
+        "extra": "",
+        "command": "codex mcp add designer -- /Applications/Designer.app/Contents/MacOS/Designer --mcp",
+        "metrics": [
+          58,
+          3,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Design Skill：按页面类型与区块检索真实网站参考",
+        "category": "设计资源",
+        "author": "@karimsaif0",
+        "when": "2026-12-30 23:21（北京时间）",
+        "summary": "作者新发布灵感页面，自述初期收录34个网站，可按 SaaS、金融、AI 等产品类别、首页或定价页、首屏或 FAQ 等区块筛选，再借助 Design Skill 将参考布局用于 Framer、Figma 或代码。官网此次未成功打开，功能及数量仅依据已核实的原帖，不视为独立实测。",
+        "brief": "Karim 将网站案例按行业、页面和区块组织起来，尝试帮助设计师先找到对应业务问题的布局参考，再制作原型。",
+        "link": "https://x.com/karimsaif0/status/2138294451176927394",
+        "x": "https://x.com/karimsaif0/status/2138294451176927394",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          67,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "AI 动画生产线：多模型协作与人工审核节点",
+        "category": "实战案例",
+        "author": "@DeRonin_",
+        "when": "2026-12-31 04:43（北京时间）",
+        "summary": "作者自述用 Claude Opus 5.6、Kling 4.5、Higgsfield MCP 3.0 与 Nano Banana 3 搭建动画生产线，从原先约25小时制作一条4分钟动画，变为约3小时制作五条、总成本约200美元；这些均为作者披露，未独立复测。原帖宣布提供提示词和 Markdown 流程，公开文档本轮无法独立打开。可借鉴任务拆分与人工审批，不直接照搬成本。",
+        "brief": "DeRonin 将动画制作拆成多个模型协作的流程，强调人工只负责审批，可借鉴其批量生成与验收节点设计。",
+        "link": "https://x.com/DeRonin_/status/2138375323964117469",
+        "x": "https://x.com/DeRonin_/status/2138375323964117469",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          67408,
+          654,
+          102,
+          15,
+          87
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Muse 实战：同一 AI 角色的三屏手势与表情",
+        "category": "实战案例",
+        "author": "@SilasThorne25",
+        "when": "2026-12-30 21:35（北京时间）",
+        "summary": "作者分享同一 AI 角色在三屏中展示不同手势与表情，并称参考角色资产图有助于保持盘发、服装、脸部一致。原帖宣布提示词见评论，本轮未独立确认完整提示词。可在自有角色上测试固定资产图与参考视频对跨镜头一致性的影响。",
+        "brief": "作者用同一角色参考资产制作三屏表情和手势演示，可借鉴固定造型参考的方法测试人物跨镜头一致性。",
+        "link": "https://x.com/SilasThorne25/status/2138267694462034222",
+        "x": "https://x.com/SilasThorne25/status/2138267694462034222",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          49811,
+          814,
+          17,
+          0,
+          47
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Higgsfield：53分钟童话动画的团队化生成案例",
+        "category": "实战案例",
+        "author": "@higgsfield_ai",
+        "when": "2026-12-31 04:33（北京时间）",
+        "summary": "Higgsfield 官方披露将四个童话故事制作成53分钟动画，8人团队使用 Claude Opus 5.6 与 Higgsfield Anime Studio 自动生成各场景，耗时3天，投入约6万美元。均为官方自述，不等于个人用户成本。值得研究章节拆分、多场景生产和成本控制；不建议照搬预算。",
+        "brief": "Higgsfield 用四个童话展示长篇动画的多场景制作能力，同时披露了团队规模与较高成本，适合评估长片生产边界。",
+        "link": "https://x.com/higgsfield_ai/status/2138372924419826000",
+        "x": "https://x.com/higgsfield_ai/status/2138372924419826000",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          35142,
+          466,
+          36,
+          7,
+          202
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 11,
+        "title": "Wyzowl SFX Kit：可由 Agent 自动匹配的320个原创音效",
+        "category": "设计资源",
+        "author": "@Tanghulu188",
+        "when": "2026-12-30 19:58（北京时间）",
+        "summary": "社区分享 Wyzowl 音效库；官方网站与仓库确认320个 WAV 音效采用 CC0，提供用途、避用条件、同步点、响度、旁白混音建议等结构化数据。无需专门安装；让视频 Agent 读取 GUIDE.md 与 sounds.json，按镜头事件选择并对齐音效，输出预览后试听。",
+        "brief": "Wyzowl 把原创音效与卡点、混音数据一同开放，剪辑 Agent 可据此给转场、标题和镜头动作匹配声音。",
+        "link": "https://github.com/wyzowl/sfx-kit",
+        "x": "https://x.com/Tanghulu188/status/2138243200519467258",
+        "extra": "https://wyzowl.com/sfx-kit/",
+        "command": "",
+        "metrics": [
+          14167,
+          238,
+          9,
+          1,
+          30
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 12,
+        "title": "AnimSpec：用关节角度约束检测并修复动画",
+        "category": "实战案例",
+        "author": "@samuel1985_xxx",
+        "when": "2026-12-31 08:41（北京时间）",
+        "summary": "作者展示动画关节检查，称第42帧腕部弯曲79°，超过自设45°限制，修复后为18°。该演示提示可通过骨骼角度检查发现视觉上容易漏掉的动作异常；未验证通用工具、源码或安装方式，数值只代表作者示例。",
+        "brief": "作者展示以腕部角度阈值发现并修复异常动作，动画制作可借鉴这种逐帧检测方法补足人工视觉验收。",
+        "link": "https://x.com/samuel1985_xxx/status/2138435413404717192",
+        "x": "https://x.com/samuel1985_xxx/status/2138435413404717192",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "topics": [
+          "animation"
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
