@@ -1,0 +1,153 @@
+{
+  "2027-01-01": {
+    "note": "北京时间2027-01-01，核查优设首页、全部文章、Skill标签、细节猎人、行业新闻及AI情报；并与12月历史归档去重。近期独立文章较少，补充优设今日情报直接推荐的旗下星踪岛工具详情（12月30–31日收录或更新，非产品首发）及近7天设计赛事。按专业应用价值、时效排序；仅两篇有点赞快照，不具备三指标综合排序条件。PrompTessor评论1来自旗下工具详情页，其余缺失为null；X互动案例的评论模板提示未计入。Grok案例仅核实公开帖存档及优设报道，演示网址未成功加载。无新增可核实独立可安装Skill，不将MCP或普通工具误标；图片未确认可嵌入授权，省略image。未实测工具。",
+    "top": [
+      1,
+      2,
+      3
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "用 AI 做设计踩了两次坑，我总结出3个避免返工的方法！",
+        "category": "设计方法",
+        "author": "小高的AI笔记",
+        "when": "2027-01-01（约，页面显示3小时前）",
+        "summary": "作者复盘Figma假组件和绝对定位导致返工的经验，提出使用可复制的页面结构模板、检查组件实例及布局层级、把新发现的缺陷纳入自动审查规则。可先对一个列表页和一个表单页验证，再批量推广。不是公开安装的Skill。",
+        "link": "https://www.uisdc.com/ai-shortcut-colleague",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          15,
+          null,
+          null,
+          null
+        ],
+        "brief": "小高复盘AI设计稿结构错误的经历，建议用真实组件、容器模板和脚本检查减少Figma及网页原型返工。"
+      },
+      {
+        "rank": 2,
+        "title": "WPVibe：通过 MCP 管理 WordPress 网站和主题草稿",
+        "category": "MCP",
+        "author": "SeedProd",
+        "when": "2026-12-31 星踪岛收录；2027-01-01 优设情报展示",
+        "summary": "优设旗下星踪岛收录的WordPress管理工具，官方文档确认支持内容、媒体、插件与站点设置管理，以及在独立主题草稿中改版并审核发布。先在自己管理的测试站点安装官方插件，配置MCP并授权；敏感操作保留审批。属于已有工具新收录，不是新发布的独立Skill。",
+        "link": "https://aixzd.com/wpvibe",
+        "x": "",
+        "extra": "https://wpvibe.ai/docs/",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "SeedProd将WordPress操作接入MCP，站长可让AI起草文章、调整测试主题并在预览后确认发布。"
+      },
+      {
+        "rank": 3,
+        "title": "YouArt：从脚本到视频的节点式创作工作台",
+        "category": "设计工具",
+        "author": "YouArt / Formative Intelligence",
+        "when": "2026-12-31 星踪岛收录；2027-01-01 优设情报展示",
+        "summary": "官方教程确认可在画布内连接图片、视频及脚本节点，使用Agent辅助创作，并将工作流重复利用。适合制作系列动画和宣传片，先用参考图连接图像生成及视频生成节点测试单个短镜头。新版Canvas逐步开放，费用及效果以账户为准；不是新发布的独立Skill。",
+        "link": "https://aixzd.com/youart",
+        "x": "",
+        "extra": "https://youart.ai/tutorial/lessons/workflow-basics",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "YouArt把参考素材、生图与视频节点组织在同一创作画布，设计师可先试制短镜头，再复用成熟流程。"
+      },
+      {
+        "rank": 4,
+        "title": "PrompTessor：从参考素材提炼并优化可复用提示词",
+        "category": "设计工具",
+        "author": "Muhammad Rizki Murtadha",
+        "when": "2026-12-30 收录；12-31 更新；2027-01-01 优设情报展示",
+        "summary": "星踪岛详情及开发者App Store页面确认支持提示词生成、诊断、优化和反向提取，可将任务描述整理成结构化指令并保存为模板。适合网页、图像及视频创作需求，先输入自有参考图或提示词比较优化前后的结果。非新发布的独立Skill，未实测评分可靠性。",
+        "link": "https://aixzd.com/promptessor",
+        "x": "",
+        "extra": "https://apps.apple.com/us/app/promptessor-ai-prompt/id6755622823",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          1,
+          null,
+          null
+        ],
+        "brief": "开发者把提示词诊断和参考素材分析整合到工作台，设计师可将常用创作要求整理成变量化模板。"
+      },
+      {
+        "rank": 5,
+        "title": "X 推广弹窗的数字增长动效：以反馈时机改善付费引导",
+        "category": "交互设计",
+        "author": "龙爪槐守望者",
+        "when": "约2026-12-31（页面相对时间）",
+        "summary": "优设细节猎人分析X把推广入口放在互动通知中，并用从真实互动数字开始增长的动画展示模拟推广效果。可借鉴到业务后台的反馈动效和付费提示时机，同时应明确模拟数据、避免暗示保证收益。非AI案例。页面9分、4人评分，评论模板提示1条但未核实总数。",
+        "link": "https://www.uisdc.com/hunter/0221693644.html",
+        "x": "",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "龙爪槐守望者拆解X在互动通知中演示推广效果的设计，产品团队可参考其反馈时机与数字动效。"
+      },
+      {
+        "rank": 6,
+        "title": "Grok 5 测试展示：多Agent协作构建可探索三维曼哈顿",
+        "category": "实战案例",
+        "author": "Jason Ginsberg",
+        "when": "2026-12-31 作者公开帖；2027-01-01 优设收录",
+        "summary": "优设情报与公开帖子存档记录了以Grok 5测试版协调大量Agent制作城市漫游的演示。可借鉴城市模型任务拆分与空间交互设计。建筑数量、Agent规模属于发布方说法，未独立验证；演示网址本次无法直接加载，不等同测绘成果或公开可用的模型。",
+        "link": "https://elonmuskarchive.org/zh/posts/rt-2138740997534212226",
+        "x": "",
+        "extra": "https://www.uisdc.com/news",
+        "command": "",
+        "metrics": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "brief": "Jason Ginsberg展示多Agent协作构建三维城市的案例，可参考其城市漫游构想，实际规模和精度仍待核验。"
+      },
+      {
+        "rank": 7,
+        "title": "东方造物数字激光文创专项赛：允许AI辅助设计",
+        "category": "设计资源",
+        "author": "东方设计奖",
+        "when": "约2026-12-30（优设品牌文章，近7天补充）；2027-01-01 情报展示",
+        "summary": "优设品牌文章介绍面向高校师生的数字激光切割赛事，可使用AI辅助纹样与创意构思，但须披露工具及提示词，并提交可制造的矢量文件、加工参数与装配方案。官网确认投稿截止2027-05-10。适合参考文化衍生品、空间装置从设计到制造的验收要求，非AI工具。",
+        "link": "https://www.uisdc.com/hangye/orient-design-award-2",
+        "x": "",
+        "extra": "https://www.oda.org.cn/matchdetail/47.html",
+        "command": "",
+        "metrics": [
+          null,
+          12,
+          null,
+          null,
+          null
+        ],
+        "brief": "东方设计奖开放数字激光文创赛道，高校师生可借助AI构思纹样和装置，并按加工规范提交设计方案。"
+      }
+    ],
+    "supplement": []
+  }
+}
