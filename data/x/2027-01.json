@@ -1,0 +1,353 @@
+{
+  "2027-01-01": {
+    "note": "北京时间2027-01-01 09:38，本期优先过去24小时，独立检索设计、AI视频与AI动画中英文关键词；Newcomer Check 扩至近7天。X登录态首页不可访问，采用 AnyAPI 公开帖检索、ScrapeCreators 部分原帖复核及公开官方资料，互动数为本次采集快照，不代表全站。设计条目与视频动画补充条目分组，以浏览、点赞、回复+引用 Min-Max 归一化等权排序，转发单列；所有指标为原帖数据，非独立实测。历史12月已检查去重，项目实质更新与新增真实应用案例可收录。图片直链未能独立核验，省略 image。",
+    "top": [
+      3,
+      5,
+      1
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "Gemini DemoLab 的 Nano Banana Parallax：多层滚动视差叙事",
+        "category": "Skill",
+        "author": "@m4lkxx",
+        "when": "2026-12-31 19:10",
+        "summary": "社区作者推荐 Google Gemini 团队的技能库；其中 nano-banana-parallax 的官方 README 确认使用透明图层、Node.js 与 sharp 处理图像，并用 Playwright 验证像素对比和布局。适合摄影驱动的空间、文旅项目滚动叙事网页；需要图像模型和 Node 环境。建议先读取指定技能文档，测试一个独立页面。不是确认当天首次发布。",
+        "brief": "Google Gemini 团队的视差技能把透明图层与滚动动画结合，可用于摄影驱动的文旅和空间展示页面。",
+        "link": "https://x.com/m4lkxx/status/2138593583980597695",
+        "x": "https://x.com/m4lkxx/status/2138593583980597695",
+        "extra": "https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax",
+        "command": "",
+        "metrics": [
+          71937,
+          888,
+          27,
+          1,
+          83
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Bleed：将可编辑设计、图片处理和代码放在同一画布",
+        "category": "设计工具",
+        "author": "@rammcodes",
+        "when": "2026-12-31 22:28",
+        "summary": "社区分享 Bleed。项目官方 README 确认支持自动布局、组件、矢量、非破坏性图片编辑、GPU shader、HTML 转图层以及 MCP 协作。浏览器版免费且无需账户；桌面版仍为 alpha。可先打开编辑器创建测试文件，再在 Agents 中生成限时访问码连接 MCP，避免直接开放正式设计文件。",
+        "brief": "Bleed 将布局、修图与实时材质统一到画布，可先在免费网页版测试 Agent 编辑及代码导出。",
+        "link": "https://x.com/rammcodes/status/2138643459548332153",
+        "x": "https://x.com/rammcodes/status/2138643459548332153",
+        "extra": "https://github.com/anomalyco/bleed",
+        "command": "",
+        "metrics": [
+          29384,
+          755,
+          21,
+          6,
+          53
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Unslop Dashboard：用真实 Figma 规范精修后台看板",
+        "category": "Skill",
+        "author": "@yasirahmadnoori",
+        "when": "2026-12-31 15:21",
+        "summary": "Yasir 将 Fintrack 的设计经验封装成免费技能，按间距、色彩、图标、字体和图表逐层优化，改版时核对原有业务数据。适合后台、经营看板和管理界面，而非营销首页。仓库提供 SKILL.md、CSS 和图表实现；Claude Code 可按 README 将技能目录复制至 ~/.claude/skills，Claude app 可上传 ZIP。",
+        "brief": "Yasir 将 Fintrack 的设计规范封装为技能，可用于精修 SaaS 看板并核对改版前后的业务数据。",
+        "link": "https://x.com/yasirahmadnoori/status/2138535878754758871",
+        "x": "https://x.com/yasirahmadnoori/status/2138535878754758871",
+        "extra": "https://github.com/yasirnoori/unslop-dashboard",
+        "command": "",
+        "metrics": [
+          53389,
+          530,
+          18,
+          1,
+          29
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "CreatorFlow：在 Figma 画布内生成可运行的内容管理原型",
+        "category": "产品原型",
+        "author": "@kayladata",
+        "when": "2026-12-31 19:04",
+        "summary": "作者展示用 Figma Agent 生成内容策划界面、对话精修、用 Code Layers 实现交互并在画布中迭代。新案例而非功能首发；公开 Figma Community 文件可供研究。适合在开发前检验内容计划、发布日程与进度管理。",
+        "brief": "Kayla 在同一 Figma 画布上完成内容管理系统的界面和交互，可参考其公开原型研究设计与代码协同。",
+        "link": "https://x.com/kayladata/status/2138592125281587675",
+        "x": "https://x.com/kayladata/status/2138592125281587675",
+        "extra": "https://www.figma.com/community/file/1636475245178613559/figma-agent",
+        "command": "",
+        "metrics": [
+          20995,
+          204,
+          14,
+          1,
+          39
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Newcomer Check：模拟陌生用户走完真实业务流程",
+        "category": "Skill",
+        "author": "@PawelHuryn",
+        "when": "2026-12-28 19:00",
+        "summary": "近7天补充。作者将新人体验检查封装为 /newcomer-check：定义2至3个用户角色和待办目标，让独立 Agent 在不预知产品逻辑的情况下逐屏说明理解、预期点击及结果，再由另一 Agent 对照真实界面。适合落地页与关键业务路径的可用性预检，不替代真人测试。仓库公开，可按作者提示让 Agent 读取对应技能并审查测试页面。",
+        "brief": "Paweł 的技能让模拟陌生用户逐屏完成任务，再对照真实产品行为找出流程理解偏差，适合可用性预检。",
+        "link": "https://x.com/PawelHuryn/status/2137503910969414024",
+        "x": "https://x.com/PawelHuryn/status/2137503910969414024",
+        "extra": "https://github.com/phuryn/product-engineering",
+        "command": "",
+        "metrics": [
+          9454,
+          92,
+          19,
+          4,
+          4
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Doop 实战：多 Agent 并行设计与独立设计系统审查",
+        "category": "实战案例",
+        "author": "@impuestito_org",
+        "when": "2026-12-31 12:09",
+        "summary": "作者先定义视觉和产品标准、建立关键页面与品牌基线，再让 7 个 Agent 并行绘制页面，人工逐项评论，由专门 Agent 修正，再让 10 个 Agent 处理组件、明暗主题、变体和状态，最后审查一致性。数量是作者自述，未复测。可在独立设计项目中试验人工反馈和独立审查机制。",
+        "brief": "作者通过 Doop MCP 并行制作业务页面，再以人工评论和独立 Agent 审查统一组件及交互状态。",
+        "link": "https://x.com/impuestito_org/status/2138487741746758059",
+        "x": "https://x.com/impuestito_org/status/2138487741746758059",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          5468,
+          109,
+          13,
+          1,
+          3
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "免费设计规范生成器：配置色彩字体间距并导出给 Agent",
+        "category": "设计系统",
+        "author": "@SanndyCreationz",
+        "when": "2026-12-31 22:00",
+        "summary": "作者首次发布免费设计规范生成工具，描述无需登录和订阅，选择色彩、字体、间距和组件后可下载文件供 Agent 使用。原帖附演示，外部入口在评论中，本次未独立取得；不承诺当前可用性。适合把简单视觉约定转换为结构化输入。",
+        "brief": "Sanndy 展示一款可配置颜色、字体、间距及组件的设计规范生成器，帮助 Agent 按统一规则制作界面。",
+        "link": "https://x.com/SanndyCreationz/status/2138636307228160291",
+        "x": "https://x.com/SanndyCreationz/status/2138636307228160291",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          774,
+          16,
+          17,
+          1,
+          2
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Codex 动效实验室：跨 Chrome 与 Safari 检查界面动画",
+        "category": "设计方法",
+        "author": "@aarondfrancis",
+        "when": "2027-01-01 01:31",
+        "summary": "作者建议让 Codex 建立独立的动效实验室，分别在 Chrome 和 Safari 中检查 UI 动画。可复用思路：挑选核心动效，固定初始和结束状态，在两个浏览器中记录差异、异常和性能问题。原帖未公开完整测试脚本，不能把建议视为已验证的自动化检测工具。",
+        "brief": "Aaron 建议让 Codex 建立独立动效测试环境，比较 Chrome 与 Safari 的实际表现，提前发现兼容性问题。",
+        "link": "https://x.com/aarondfrancis/status/2138689442634412311",
+        "x": "https://x.com/aarondfrancis/status/2138689442634412311",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          4089,
+          41,
+          7,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Awesome Tested Design Skills 实质更新：已评测 1,139 项技能",
+        "category": "Skill",
+        "author": "@stringers_cn",
+        "when": "2026-12-31 15:40",
+        "summary": "项目维护方公布新增对照实验：累计 1,139 项，1,088 项进行安装前后同题比较，247 项推荐、41 项公开排除；README 核实累计、推荐和排除数量。此前已推荐旧版，本次收录新增测试规模。可用 find-design-skills 按任务查找并观看对照成果，不必全量安装；评测为项目方结果。",
+        "brief": "Stringers 扩充了设计 Skill 同题评测库，可用查找技能筛选网页、动效、视频或三维任务的合适工具。",
+        "link": "https://x.com/stringers_cn/status/2138540807942766832",
+        "x": "https://x.com/stringers_cn/status/2138540807942766832",
+        "extra": "https://github.com/komako-workshop/awesome-tested-design-skills",
+        "command": "",
+        "metrics": [
+          11224,
+          62,
+          2,
+          0,
+          6
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Pen.dev × Codex × Jitter MCP：从设计探索到动效交付",
+        "category": "实战案例",
+        "author": "@barlydesign",
+        "when": "2026-12-31 13:25",
+        "summary": "作者展示从概念到多个设计方向、最终 UI，再连接 Jitter MCP 制作动效的流程。Pen 官方站支持画布编辑、模型连接、MCP/CLI 和 HTML 导入。本次是新案例；Jitter 的具体配置与费用未独立核实。可先拿一个小型界面完成设计、动效两阶段测试。",
+        "brief": "设计师使用 Pen.dev 和 Codex 完成界面方案，再借助 Jitter MCP 尝试动效交付，可参考其跨工具协作路径。",
+        "link": "https://x.com/barlydesign/status/2138506701473280069",
+        "x": "https://x.com/barlydesign/status/2138506701473280069",
+        "extra": "https://pen.dev/",
+        "command": "",
+        "metrics": [
+          2454,
+          40,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 11,
+        "title": "潜空间编程：开发者复现通过代码控制视频生成过程",
+        "category": "实战案例",
+        "author": "@bojie_li",
+        "when": "2027-01-01 00:36",
+        "summary": "作者自述复现潜空间编程，使用 GPT-6.3 Astra 修改 MiniMax H3 的潜空间来改善生成效果。此为研究复现反馈而非可直接安装的成熟视频插件；未独立复测效果。适合关注可控视频生成技术路线，不建议直接用于商业交付。",
+        "brief": "开发者分享通过代码修改视频模型潜空间的复现经验，为研究运镜、运动和生成过程控制提供新方向。",
+        "link": "https://x.com/bojie_li/status/2138675658599387398",
+        "x": "https://x.com/bojie_li/status/2138675658599387398",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          13853,
+          149,
+          13,
+          1,
+          13
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 12,
+        "title": "Ajian Motion：程序化角色行走、奔跑与转向",
+        "category": "Skill",
+        "author": "@dycwjb5992363",
+        "when": "2026-12-31 13:43",
+        "summary": "原作者宣布逐类改善动作并逐步开放，第一天重点为行走、跑步、冲刺与转向，指出公开版本还落后于演示。公开仓库确认支持步态控制、手势编排、JSON/BVH 导出、离线查看器与 Codex Skill。下载 Full Kit 后按官方 README 校验 SHA-256，在隔离环境中试做动作；引擎 MIT，附带角色素材另有非商业许可。",
+        "brief": "TY 分享可编辑的程序化人物动作，创作者可先用开源版本生成步态并导出到兼容的骨骼动画工具。",
+        "link": "https://x.com/dycwjb5992363/status/2138511408216080479",
+        "x": "https://x.com/dycwjb5992363/status/2138511408216080479",
+        "extra": "https://github.com/Ajian-Motion/ajian-motion",
+        "command": "",
+        "metrics": [
+          7673,
+          206,
+          16,
+          1,
+          14
+        ],
+        "topics": [
+          "animation"
+        ]
+      },
+      {
+        "rank": 13,
+        "title": "Déborah：以时间段拆解 15 秒竖屏单镜头提示词",
+        "category": "实战案例",
+        "author": "@dvorahfr",
+        "when": "2027-01-01 03:14",
+        "summary": "原帖附约15秒视频与分段提示词，设定9:16、连续镜头、缓慢推近，先描述人物从圆形头像框跨出等可观察动作。可借鉴时间段、运镜与动作顺序约束；本次只核实公开预览文本，完整提示词以原帖为准。",
+        "brief": "Déborah 用明确的时间段和连续推镜组织竖屏视频动作，可参考其写法提高短镜头的节奏与运镜可控性。",
+        "link": "https://x.com/dvorahfr/status/2138715311243489743",
+        "x": "https://x.com/dvorahfr/status/2138715311243489743",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          2931,
+          172,
+          28,
+          1,
+          19
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 14,
+        "title": "AI 三维风格动画：先写故事与角色设定，再进入视频生成",
+        "category": "设计方法",
+        "author": "@abs_crea8or",
+        "when": "2026-12-31 16:21",
+        "summary": "创作者教程强调不应直接生成视频，应先制作完整故事脚本、统一人物特征和服装姿势的角色设定表，再规划后续分镜。适合系列动画的人物连续性和前期策划；免费范围与完整操作未独立核实，不将其描述为免费完整生产方案。",
+        "brief": "作者建议先完成故事、角色设定和分镜准备，再生成三维风格动画，可用于减少系列短片的人物与场景漂移。",
+        "link": "https://x.com/abs_crea8or/status/2138551172575227932",
+        "x": "https://x.com/abs_crea8or/status/2138551172575227932",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          4398,
+          105,
+          19,
+          1,
+          15
+        ],
+        "topics": [
+          "animation",
+          "video"
+        ]
+      },
+      {
+        "rank": 15,
+        "title": "ComfyUI SYSTMS Pose × HappyWan 动作控制演示",
+        "category": "实战案例",
+        "author": "@PurzBeats",
+        "when": "2027-01-01 02:08",
+        "summary": "作者发布约56秒视频，标题确认组合 ComfyUI-SYSTMS-Pose 与 HappyWan；原帖未披露完整节点图、参数或安装步骤，因此仅作为动作控制案例，不推断具体效果或兼容性。可研究姿态约束与生成视频联动方向。",
+        "brief": "Purz 发布姿态控制节点与 HappyWan 的组合视频，为 ComfyUI 中探索可控角色运动提供一个参考案例。",
+        "link": "https://x.com/PurzBeats/status/2138698788860490225",
+        "x": "https://x.com/PurzBeats/status/2138698788860490225",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          1962,
+          81,
+          9,
+          1,
+          8
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 16,
+        "title": "STUDIO.md：让视频制作 Agent 记住返工经验",
+        "category": "设计方法",
+        "author": "@xsj0413",
+        "when": "2027-01-01 02:39",
+        "summary": "作者针对安装大量技能后视频质量下降、反复犯错的问题，提出将制作规则与纠错记录沉淀在 STUDIO.md 中。原帖链接到 X 长文，具体全文与可下载文件未独立取得。可借鉴项目级纠错日志，将已确认的镜头、字幕、配音及画面质量规则记录为长期验收条件。",
+        "brief": "作者提出用 STUDIO.md 保存视频制作纠错经验，让后续 Agent 按已确认的质量规则迭代，减少重复返工。",
+        "link": "https://x.com/xsj0413/status/2138706747716161618",
+        "x": "https://x.com/xsj0413/status/2138706747716161618",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          1122,
+          17,
+          3,
+          0,
+          1
+        ],
+        "topics": [
+          "video"
+        ]
+      }
+    ],
+    "supplement": []
+  }
+}
