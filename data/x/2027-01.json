@@ -349,5 +349,359 @@
       }
     ],
     "supplement": []
+  },
+  "2027-01-02": {
+    "note": "2027-01-02 北京时间09:38；公开X检索（AnyAPI）分别覆盖设计、视频、动画，中英文关键词；ScrapeCreators核验入选帖作者、内容、时间及互动快照。近24小时优先，anti-slop-ui为近7天补充；已检查2026年12月及2027年1月历史候选去重。设计9条、视频4条、动画3条，各组内以浏览、点赞、回复+引用Min-Max归一化等权排序，转发另列；各组顺序独立，rank仅为连续编号。没有登录态全站覆盖；未实测，未独立验证可嵌入图片地址故省略image；部分原帖附链未独立打开，已注明。",
+    "top": [
+      2,
+      8,
+      16
+    ],
+    "items": [
+      {
+        "rank": 1,
+        "title": "/find-me-a-prompt：根据项目选择值得执行的设计提示词",
+        "category": "Skill",
+        "author": "@emilkowalski",
+        "when": "2027-01-01 19:45",
+        "brief": "Emil 新增项目提示词选择技能，可让 Agent 先分析当前产品，再挑选有针对性的优化任务。",
+        "summary": "从作者维护的提示词集合中推荐适合当前项目的任务，由用户选择后执行；适合已有产品的设计优化。官方仓库列出该技能，但公开免费安装范围未确认；通过作者技能页面了解权益。",
+        "link": "https://x.com/emilkowalski/status/2138964725945762229",
+        "x": "https://x.com/emilkowalski/status/2138964725945762229",
+        "extra": "https://github.com/emilkowalski/skills",
+        "command": "",
+        "metrics": [
+          66615,
+          1742,
+          46,
+          5,
+          59
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Emil Design Engineering v2：合并重复动效技能",
+        "category": "Skill",
+        "author": "@emilkowalski",
+        "when": "2027-01-02 00:21",
+        "brief": "Emil 将设计技能从23项精简到17项，把六项动效能力合并，适合清理现有Agent技能库。",
+        "summary": "作者发布v2，将六项动效技能整合至 improve-animation，并建议与 emil-design-eng 配合；未来更关注 UI 研究等高层设计决策。官方仓库确认新技能列表。上手：检查现有技能版本和职责，先做一个真实交互页面对照测试；部分课程技能需相应权益。",
+        "link": "https://x.com/emilkowalski/status/2139034329032356136",
+        "x": "https://x.com/emilkowalski/status/2139034329032356136",
+        "extra": "https://github.com/emilkowalski/skills",
+        "command": "",
+        "metrics": [
+          42372,
+          1456,
+          38,
+          1,
+          42
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "luobo-ppt：生成与美化可编辑原生演示文稿",
+        "category": "Skill",
+        "author": "@zhouluobo",
+        "when": "2027-01-01 16:30",
+        "brief": "维护者分享自己的中文 PPT 技能，能生成和美化可编辑原生幻灯片，适合设计提案与咨询汇报。",
+        "summary": "维护者在九项 PPT 技能清单中介绍自己的 luobo-ppt；官方仓库确认是面向可编辑原生 PPT 的 Agent Skill。上手：阅读 README 后用一页旧提案测试内容保留与版式改善，保留原文件。非当日首次发布，未进行本地测试。",
+        "link": "https://x.com/zhouluobo/status/2138915631286325320",
+        "x": "https://x.com/zhouluobo/status/2138915631286325320",
+        "extra": "https://github.com/zhouwei713/luobo-ppt",
+        "command": "",
+        "metrics": [
+          18125,
+          220,
+          15,
+          4,
+          50
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "T3 Code：用任务状态串联设计、开发、评审与演示制作",
+        "category": "Agent",
+        "author": "@krl_grn",
+        "when": "2027-01-02 03:07",
+        "brief": "开发者展示由看板状态触发不同 Agent 的流程，设计稿批准后才进入开发，随后自动评审与录制演示。",
+        "summary": "每个 Worker 可指定 CLI、模型和指令；用标签及状态控制交接和并发。示例将完整状态原型、人工审批、开发、最多三轮评审以及演示录制串起来。适合复杂产品迭代；本次未核实公开安装包，先参考原帖流程。",
+        "link": "https://x.com/krl_grn/status/2139076056610975771",
+        "x": "https://x.com/krl_grn/status/2139076056610975771",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          14858,
+          201,
+          12,
+          5,
+          9
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Meng To：用AI绘画生成带水墨动效的落地页",
+        "category": "实战案例",
+        "author": "@MengTo",
+        "when": "2027-01-01 22:10",
+        "brief": "Meng To 发布31分钟网页制作教程，把AI绘画、悬停显墨与古典界面结合成动态落地页。",
+        "summary": "作者在原帖提供三个技能目录和完整视频链接：animate-ink-landscapes、reveal-ink-on-hover、design-neoclassical-pages。适合项目展示、文旅网站与滚动叙事。上手：从原帖教程和技能路径研究单个页面；本次未能独立打开仓库子目录或视频，不确认安装命令。",
+        "link": "https://x.com/MengTo/status/2139001445425008741",
+        "x": "https://x.com/MengTo/status/2139001445425008741",
+        "extra": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/animate-ink-landscapes ; https://youtu.be/h5qUvs1aYhw",
+        "command": "",
+        "metrics": [
+          8806,
+          137,
+          23,
+          0,
+          16
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Claude 网页设计提示词：三种方向、截图自检与独立评审",
+        "category": "设计方法",
+        "author": "@Mr_Buzzoni",
+        "when": "2027-01-01 18:33",
+        "brief": "作者公开网页设计提示词工作流，先比较三种视觉方向，再跨设备截图修复并由独立 Agent 验收。",
+        "summary": "先填写页面、产品、受众、目标操作、品牌与文案六项信息；提出三个方向并等待批准，再实现、检查手机平板桌面截图，最多迭代三轮，最后独立评审。作者称完整提示词在首条回复，本次未取得该回复全文；主帖步骤可复用，效果未实测。",
+        "link": "https://x.com/Mr_Buzzoni/status/2138946585589330080",
+        "x": "https://x.com/Mr_Buzzoni/status/2138946585589330080",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          6332,
+          105,
+          9,
+          1,
+          7
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Flavia MCP：带筛选后实时合计的数据表格",
+        "category": "MCP",
+        "author": "@o_mursleen",
+        "when": "2027-01-01 21:00",
+        "brief": "作者演示可筛选的客户表格，汇总金额随筛选同步变化，适合经营后台的数据表格设计。",
+        "summary": "对比基础原型与 Flavia 实际演示，筛选后表尾动态计算金额。原帖给出 Claude Code MCP 接入方法并说明真实生成结果会变化。可先让 Agent 查找数据表组件再实现排序和筛选；官方指南本次未独立打开，不填安装命令。",
+        "link": "https://x.com/o_mursleen/status/2138983587764711839",
+        "x": "https://x.com/o_mursleen/status/2138983587764711839",
+        "extra": "https://ui.frontendex.com/components/agents ; https://ui.frontendex.com/customers",
+        "command": "",
+        "metrics": [
+          61,
+          9,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "anti-slop-ui：结合 Playwright 与无障碍检测的设计验收技能",
+        "category": "Skill",
+        "author": "@VoltableCom",
+        "when": "2026-12-31 21:14",
+        "brief": "社区介绍开源设计技能 anti-slop-ui，它把布局、无障碍及运行错误转成可执行检查，便于验收网页。",
+        "summary": "近7天补充。官方仓库确认使用 Playwright 与 axe-core，设有六项硬门槛，并检测常见AI视觉套路；可执行静态 lint、浏览器审查和动效分析。先审核脚本依赖，再在测试页面使用。社区介绍非首次发布，作者演示分数非独立评测。",
+        "link": "https://x.com/VoltableCom/status/2138624945475174466",
+        "x": "https://x.com/VoltableCom/status/2138624945475174466",
+        "extra": "https://github.com/rayeeene/anti-slop-ui",
+        "command": "npx skills add rayeeene/anti-slop-ui",
+        "metrics": [
+          76,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "用0、1、100条记录测试列表交互",
+        "category": "设计方法",
+        "author": "@AkshayApsingi",
+        "when": "2027-01-02 07:58",
+        "brief": "设计师建议用空列表、单条记录和百条记录测试界面，覆盖首次使用、删除回退与滚动位置恢复。",
+        "summary": "将三类数据规模写入验收场景：空态应能引导创建或发现内容；删除唯一记录后正确回空态；长列表进入详情后返回需恢复位置。适合直接加入 Codex 的列表交互测试任务，不是独立 Skill。",
+        "link": "https://x.com/AkshayApsingi/status/2139149320469332215",
+        "x": "https://x.com/AkshayApsingi/status/2139149320469332215",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "GPT-code-video-skills：参考视频拆解与分镜提示词反推",
+        "category": "Skill",
+        "author": "@lwssfxhj",
+        "when": "2027-01-01 12:01",
+        "brief": "社区分享开源视频分析技能，可提取关键帧、运镜和剪辑节奏，转化为原创分镜策划参考。",
+        "summary": "官方仓库确认包含视频逆向分析、提示词反推和多语言 HTML/PDF 报告。用自有或授权参考视频测试逐镜头分析，再结合原创场景重新设计；不保证还原原片实际生成提示词，不复制他人受保护作品。",
+        "link": "https://x.com/lwssfxhj/status/2138847935710581087",
+        "x": "https://x.com/lwssfxhj/status/2138847935710581087",
+        "extra": "https://github.com/zhenbai123/GPT-code-video-skills",
+        "command": "",
+        "metrics": [
+          11723,
+          117,
+          41,
+          2,
+          16
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 11,
+        "title": "Crynux AS：将远程GPU视频生成接入ComfyUI",
+        "category": "设计工具",
+        "author": "@crynuxio",
+        "when": "2027-01-02 03:58",
+        "brief": "Crynux 官方发布 ComfyUI 自定义节点，可将视频生成计算交给远程 GPU，并继续使用现有节点流程。",
+        "summary": "官方原帖称支持文生视频、图生视频、首尾帧、关键帧和角色动画等，并能异步提交任务；适合本地显存不足时测试。官方原帖附注册表、教程和示例工作流短链接，本次未独立解析，实际费用、兼容性及性能待验证。",
+        "link": "https://x.com/crynuxio/status/2139088965680652449",
+        "x": "https://x.com/crynuxio/status/2139088965680652449",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          479,
+          18,
+          9,
+          0,
+          7
+        ],
+        "topics": [
+          "video",
+          "animation"
+        ]
+      },
+      {
+        "rank": 12,
+        "title": "AI-Video-Factory：多语言视频生产与短片剪辑工作台",
+        "category": "设计工具",
+        "author": "@iSm1le_",
+        "when": "2027-01-02 08:36",
+        "brief": "社区推荐开源视频工厂，把脚本、素材、审片及多语言成片组织成可人工审核的生产流程。",
+        "summary": "官方仓库确认由 Claude Agent 负责写作、规划、生成及审查，Studio 保留人工控制；支持多语言 YouTube 视频。可按 README 搭建测试服务，先做一个短视频；第三方媒体生成和模型费用另计。",
+        "link": "https://x.com/iSm1le_/status/2139158790016770184",
+        "x": "https://x.com/iSm1le_/status/2139158790016770184",
+        "extra": "https://github.com/ersinkoc/AI-Video-Factory",
+        "command": "",
+        "metrics": [
+          241,
+          5,
+          11,
+          0,
+          0
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 13,
+        "title": "42秒敦煌飞天AI短片：壁画元素的视觉叙事",
+        "category": "实战案例",
+        "author": "@xiaonicheng",
+        "when": "2027-01-02 07:56",
+        "brief": "创作者分享敦煌飞天主题短片，通过佛手、琵琶、藻井与壁画回归组织连续的中式视觉叙事。",
+        "summary": "作者自述画面与配乐均用AI制作，42秒短片包含多个文化意象的变换。适合研究文旅宣传片分镜与主题连续性。作者称提示词在评论区，未独立取得，不声称掌握制作参数。",
+        "link": "https://x.com/xiaonicheng/status/2139148899902464030",
+        "x": "https://x.com/xiaonicheng/status/2139148899902464030",
+        "extra": "",
+        "command": "",
+        "metrics": [
+          284,
+          4,
+          2,
+          0,
+          1
+        ],
+        "topics": [
+          "video"
+        ]
+      },
+      {
+        "rank": 14,
+        "title": "character-3d：对照立绘制作可编辑三维角色",
+        "category": "Skill",
+        "author": "@JamesDa55049936",
+        "when": "2027-01-02 06:00",
+        "brief": "社区介绍开源角色建模技能，可用原画与多角度渲染叠加找差异，再局部修正模型、骨骼与表情。",
+        "summary": "官方仓库确认支持 Blender 建模、同角度渲染对照、局部修改、骨骼及表情调整。需要能看图、读写本地文件和执行命令的 Agent，以及 Python 3 和 Blender。先准备正侧背参考图，再用灰模验收，不明确的细节标注推测。",
+        "link": "https://x.com/JamesDa55049936/status/2139119482870374882",
+        "x": "https://x.com/JamesDa55049936/status/2139119482870374882",
+        "extra": "https://github.com/CheshireMew/character-3d",
+        "command": "npx skills add CheshireMew/character-3d",
+        "metrics": [
+          1060,
+          9,
+          4,
+          0,
+          1
+        ],
+        "topics": [
+          "animation"
+        ]
+      },
+      {
+        "rank": 15,
+        "title": "Agent Sprite Forge：将二维角色和精灵动画资产化",
+        "category": "Skill",
+        "author": "@Fanzzka",
+        "when": "2027-01-02 04:37",
+        "brief": "社区分享二维游戏美术技能，可生成角色精灵图、动作序列和地图，用于可运行的交互原型及小游戏。",
+        "summary": "官方仓库确认支持像素角色、精灵表、动作和地图，支持 Codex、Claude Code 等，并能导出游戏引擎资产；完整工具链有 Python 依赖，部分流程需 FFmpeg/Blender。先在独立项目生成一个角色的行走序列，不直接采用第三方素材授权不明的资产。",
+        "link": "https://x.com/Fanzzka/status/2139098693068554694",
+        "x": "https://x.com/Fanzzka/status/2139098693068554694",
+        "extra": "https://github.com/0x0funky/agent-sprite-forge",
+        "command": "",
+        "metrics": [
+          864,
+          4,
+          4,
+          0,
+          0
+        ],
+        "topics": [
+          "animation"
+        ]
+      },
+      {
+        "rank": 16,
+        "title": "fast-3D-animation：预烘焙光照后用浏览器录制动画",
+        "category": "Skill",
+        "author": "@AiAdventurerx",
+        "when": "2027-01-02 08:30",
+        "brief": "作者开源三维快速渲染技能，先在 Blender 计算静态光照，再用浏览器播放并录制场景动画。",
+        "summary": "官方仓库确认预烘焙光照与 Three.js 播放方案，适合建筑、室内及静态场景中的运镜。作者报告两段38秒影片分别约7小时与9分钟，非严格同场景独立基准。烟雾、水、毛发、镜面仍宜普通 Blender；需 macOS/Linux、Blender、Chrome、Node.js、FFmpeg，Windows 暂不支持。可先让 Agent 阅读仓库 SKILL.md，用现有场景副本测试。",
+        "link": "https://x.com/AiAdventurerx/status/2139157225612489170",
+        "x": "https://x.com/AiAdventurerx/status/2139157225612489170",
+        "extra": "https://github.com/sanskarprajapati/fast-3D-animation",
+        "command": "",
+        "metrics": [
+          43,
+          0,
+          0,
+          0,
+          0
+        ],
+        "topics": [
+          "animation",
+          "video"
+        ]
+      }
+    ],
+    "supplement": []
   }
 }
